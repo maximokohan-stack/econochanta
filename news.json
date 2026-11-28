@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T17:14:42.399013Z",
+ "actualizado": "2026-11-28T23:03:29.816998Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 20
+   "n": 18
   },
   {
    "medio": "Infobae",
@@ -60,6 +60,104 @@
  ],
  "items": [
   {
+   "titulo": "El fundador de Binance reconoció que la “complacencia” de los líderes de la empresa facilitó el ataque por USD 6.300 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/28/el-fundador-de-binance-reconocio-que-la-complaciencia-de-los-lideres-de-la-empresa-facilito-el-ataque-por-usd-6300-millones/",
+   "fecha": "2026-11-28T22:51:01Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "La demanda de precisión no crea su propia oferta",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-demanda-de-precision-no-crea-su-propia-oferta-nid28112026/",
+   "fecha": "2026-11-28T22:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Fuerte crítica a las políticas pesquera y naval del gobierno en la botadura de un buque en Mar del Plata",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/28/fuerte-critica-a-las-politicas-pesquera-y-naval-del-gobierno-en-la-botadura-de-un-buque-en-mar-del-plata/",
+   "fecha": "2026-11-28T21:28:26Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Argentina quedó fuera del top 100 de proyección de crecimiento económico en 2026 del FMI",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/28/argentina-quedo-fuera-del-top-100-de-proyeccion-de-crecimiento-economico-en-2026-del-fmi/",
+   "fecha": "2026-11-28T21:12:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Economía fría, deuda y elecciones, los riesgos que 3 gigantes financieros ven en Argentina",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/470061-3-grandes-riesgos-que-ven-tres-bancos-globales-para-la-economia-argentina",
+   "fecha": "2026-11-28T21:00:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/el-nino-del-calor-agobiante-a-las-heladas-advierten-sobre-fenomenos-extremos-nid28112026/",
+   "fecha": "2026-11-28T20:27:36Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Nuevo horario de verano en los bancos de la provincia de Buenos Aires: cuál es y a qué municipios abarca",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/nuevo-horario-de-verano-en-los-bancos-de-la-provincia-de-buenos-aires-cual-es-y-a-que-municipios-nid28112026/",
+   "fecha": "2026-11-28T20:23:36Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Inversión de US$20 millones: una empresa familiar inauguró una fábrica para procesar 500 toneladas diarias de madera y vender al mundo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/inversion-de-us20-millones-una-empresa-familiar-inauguro-una-fabrica-para-procesar-500-toneladas-nid28112026/",
+   "fecha": "2026-11-28T20:00:35Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Despegó como piloto, apostó todo a una empresa de pulverización y a los 73 años maneja una potencia con miles de hectáreas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026/",
+   "fecha": "2026-11-28T19:41:58Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "El limón argentino ya registra tres récords y un inesperado coletazo por la guerra en Medio Oriente",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/el-limon-argentino-cierra-el-ano-con-tres-records-y-un-coletazo-de-la-guerra-en-medio-oriente-nid27112026/",
+   "fecha": "2026-11-28T19:28:31Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Salarios: la suba supera a la inflación, pero abre una nueva tensión sobre costos y competitividad",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/28/salarios-la-suba-supera-a-la-inflacion-pero-abre-una-nueva-tension-sobre-costos-y-competitividad/",
+   "fecha": "2026-11-28T19:25:48Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Vaca Muerta: por qué es el principal recurso económico de la Argentina para frenar el proyecto petrolero en Malvinas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/28/vaca-muerta-el-principal-recurso-economico-de-la-argentina-para-frenar-el-proyecto-petrolero-en-malvinas/",
+   "fecha": "2026-11-28T18:23:33Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "A cuánto abre el dólar el lunes 30 de noviembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-30-de-noviembre-nid28112026/",
+   "fecha": "2026-11-28T18:11:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El diario íntimo del Papa Francisco en Argentina: cuándo sale, cuánto cuesta y dónde comprarlo",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-diario-intimo-del-papa-francisco-argentina-cuando-sale-cuanto-cuesta-y-donde-comprarlo-n6349559",
+   "fecha": "2026-11-28T18:00:00Z",
+   "tema": "otros"
+  },
+  {
    "titulo": "Maternar en situación de calle: entre la adaptación de los cuidados y el temor a la separación",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/maternar-en-situacion-de-calle-entre-la-adaptacion-de-los-cuidados-y-el-temor-a-la-separacion-acblh4U6I5Ix",
@@ -72,13 +170,6 @@
    "url": "https://www.infobae.com/economia/2026/11/28/tras-la-recesion-tecnica-como-se-fundamentan-las-proyecciones-de-crecimiento-del-pbi-para-2027/",
    "fecha": "2026-11-28T16:40:04Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Vaca Muerta: por qué es el principal recurso económico de la Argentina para frenar el proyecto petrolero en Malvinas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/vaca-muerta-el-principal-recurso-economico-de-la-argentina-para-frenar-el-proyecto-petrolero-en-malvinas/",
-   "fecha": "2026-11-28T16:33:51Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el transporte, las prepagas y el alquiler",
@@ -123,6 +214,13 @@
    "tema": "otros"
   },
   {
+   "titulo": "El costo de la transformación productiva: la economía perdió más de 31.500 empleadores y crece la brecha entre sectores",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-costo-la-transformacion-productiva-la-perdio-mas-31500-empleadores-y-crece-la-brecha-sectores-n6350182",
+   "fecha": "2026-11-28T11:00:00Z",
+   "tema": "dolar"
+  },
+  {
    "titulo": "Los turistas están en alerta por El Niño y las reservas se estancan en la Costa argentina",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/actualidad/469927-turistas-estan-en-alerta-por-el-nino-y-reservas-se-estancan-en-la-costa-argentina",
@@ -134,13 +232,6 @@
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/garrahan-con-200-profesionales-menos-que-en-2024-las-atenciones-en-consultorios-se-redujeron-38-aZHEs9K8ycoJ",
    "fecha": "2026-11-28T10:44:33Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El limón argentino ya registra tres récords y un inesperado coletazo por la guerra en Medio Oriente",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-limon-argentino-cierra-el-ano-con-tres-records-y-un-coletazo-de-la-guerra-en-medio-oriente-nid27112026/",
-   "fecha": "2026-11-28T10:42:23Z",
    "tema": "otros"
   },
   {
@@ -193,16 +284,16 @@
    "tema": "otros"
   },
   {
-   "titulo": "La palabra del año",
+   "titulo": "La paradoja del ahorro argentino",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/la-palabra-del-ano-nid28112026/",
+   "url": "https://www.lanacion.com.ar/economia/negocios/la-paradoja-del-ahorro-argentino-nid28112026/",
    "fecha": "2026-11-28T09:20:00Z",
    "tema": "otros"
   },
   {
-   "titulo": "La paradoja del ahorro argentino",
+   "titulo": "La palabra del año",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/la-paradoja-del-ahorro-argentino-nid28112026/",
+   "url": "https://www.lanacion.com.ar/economia/negocios/la-palabra-del-ano-nid28112026/",
    "fecha": "2026-11-28T09:20:00Z",
    "tema": "otros"
   },
@@ -557,13 +648,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 27 de noviembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid27112026/",
-   "fecha": "2026-11-27T20:37:34Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Dejó el colegio, se fundió 4 veces y hoy es dueño de la cadena de supermercados Diarco",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/negocios/470313-dejo-el-colegio-se-fundio-4-veces-y-hoy-es-dueno-de-la-cadena-de-supermercados-diarco",
@@ -613,46 +697,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "El riesgo país cayó por debajo de los 1000 puntos y las acciones argentinas treparon hasta 5% en Wall Street",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-cae-por-debajo-de-los-1000-puntos-y-el-dolar-vuelve-a-bajar-nid27112026/",
-   "fecha": "2026-11-27T19:59:03Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Autorizan a Neuralink a ampliar las pruebas de su chip cerebral para pacientes con ELA",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/autorizan-a-neuralink-a-ampliar-las-pruebas-de-su-chip-cerebral-para-pacientes-con-ela-nid27112026/",
-   "fecha": "2026-11-27T19:55:23Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cuánto cobrarán los empleados de Comercio en diciembre de 2026",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/cuanto-cobraran-los-empleados-comercio-diciembre-2026-n6350162",
    "fecha": "2026-11-27T19:54:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Cómo tomar las mejores decisiones en un contexto de alta incertidumbre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/como-tomar-las-mejores-decisiones-en-un-contexto-de-alta-incertidumbre-nid27112026/",
-   "fecha": "2026-11-27T19:53:42Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Tiene 47 años: Alejandra Gribaldo, la mujer detrás de una investigación clave en un gigante de las cervezas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiene-47-anos-alejandra-gribaldo-la-mujer-detras-de-una-investigacion-clave-en-un-gigante-de-las-nid27112026/",
-   "fecha": "2026-11-27T19:50:18Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El déficit turístico se achica: ingresan más extranjeros y caen los viajes de argentinos al exterior",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-deficit-turistico-se-achica-ingresan-mas-extranjeros-y-caen-los-viajes-de-argentinos-al-exterior-nid27112026/",
-   "fecha": "2026-11-27T19:49:32Z",
-   "tema": "politica"
   },
   {
    "titulo": "Murió Jorge Born, el empresario heredero de Bunge y Born que sobrevivió al secuestro de Montoneros",
@@ -690,13 +739,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Puma cerró una planta en La Rioja y despidió a 50 empleados",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/27/puma-cerro-una-planta-en-la-rioja-y-despidio-a-50-empleados/",
-   "fecha": "2026-11-27T17:25:51Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La actividad económica cayó en octubre y profundizó la brecha, según analistas privados",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/470272-actividad-economica-argentina-fuerte-caida-profundiza-brecha-sectores-noviembre-2026",
@@ -704,32 +746,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Los argentinos no compran los autos más baratos: cuáles son los diez modelos más accesibles y cuántos se venden",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/27/los-argentinos-no-compran-los-autos-mas-baratos-cuales-son-los-diez-modelos-mas-accesibles-y-cuantos-se-venden/",
-   "fecha": "2026-11-27T16:38:34Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Casi el 60% de los inquilinos en el AMBA pidió dinero prestado durante el último año y la mayoría lo usó para pagar el alquiler",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/27/casi-el-60-de-los-inquilinos-en-el-amba-pidio-dinero-prestado-durante-el-ultimo-ano-y-la-mayoria-lo-uso-para-pagar-el-alquiler/",
-   "fecha": "2026-11-27T16:19:23Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "Reforma del BCRA: ¿qué cambia con la nueva Carta Orgánica que aprobó el Congreso?",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/reforma-del-bcra-que-cambia-la-nueva-carta-organica-que-aprobo-el-congreso-n6350051",
    "fecha": "2026-11-27T15:28:11Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Cumbre de primos, 3.000 páginas de contratos y lo que vendrá: postales de la rúbrica de la mayor inversión de la historia argentina",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/27/cumbre-de-primos-3000-paginas-de-contratos-y-lo-que-vendra-postales-de-la-rubrica-de-la-mayor-inversion-de-la-historia-argentina/",
-   "fecha": "2026-11-27T15:11:23Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Claudio Zuchovicki habló de inversiones en 2027 y explicó el problema del ahorro argentino",
@@ -806,27 +827,6 @@
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/politica/470198-milei-dio-el-batacazo-en-el-congreso-y-ve-mas-cerca-la-reeleccion",
    "fecha": "2026-11-27T09:50:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La City abraza los triunfos políticos de Milei, pero espera más señales para apostar",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/470209-que-dicen-en-la-city-tras-el-triunfo-politico-de-milei-en-el-congreso",
-   "fecha": "2026-11-27T03:05:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Lo que se dice en las mesas: empresas gambetean riesgo electoral, recalculan emisiones y hay alerta sobre la oferta de dólares",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-empresas-gambetean-riesgo-electoral-recalculan-emisiones-y-hay-alerta-la-oferta-dolares-n6349908",
-   "fecha": "2026-11-27T03:01:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Crisis en el comercio: reportan 53.000 kioscos cerrados desde que asumió Javier Milei",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/crisis-el-comercio-reportan-53000-kioscos-cerrados-que-asumio-javier-milei-n6349905",
-   "fecha": "2026-11-27T01:58:00Z",
    "tema": "politica"
   }
  ]
