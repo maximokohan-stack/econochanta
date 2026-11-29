@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T17:15:44.154168Z",
+ "actualizado": "2026-11-29T23:26:46.017425Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 16
+   "n": 13
   },
   {
    "medio": "Infobae",
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 21
+   "n": 15
   },
   {
    "medio": "Perfil",
@@ -60,25 +60,130 @@
  ],
  "items": [
   {
-   "titulo": "Las sorpresas que revela la medición de la pobreza desde los años setenta",
+   "titulo": "El giro a la derecha en España acerca a Milei al segundo mayor inversor del país",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-giro-a-la-derecha-en-espana-acerca-a-milei-al-segundo-mayor-inversor-del-pais-aVhyD1O8Ox98",
+   "fecha": "2026-11-29T23:13:32Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento de despidos y alarma en las fábricas",
    "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/29/las-sorpresas-que-revela-la-medicion-de-la-pobreza-desde-los-anos-setenta/",
-   "fecha": "2026-11-29T16:58:48Z",
+   "url": "https://www.infobae.com/economia/2026/11/29/se-profundiza-la-crisis-de-un-sector-clave-del-agro-desplome-de-ventas-aumento-de-despidos-y-alarma-en-las-fabricas/",
+   "fecha": "2026-11-29T23:05:19Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Inteligencia Artificial: 7 recomendaciones  para que los países en desarrollo no pierdan el tren",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/29/inteligencia-artificial-7-recomendaciones-para-que-los-paises-en-desarrollo-no-pierdan-el-tren/",
+   "fecha": "2026-11-29T22:52:40Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "Argentina LNG: mañana firma la mayor inversión privada de la historia argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/",
+   "fecha": "2026-11-29T22:04:29Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Las luces amarillas que dos gigantes de Wall Street encendieron para el plan Caputo",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/470062-que-anticipa-el-gigante-barclays-para-dolar-y-bonos-en-argentna",
+   "fecha": "2026-11-29T22:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Caputo negocia un respaldo de EE.UU. para financiar una recompra de deuda",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-negocia-un-respaldo-de-estados-unidos-para-financiar-una-recompra-de-deuda-nid29112026/",
+   "fecha": "2026-11-29T21:55:53Z",
+   "tema": "politica"
   },
   {
    "titulo": "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más grande de una empresa familiar es la unidad”",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026/",
-   "fecha": "2026-11-29T16:54:31Z",
+   "fecha": "2026-11-29T21:44:29Z",
    "tema": "empresas"
+  },
+  {
+   "titulo": "Los argentinos se dolarizaron por más de US$ 39.000 millones entre compra de billetes, bonos y futuros",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/los-argentinos-se-dolarizaron-por-mas-de-us-39.000-millones-entre-compra-de-billetes-bonos-y-futuros-aQvF80s5JkhG",
+   "fecha": "2026-11-29T21:21:21Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Qué factores pueden limitar el impulso exportador del agro, la energía y la minería argentinas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/29/que-factores-pueden-limitar-el-impulso-exportador-del-agro-la-energia-y-la-mineria-argentinas/",
+   "fecha": "2026-11-29T21:20:37Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los fondos fiduciarios eliminados, los que no se ejecutan para financiar al Tesoro y el pedido del FMI que el Gobierno incumplió",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/fondos-fiduciarios-y-el-pedido-del-fmi-amka18x5Acna",
+   "fecha": "2026-11-29T20:55:21Z",
+   "tema": "politica"
   },
   {
    "titulo": "El salario real cayó hasta 24% desde fines de 2023 cuando se descuentan los gastos fijos del hogar",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/11/29/el-salario-real-cayo-hasta-24-desde-fines-de-2023-cuando-se-descuentan-los-gastos-fijos-del-hogar/",
-   "fecha": "2026-11-29T16:24:00Z",
+   "fecha": "2026-11-29T20:54:52Z",
    "tema": "actividad"
+  },
+  {
+   "titulo": "La Bolsa española, ante las urnas: qué esperar de los mercados tras los resultados electorales",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-bolsa-espanola-ante-las-urnas-que-esperar-de-los-mercados-tras-las-elecciones-en-espana-aOBo55O4MiPw",
+   "fecha": "2026-11-29T20:24:09Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+   "fecha": "2026-11-29T20:04:48Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Crisis salarial: siete de cada diez trabajadores argentinos no cubren la canasta básica familiar",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542",
+   "fecha": "2026-11-29T18:48:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Las sorpresas que revela la medición de la pobreza desde los años setenta",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/29/las-sorpresas-que-revela-la-medicion-de-la-pobreza-desde-los-anos-setenta/",
+   "fecha": "2026-11-29T18:42:48Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cuáles son las fuentes de “dinero estable” que propone Horacio Liendo para ordenar la economía argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/29/cuales-son-las-fuentes-de-dinero-estable-que-propone-horacio-liendo-para-ordenar-la-economia-argentina/",
+   "fecha": "2026-11-29T18:17:42Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "A pesar de la suba del dólar, el campo solo vende lo necesario y baja sus expectativas de inversiones",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/a-pesar-de-la-suba-del-dolar-el-campo-solo-vende-lo-necesario-y-baja-sus-expectativas-de-inversiones-afaAO4Y0HxvR",
+   "fecha": "2026-11-29T18:11:14Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "¿Cuánto cuesta viajar a Santiago del Estero para ver Boca vs. Platense en la final de la Copa Argentina?",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/cuanto-cuesta-viajar-santiago-del-estero-ver-boca-vs-platense-la-final-la-copa-argentina-n6349979",
+   "fecha": "2026-11-29T17:00:00Z",
+   "tema": "otros"
   },
   {
    "titulo": "El FMI no pondrá obstáculos en el año electoral, aunque insistirá con un dólar más flexible",
@@ -242,13 +347,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
-   "fecha": "2026-11-29T13:18:35Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "A cuánto abre el dólar el lunes 30 de noviembre",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-30-de-noviembre-nid28112026/",
@@ -319,25 +417,11 @@
    "tema": "empresas"
   },
   {
-   "titulo": "Más madera para el euríbor: sube en noviembre al 3,31% y eleva en 1.240 euros anuales el coste medio de las hipotecas tras dispararse un 49% en un año",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/",
-   "fecha": "2026-11-29T11:49:20Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La mano visible de Karina y la tregua libertaria con las fábricas",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/la-mano-visible-de-karina-y-la-tregua-libertaria-con-las-fabricas-nid29112026/",
    "fecha": "2026-11-29T11:20:33Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 29 de noviembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-29-de-noviembre-nid29112026/",
-   "fecha": "2026-11-29T10:02:00Z",
-   "tema": "dolar"
   },
   {
    "titulo": "Qué productos están dejando de comprar los argentinos para cuidar el bolsillo",
@@ -480,20 +564,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo poco que queda del presupuesto",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/seis-de-cada-diez-pesos-ya-tienen-dueno-la-politica-se-grita-y-se-pelea-por-lo-poco-que-queda-del-nid29112026/",
-   "fecha": "2026-11-29T04:05:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Hernán Lacunza: “El estancamiento de la actividad económica es producto de usar el dólar como ancla”",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/hernan-lacunza-el-estancamiento-la-actividad-economica-es-producto-usar-el-dolar-como-ancla-n6350394",
-   "fecha": "2026-11-29T03:00:00Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Daniel Marx, sobre el 2001: \"No sé si había conciencia de la profundidad del problema en la Argentina\"",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/daniel-marx-el-2001-no-se-si-habia-conciencia-la-profundidad-del-problema-la-argentina-n6350192",
@@ -506,6 +576,13 @@
    "url": "https://www.ambito.com/economia/swap-china-el-apresurado-anuncio-luis-caputo-y-el-gesto-que-pekin-espera-javier-milei-n6350344",
    "fecha": "2026-11-29T03:00:00Z",
    "tema": "politica"
+  },
+  {
+   "titulo": "Hernán Lacunza: “El estancamiento de la actividad económica es producto de usar el dólar como ancla”",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/hernan-lacunza-el-estancamiento-la-actividad-economica-es-producto-usar-el-dolar-como-ancla-n6350394",
+   "fecha": "2026-11-29T03:00:00Z",
+   "tema": "dolar"
   },
   {
    "titulo": "Plazo fijo a 30 días: cuánto paga cada banco por un depósito de $ 200.000",
@@ -620,13 +697,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "Es argentino, vive en uno de los destinos más populares de Brasil y mostró cuánto gasta por mes",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/es-argentino-vive-en-uno-de-los-destinos-mas-populares-de-brasil-y-mostro-cuanto-gasta-por-mes/",
-   "fecha": "2026-11-28T12:43:13Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Verde desesperanza",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/verde-desesperanza-aNuHG1o6Xskv",
@@ -683,46 +753,11 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "El salto del riesgo país cerró una canilla clave de dólares y el Gobierno apuesta a tres factores para volver a comprar reservas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/el-salto-del-riesgo-pais-cerro-una-canilla-clave-de-dolares-y-el-gobierno-apuesta-a-tres-factores-para-volver-a-comprar-reservas/",
-   "fecha": "2026-11-28T06:26:45Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "El plan del Gobierno para pagar la deuda en enero tiene respuesta y un costo: las reservas del Banco Central",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/el-plan-del-gobierno-para-pagar-la-deuda-en-enero-tiene-respuesta-y-un-costo-las-reservas-del-banco-central/",
-   "fecha": "2026-11-28T06:26:30Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Caputo multiplicó apariciones para calmar mercados, pero sigue la presión al dólar",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/caputo-multiplico-apariciones-para-calmar-mercados-pero-sigue-la-presion-al-dolar-aWz0t2r240GR",
    "fecha": "2026-11-28T06:20:07Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "La AGN alertó por el riesgo de embargo del oro en Londres",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-agn-confirmo-que-el-oro-del-banco-central-esta-en-londres-a0Yb10d0IXWH",
-   "fecha": "2026-11-28T03:36:51Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Ogilvy, Caputo y la estrategia de la elusión: sin respuesta, se confunde la pregunta",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/columnistas/ogilvy-caputo-y-la-estrategia-de-la-elusion-sin-respuesta-se-confunde-la-pregunta-a2vWS2C2nwzE",
-   "fecha": "2026-11-28T03:15:12Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La economía lleva 15 años de estancamiento: ¿por qué la recesión bajo el gobierno de Javier Milei es diferente?",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-lleva-15-anos-estancamiento-por-que-la-recesion-el-gobierno-javier-milei-es-diferente-n6350143",
-   "fecha": "2026-11-28T03:00:00Z",
-   "tema": "politica"
   },
   {
    "titulo": "Más allá del turismo: cómo República Dominicana busca convertirse en un hub logístico del Caribe",
@@ -732,11 +767,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Lula-Lav",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/columnistas/lula-lav-aP86X1s2TpjP",
-   "fecha": "2026-11-28T02:55:00Z",
-   "tema": "otros"
+   "titulo": "La economía lleva 15 años de estancamiento: ¿por qué la recesión bajo el gobierno de Javier Milei es diferente?",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-lleva-15-anos-estancamiento-por-que-la-recesion-el-gobierno-javier-milei-es-diferente-n6350143",
+   "fecha": "2026-11-28T03:00:00Z",
+   "tema": "politica"
   },
   {
    "titulo": "El dólar y el riesgo país cayeron y el Gobierno cree que las turbulencias ya son historia",
@@ -744,90 +779,6 @@
    "url": "https://www.iprofesional.com/finanzas/470332-el-dolar-y-el-riesgo-pais-cayeron-y-el-gobierno-cree-que-las-turbulencias-ya-son-historia",
    "fecha": "2026-11-27T23:43:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "Coto se suma al Black Friday con hasta 30% de descuento en electrodomésticos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/470279-coto-se-suma-al-black-friday-con-hasta-30-de-descuento-en-electrodomesticos",
-   "fecha": "2026-11-27T23:20:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: qué alternativas tiene la Argentina ante la falta de financiamiento externo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-que-alternativas-tiene-la-argentina-ante-la-falta-de-financiamiento-externo-aWZbB6N5pWkn",
-   "fecha": "2026-11-27T23:00:35Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Plazo fijo a 30 días: cuánto más pagan los bancos a quienes no son clientes",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/plazo-fijo-30-dias-cuanto-mas-pagan-los-bancos-quienes-no-son-clientes-n6349807",
-   "fecha": "2026-11-27T23:00:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "RDEco: cómo el financiamiento de largo plazo puede sostener proyectos en medio de una crisis económica",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-como-el-financiamiento-de-largo-plazo-puede-sostener-proyectos-en-medio-de-una-crisis-economica-aYWZz7U4Tz0r",
-   "fecha": "2026-11-27T22:55:13Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Exportaciones del agro saltaron más del 20% y alcanzaron los u$s5.700 millones en octubre",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/465531-exportaciones-del-agro-saltaron-mas-del-20-y-alcanzaron-los-5700-millones-dolares-en-octubre",
-   "fecha": "2026-11-27T22:20:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Turismo: el déficit se redujo 41% en octubre y los viajes de argentinos al exterior acumulan 10 meses de caída",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/turismo-el-deficit-se-redujo-41-octubre-y-los-viajes-argentinos-al-exterior-acumulan-10-meses-caida-n6350222",
-   "fecha": "2026-11-27T22:16:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Se acelera la dolarización pre-electoral y ya supera los u$s2.500 millones mensuales",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/470319-dolar-argentinos-ya-compran-mas-de-us2500-millones-por-mes",
-   "fecha": "2026-11-27T21:38:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cómo combinar promos de ANSES y bancos para ahorrar $40.000 este fin de mes",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/470318-como-combinar-promos-de-anses-y-bancos-para-ahorrar-40-000-este-fin-de-mes",
-   "fecha": "2026-11-27T21:21:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Dejó el colegio, se fundió 4 veces y hoy es dueño de la cadena de supermercados Diarco",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/470313-dejo-el-colegio-se-fundio-4-veces-y-hoy-es-dueno-de-la-cadena-de-supermercados-diarco",
-   "fecha": "2026-11-27T20:37:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El BCRA aprovecha el viento a favor y vuelve a comprar dólares tras cuatro ruedas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/470303-bcra-aprovecho-viento-a-favor-y-volvio-a-comprar-dolares-tras-4-ruedas",
-   "fecha": "2026-11-27T20:17:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Cuánto cobrarán los empleados de la construcción en diciembre de 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/cuanto-cobraran-los-empleados-la-construccion-diciembre-2026-n6350181",
-   "fecha": "2026-11-27T20:09:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Cuánto cobrarán los empleados de Comercio en diciembre de 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/cuanto-cobraran-los-empleados-comercio-diciembre-2026-n6350162",
-   "fecha": "2026-11-27T19:54:00Z",
-   "tema": "otros"
   }
  ]
 }
