@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:26:46.017425Z",
+ "actualizado": "2026-11-30T07:20:47.058841Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -50,15 +50,127 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 15
+   "n": 14
   },
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 25
+   "n": 22
   }
  ],
  "items": [
+  {
+   "titulo": "La carne argentina se encamina a su mejor año de exportaciones en más de 100 años",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/la-carne-argentina-se-encamina-a-su-mejor-ano-de-exportaciones-en-mas-de-100-anos/",
+   "fecha": "2026-11-30T06:31:20Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Inflación de noviembre: las consultoras recortaron sus proyecciones y ahora apuntan al 1,8 por ciento",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/",
+   "fecha": "2026-11-30T05:45:26Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Salto del dólar: hubo una mejora acotada de la competitividad cambiaria y la brecha quedó en 10 por ciento",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/salto-del-dolar-hubo-una-mejora-acotada-de-la-competitividad-cambiaria-y-la-brecha-quedo-en-10-por-ciento/",
+   "fecha": "2026-11-30T05:45:02Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Las menores distorsiones comerciales y cambiarias le devolvieron al campo más de USD 8.000 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/las-menores-distorsiones-comerciales-y-cambiarias-le-devolvieron-al-campo-mas-de-usd-8000-millones/",
+   "fecha": "2026-11-30T05:44:35Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Proyectan cuántos dólares aportará el agro en 2027: sería el segundo mayor registro histórico",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/proyectan-cuantos-dolares-aportara-el-agro-en-2027-seria-el-segundo-mayor-registro-historico/",
+   "fecha": "2026-11-30T05:44:21Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las consultoras siguen siendo cautas con la reelección presidencial: no ven reactivación de la economía en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/las-consultoras-siguen-siendo-cautas-con-la-reeleccion-presidencial-no-ven-reactivacion-de-la-economia-en-2027/",
+   "fecha": "2026-11-30T05:44:01Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Anunciaron una bonificación del 50% las tarifas de gas y las boletas de luz tendrán un descuento del 25%: a quiénes alcanza",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/anunciaron-una-bonificacion-del-50-las-tarifas-de-gas-y-las-boletas-de-luz-tendran-un-descuento-del-25-a-quienes-alcanza/",
+   "fecha": "2026-11-30T05:38:12Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El Gobierno otorgará un extra a quienes perciban la Prestación Alimentar y confirmó el pago del bono para jubilados",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/30/el-gobierno-otorgara-un-extra-a-quienes-perciban-la-prestacion-alimentar-y-confirmo-el-pago-del-bono-para-jubilados/",
+   "fecha": "2026-11-30T05:31:09Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El Gobierno postergó hasta enero de 2027 la suba de los impuestos a los combustibles",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-gobierno-postergo-hasta-enero-de-2027-la-suba-de-los-impuestos-a-los-combustibles-nid30112026/",
+   "fecha": "2026-11-30T04:23:40Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El Gobierno confirmó el bono previsional de diciembre para jubilados y pensionados",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-gobierno-confirmo-el-bono-previsional-de-diciembre-para-jubilados-y-pensionados-nid30112026/",
+   "fecha": "2026-11-30T04:12:04Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "32 fotos del cóctel por el lanzamiento del proyecto Argentina LNG",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/fotos/2026/11/30/32-fotos-del-coctel-por-el-lanzamiento-del-proyecto-argentina-lng/",
+   "fecha": "2026-11-30T03:21:39Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Argentina LNG: este lunes firma la mayor inversión privada de la historia argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/",
+   "fecha": "2026-11-30T03:07:23Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Wall Street cambió de rumbo ¿es el fin de la corrección y del mercado bear de las tecnológicas?",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/wall-street-cambio-rumbo-es-el-fin-la-correccion-y-del-mercado-bear-las-tecnologicas-n6350608",
+   "fecha": "2026-11-30T03:00:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más grande de una empresa familiar es la unidad”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026/",
+   "fecha": "2026-11-30T02:34:41Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Tenía 100 años: murió Martín Lizaso Bilbao, hacedor de una época en la ganadería",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tenia-100-anos-murio-martin-lizaso-bilbao-hacedor-de-una-epoca-en-la-ganaderia-nid29112026/",
+   "fecha": "2026-11-30T01:45:54Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Panamá será sede del II Foro Eurolatino de Economía sobre comercio y competitividad",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/panama-sera-sede-del-ii-foro-eurolatino-de-economia-sobre-comercio-y-competitividad-nid29112026/",
+   "fecha": "2026-11-30T00:47:05Z",
+   "tema": "otros"
+  },
   {
    "titulo": "El giro a la derecha en España acerca a Milei al segundo mayor inversor del país",
    "medio": "Perfil",
@@ -81,13 +193,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Argentina LNG: mañana firma la mayor inversión privada de la historia argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/",
-   "fecha": "2026-11-29T22:04:29Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "Las luces amarillas que dos gigantes de Wall Street encendieron para el plan Caputo",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/470062-que-anticipa-el-gigante-barclays-para-dolar-y-bonos-en-argentna",
@@ -100,13 +205,6 @@
    "url": "https://www.lanacion.com.ar/economia/caputo-negocia-un-respaldo-de-estados-unidos-para-financiar-una-recompra-de-deuda-nid29112026/",
    "fecha": "2026-11-29T21:55:53Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más grande de una empresa familiar es la unidad”",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026/",
-   "fecha": "2026-11-29T21:44:29Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Los argentinos se dolarizaron por más de US$ 39.000 millones entre compra de billetes, bonos y futuros",
@@ -149,6 +247,13 @@
    "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
    "fecha": "2026-11-29T20:04:48Z",
    "tema": "empresas"
+  },
+  {
+   "titulo": "Plazo fijo en dólares: cuánto rinde u$s10.000 a 30 días y por qué pierde contra la inflación de EE.UU.",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-rinde-us10000-30-dias-y-que-pierde-contra-la-inflacion-eeuu-n6350089",
+   "fecha": "2026-11-29T20:00:00Z",
+   "tema": "inflacion"
   },
   {
    "titulo": "Crisis salarial: siete de cada diez trabajadores argentinos no cubren la canasta básica familiar",
@@ -396,34 +501,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-nino-del-calor-agobiante-a-las-heladas-advierten-sobre-fenomenos-extremos-nid28112026/",
-   "fecha": "2026-11-29T12:01:58Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Despegó como piloto, apostó todo a una empresa de pulverización y a los 73 años maneja una potencia con miles de hectáreas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/despego-como-piloto-aposto-todo-a-una-empresa-de-pulverizacion-y-a-los-73-anos-maneja-una-potencia-nid28112026/",
-   "fecha": "2026-11-29T12:00:54Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Inversión de US$20 millones: una empresa familiar inauguró una fábrica para procesar 500 toneladas diarias de madera y vender al mundo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/inversion-de-us20-millones-una-empresa-familiar-inauguro-una-fabrica-para-procesar-500-toneladas-nid28112026/",
-   "fecha": "2026-11-29T11:59:13Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La mano visible de Karina y la tregua libertaria con las fábricas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-mano-visible-de-karina-y-la-tregua-libertaria-con-las-fabricas-nid29112026/",
-   "fecha": "2026-11-29T11:20:33Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Qué productos están dejando de comprar los argentinos para cuidar el bolsillo",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/470212-bebidas-alimentos-y-limpieza-en-que-recortan-gastos-los-argentinos",
@@ -543,13 +620,6 @@
    "tema": "empresas"
   },
   {
-   "titulo": "Movilidad jubilatoria: Las diferencias judiciales que debe definir la Corte",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/11/29/movilidad-jubilatoria-las-diferencias-judiciales-que-debe-definir-la-corte/",
-   "fecha": "2026-11-29T05:09:02Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Los vencimientos de deuda generan dolor de cabeza en el Gobierno: el swap se usará para julio",
    "medio": "Perfil",
    "url": "https://www.perfil.com/columnistas/los-vencimientos-de-deuda-generan-dolor-de-cabeza-en-el-gobierno-el-swap-se-usara-para-julio-adpAa5K1vkRY",
@@ -599,20 +669,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "La recesión técnica dejó un “arrastre estadístico” positivo para el cierre del año, según un informe privado",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/la-recesion-tecnica-dejo-un-arrastre-estadistico-positivo-para-el-cierre-del-ano-segun-un-informe-privado/",
-   "fecha": "2026-11-28T23:51:03Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El fundador de Binance reconoció que la “complacencia” de los líderes de la empresa facilitó el ataque por USD 6.300 millones",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/el-fundador-de-binance-reconocio-que-la-complaciencia-de-los-lideres-de-la-empresa-facilito-el-ataque-por-usd-6300-millones/",
-   "fecha": "2026-11-28T22:51:01Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "La tablita comparativa de precios de Caputo: \"Pasamos a tener los de un país normal\"",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/470360-la-tablita-comparativa-de-precios-de-caputo-pasamos-a-tener-los-de-un-pais-normal",
@@ -620,39 +676,11 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Fuerte crítica a las políticas pesquera y naval del gobierno en la botadura de un buque en Mar del Plata",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/fuerte-critica-a-las-politicas-pesquera-y-naval-del-gobierno-en-la-botadura-de-un-buque-en-mar-del-plata/",
-   "fecha": "2026-11-28T21:28:26Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Argentina quedó fuera del top 100 de proyección de crecimiento económico en 2026 del FMI",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/argentina-quedo-fuera-del-top-100-de-proyeccion-de-crecimiento-economico-en-2026-del-fmi/",
-   "fecha": "2026-11-28T21:12:00Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Economía fría, deuda y elecciones, los riesgos que 3 gigantes financieros ven en Argentina",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/470061-3-grandes-riesgos-que-ven-tres-bancos-globales-para-la-economia-argentina",
    "fecha": "2026-11-28T21:00:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Salarios: la suba supera a la inflación, pero abre una nueva tensión sobre costos y competitividad",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/salarios-la-suba-supera-a-la-inflacion-pero-abre-una-nueva-tension-sobre-costos-y-competitividad/",
-   "fecha": "2026-11-28T19:25:48Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Vaca Muerta: por qué es el principal recurso económico de la Argentina para frenar el proyecto petrolero en Malvinas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/vaca-muerta-el-principal-recurso-economico-de-la-argentina-para-frenar-el-proyecto-petrolero-en-malvinas/",
-   "fecha": "2026-11-28T18:23:33Z",
-   "tema": "empresas"
   },
   {
    "titulo": "El diario íntimo del Papa Francisco en Argentina: cuándo sale, cuánto cuesta y dónde comprarlo",
@@ -669,25 +697,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Tras la recesión técnica: cómo se fundamentan las proyecciones de crecimiento del PBI para 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/tras-la-recesion-tecnica-como-se-fundamentan-las-proyecciones-de-crecimiento-del-pbi-para-2027/",
-   "fecha": "2026-11-28T16:40:04Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Sueldos de comercio: cuánto cobran por noviembre y diciembre con el bono, el aumento y el aguinaldo",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/470355-empleados-de-comercio-sueldos-de-noviembre-y-diciembre-2026",
    "fecha": "2026-11-28T15:00:00Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "Entrevista al CEO de Binance tras el ataque: “Queremos que toda la industria entienda las vulnerabilidades que provoca la IA”",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/11/28/entrevista-al-ceo-de-binance-tras-el-ataque-queremos-que-toda-la-industria-entienda-las-vulnerabilidades-que-provoca-la-ia/",
-   "fecha": "2026-11-28T14:03:10Z",
-   "tema": "actividad"
   },
   {
    "titulo": "Jubilación y aguinaldo en diciembre: cuánto se cobra y cómo calcula ANSES el haber",
@@ -736,48 +750,6 @@
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/caputo-multiplico-sus-apariciones-para-calmar-a-los-mercados-pero-el-dolar-sigue-bajo-presion-a1r1V1t3y6IA",
    "fecha": "2026-11-28T10:20:10Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Vaca Narvaja pidió a China impulsar el desarrollo del Sur Global",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/vaca-narvaja-pidio-a-china-impulsar-el-desarrollo-del-sur-global-a2D0w3Z3J2EZ",
-   "fecha": "2026-11-28T07:14:08Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Un 2027 complejo para salir de la recesión que el Indec ya confirmó",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/un-2027-complejo-para-salir-de-la-recesion-que-el-indec-ya-confirmo-acMIS3q2LI17",
-   "fecha": "2026-11-28T07:12:28Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Caputo multiplicó apariciones para calmar mercados, pero sigue la presión al dólar",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/caputo-multiplico-apariciones-para-calmar-mercados-pero-sigue-la-presion-al-dolar-aWz0t2r240GR",
-   "fecha": "2026-11-28T06:20:07Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Más allá del turismo: cómo República Dominicana busca convertirse en un hub logístico del Caribe",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/mas-alla-del-turismo-como-republica-dominicana-busca-convertirse-un-hub-logistico-del-caribe-n6350138",
-   "fecha": "2026-11-28T03:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La economía lleva 15 años de estancamiento: ¿por qué la recesión bajo el gobierno de Javier Milei es diferente?",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-lleva-15-anos-estancamiento-por-que-la-recesion-el-gobierno-javier-milei-es-diferente-n6350143",
-   "fecha": "2026-11-28T03:00:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El dólar y el riesgo país cayeron y el Gobierno cree que las turbulencias ya son historia",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/470332-el-dolar-y-el-riesgo-pais-cayeron-y-el-gobierno-cree-que-las-turbulencias-ya-son-historia",
-   "fecha": "2026-11-27T23:43:00Z",
    "tema": "dolar"
   }
  ]
