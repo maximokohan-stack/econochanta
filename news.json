@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T00:20:20.570852Z",
+ "actualizado": "2026-12-05T06:56:40.672992Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,132 @@
   }
  ],
  "items": [
+  {
+   "titulo": "Cómo se reparten los US$50.000 millones de Argentina LNG",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/",
+   "fecha": "2026-12-05T05:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El factor económico detrás de la suspensión de las PASO: qué busca evitar el Gobierno y el antecedente que sacudió al dólar",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/el-factor-economico-detras-de-la-suspension-de-las-paso-que-busca-evitar-el-gobierno-y-el-antecedente-que-sacudio-al-dolar/",
+   "fecha": "2026-12-05T04:47:07Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Riesgo país y errores del pasado: qué es la “prima de castigo” y cuánto tiempo cree el Gobierno que Argentina la seguirá pagando",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/riesgo-pais-y-errores-del-pasado-que-es-la-prima-de-castigo-y-cuanto-tiempo-cree-el-gobierno-que-argentina-la-seguira-pagando/",
+   "fecha": "2026-12-05T04:46:49Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas del país",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+   "fecha": "2026-12-05T04:46:27Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Autos híbridos y eléctricos: por qué la asignación del cupo 2027 se retrasó una semana",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/autos-hibridos-y-electricos-por-que-la-asignacion-del-cupo-2027-se-retraso-una-semana/",
+   "fecha": "2026-12-05T04:46:07Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Semana financiera: el riesgo país bajó tras varias ruedas de tensión, el dólar siguió firme y las acciones rebotaron al cierre",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
+   "fecha": "2026-12-05T04:45:03Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El sendero de la economía y las elecciones del próximo año",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/05/el-sendero-de-la-economia-y-las-elecciones-del-proximo-ano/",
+   "fecha": "2026-12-05T04:44:43Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "¿Qué explica las variaciones del riesgo país?",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/05/que-explica-las-variaciones-del-riesgo-pais/",
+   "fecha": "2026-12-05T04:44:08Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Minería: el empleo que no estamos midiendo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/05/mineria-el-empleo-que-no-estamos-midiendo/",
+   "fecha": "2026-12-05T04:43:50Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La OCDE recortó al 0,8% su previsión de crecimiento para la Argentina en 2026",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/actualidad/la-ocde-recorto-al-08-su-prevision-de-crecimiento-para-la-argentina-en-2026-aRat68o9bod6",
+   "fecha": "2026-12-05T03:59:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Mercado Banco, el nuevo gigante que ni un gobierno opositor podrá frenar",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/columnistas/mercado-banco-el-nuevo-gigante-que-ni-un-gobierno-opositor-podra-frenar-a2s4E6w6tSgR",
+   "fecha": "2026-12-05T03:34:14Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "2027: el año de cambiar las estructuras, no solo las herramientas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/2027-el-ano-de-cambiar-las-estructuras-no-solo-las-herramientas-nid05122026/",
+   "fecha": "2026-12-05T03:19:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Katya Gorchinskaya: “La transformación mediante IA no es un problema tecnológico, sino de liderazgo y organización”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/katya-gorchinskaya-la-transformacion-mediante-ia-no-es-un-problema-tecnologico-sino-de-liderazgo-y-nid05122026/",
+   "fecha": "2026-12-05T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los salarios formales se recuperan, pero el ingreso familiar disponible sigue en caída",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/los-salarios-formales-se-recuperan-pero-el-ingreso-familiar-disponible-sigue-caida-n6352821",
+   "fecha": "2026-12-05T03:00:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Asignaciones familiares SUAF en diciembre 2026: cuánto se cobra por hijo y nuevos topes",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/471165-gnaciones-familiares-suaf-en-diciembre-2026-cuanto-se-cobra-por-hijo-y-nuevos-topes",
+   "fecha": "2026-12-05T02:05:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "YPF aplicará a las garrafas el sistema que usa para amortiguar los aumentos de los combustibles",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/ypf-aplicara-las-garrafas-el-sistema-que-usa-amortiguar-los-aumentos-los-combustibles-n6352864",
+   "fecha": "2026-12-05T01:21:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Aire acondicionado que no enfría: cuánto cuesta arreglarlo y cuándo conviene comprar uno nuevo",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/aire-acondicionado-que-no-enfria-cuanto-cuesta-arreglarlo-y-cuando-conviene-comprar-uno-nuevo-n6352642",
+   "fecha": "2026-12-05T01:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Avanza la fusión entre VALO y PPI que cambiará el mapa financiero en la City",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/471163-avanza-la-fusion-entre-valo-y-ppi-que-revolucionara-el-mapa-financiero-en-la-city",
+   "fecha": "2026-12-05T00:19:00Z",
+   "tema": "otros"
+  },
   {
    "titulo": "YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles",
    "medio": "Infobae",
@@ -641,13 +767,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "La industria argentina registró la quinta peor caída del mundo desde 2023 y lideró el retroceso en el G20",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-industria-argentina-registro-la-quinta-peor-caida-del-mundo-desde-2023-y-lidero-el-retroceso-en-el-g20-aNkdM2P3R8WW",
-   "fecha": "2026-12-04T16:48:35Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Nvidia y otras acciones relacionadas con la IA arrastran a Wall Street a la baja en un creciente clima de volatilidad",
    "medio": "Infobae",
    "url": "https://www.infobae.com/estados-unidos/2026/12/04/nvidia-y-otras-acciones-relacionadas-con-la-ia-arrastran-a-wall-street-a-la-baja-en-un-creciente-clima-de-volatilidad/",
@@ -660,20 +779,6 @@
    "url": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
    "fecha": "2026-12-04T16:27:14Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Son policías del interior de Buenos Aires, se cansaron de la ciberdelincuencia y crearon una aplicación para combatir las estafas por WhatsApp",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/son-policias-del-interior-de-buenos-aires-se-cansaron-de-la-ciberdelincuencia-y-crearon-una-nid04122026/",
-   "fecha": "2026-12-04T16:25:30Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este viernes 4 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-viernes-4-de-diciembre-nid04122026/",
-   "fecha": "2026-12-04T16:23:15Z",
-   "tema": "mercados"
   },
   {
    "titulo": "La inteligencia artificial cambiará casi la mitad de las habilidades que demandan las empresas hacia 2032: cuáles son",
@@ -690,46 +795,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "4 cosas que tenés que saber sobre el nuevo Signature 27 de Motorola",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/4-cosas-que-tenes-que-saber-sobre-el-nuevo-signature-27-de-motorola-nid04122026/",
-   "fecha": "2026-12-04T16:10:13Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Domingo Cavallo reclamó liberar por completo el mercado cambiario y advirtió que el temor a una devaluación frena la economía",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/cavallo-reclamo-liberar-por-completo-el-mercado-cambiario-y-advirtio-que-el-temor-a-una-devaluacion-frena-la-economia-aLbYp4w3juUu",
-   "fecha": "2026-12-04T16:10:13Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Lula da Silva criticó a los socios del Mercosur y dijo que Brasil negociará por su cuenta con terceros países: “Se está cruzando una línea roja”",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/04/lula-da-silva-critico-a-los-socios-del-mercosur-y-dijo-que-brasil-negociara-por-su-cuenta-con-terceros-paises-se-esta-cruzando-una-linea-roja/",
-   "fecha": "2026-12-04T15:43:43Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cayó el empleo en EEUU y sorprendió al mercado, pero no cambian las expectativas de suba de tasas de la Fed",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/cayo-el-empleo-eeuu-y-sorprendio-al-mercado-pero-no-cambian-las-expectativas-suba-tasas-la-fed-n6352601",
    "fecha": "2026-12-04T15:24:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Cortes de luz en el verano: los planes de las distribuidoras del AMBA para enfrentar un nuevo récord de demanda eléctrica",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/cortes-de-luz-en-el-verano-los-planes-de-las-distribuidoras-del-amba-para-enfrentar-un-nuevo-record-de-demanda-electrica/",
-   "fecha": "2026-12-04T15:17:27Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Estados Unidos redujo 6.000 puestos de trabajo en noviembre y el crecimiento salarial fue débil",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/04/estados-unidos-redujo-6000-puestos-de-trabajo-en-noviembre-y-el-crecimiento-salarial-fue-debil/",
-   "fecha": "2026-12-04T15:11:17Z",
-   "tema": "otros"
   },
   {
    "titulo": "4 días sin bancos en la Argentina: qué trámites pueden realizarse por home banking y cómo retirar dinero",
@@ -758,76 +828,6 @@
    "url": "https://www.iprofesional.com/negocios/471083-activan-insolito-boicot-a-manteca-tonadita-y-el-mantecol-por-certificar-en-medio-oriente",
    "fecha": "2026-12-04T14:26:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "La industria argentina tuvo la quinta peor caída del mundo desde 2023 y lidera el retroceso entre los países del G20",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/la-industria-argentina-tuvo-la-quinta-peor-caida-del-mundo-desde-2023-y-lidera-el-retroceso-entre-los-paises-del-g20/",
-   "fecha": "2026-12-04T14:17:22Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Martín Redrado advirtió sobre la tensión financiera y la caída de la economía: \"El equipo tiene fatiga de materiales\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/martin-redrado-advirtio-la-tension-financiera-y-la-caida-la-el-equipo-tiene-fatiga-materiales-n6352576",
-   "fecha": "2026-12-04T14:14:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cuándo se paga el aguinaldo de diciembre 2026 y cómo calcular el monto que vas a recibir",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471078-aguinaldo-de-diciembre-2026-como-calcular-cuanto-cobras-y-cuando-se-paga",
-   "fecha": "2026-12-04T13:38:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La Unión Europea impuso aranceles a las importaciones de neumáticos y otros productos procedentes de China",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/america/mundo/2026/12/04/la-union-europea-impuso-aranceles-a-las-importaciones-de-neumaticos-y-otros-productos-procedentes-de-china/",
-   "fecha": "2026-12-04T13:37:54Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Uruguay estrecha lazos con Corea del Sur, en medio de las tensiones regionales",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/uruguay/estrecha-lazos-corea-del-sur-medio-las-tensiones-regionales-n6352563",
-   "fecha": "2026-12-04T13:36:05Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La industria argentina cayó un 10,7% y quedó entre las cinco peores del mundo",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471076-la-industria-argentina-cayo-y-quedo-entre-las-peores-del-mundo",
-   "fecha": "2026-12-04T13:32:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El estrés económico volvió a crecer y solo uno de cada diez hogares tiene capacidad de ahorro, según la UCA",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/el-estres-economico-volvio-a-crecer-y-solo-uno-de-cada-diez-hogares-tiene-capacidad-de-ahorro-segun-la-uca/",
-   "fecha": "2026-12-04T13:28:35Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El Gobierno creará un consejo para medir la incidencia de los impuestos en los precios",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-gobierno-creara-un-consejo-medir-la-incidencia-los-impuestos-los-precios-n6352513",
-   "fecha": "2026-12-04T13:27:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La histórica El Amanecer vuelve a producir lácteos y prepara la reapertura de planta clave",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/471073-el-amanecer-vuelve-a-producir-y-prepara-reapertura-de-planta",
-   "fecha": "2026-12-04T13:26:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Con una caída de producción y exportaciones, la industria automotriz registró una leve mejora en las ventas de noviembre",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/con-una-caida-de-produccion-y-exportaciones-la-industria-automotriz-registro-una-leve-mejora-en-las-ventas-de-noviembre/",
-   "fecha": "2026-12-04T13:24:29Z",
-   "tema": "actividad"
   }
  ]
 }
