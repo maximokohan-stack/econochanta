@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:35:25.126010Z",
+ "actualizado": "2026-12-05T23:34:31.859235Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,11 +60,123 @@
  ],
  "items": [
   {
+   "titulo": "“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de la Patagonia",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/ni-sonaba-con-esto-invirtio-us200000-con-ocho-amigos-y-recupero-una-bodega-cerrada-de-la-patagonia-nid05122026/",
+   "fecha": "2026-12-05T23:11:06Z",
+   "tema": "otros"
+  },
+  {
    "titulo": "Menos turnos, cambios en las fábricas y más importaciones: así es la metamorfosis de una industria clave que busca subsistir",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/05/menos-turnos-cambios-en-las-fabricas-y-mas-importaciones-asi-es-la-metamorfosis-de-una-industria-clave-que-busca-subsistir/",
-   "fecha": "2026-12-05T17:27:38Z",
+   "fecha": "2026-12-05T23:06:30Z",
    "tema": "actividad"
+  },
+  {
+   "titulo": "Comercio con Brasil: noviembre mostró el primer aumento del déficit bilateral en un año, justo cuando se complica el Mercosur",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/comercio-con-brasil-noviembre-mostro-el-primer-aumento-del-deficit-bilateral-en-un-ano-justo-cuando-se-complica-el-mercosur/",
+   "fecha": "2026-12-05T22:45:03Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Plazo fijo: cuánto se obtiene al colocar $500.000 en un plazo fijo",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/plazo-fijo-cuanto-se-obtiene-al-colocar-500000-un-plazo-fijo-n6352270",
+   "fecha": "2026-12-05T22:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Beneficencia: ¿con tu plata o con la de los consumidores?",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/beneficencia-con-tu-plata-o-con-la-de-los-consumidores-nid05122026/",
+   "fecha": "2026-12-05T22:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Exportaciones agroindustriales a la Unión Europea crecieron y superaron u$s4.850 millones",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471187-exportaciones-agroindustriales-a-la-union-europea-crecieron-y-superaron-us4-850-millones",
+   "fecha": "2026-12-05T21:35:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Al Gobierno le faltan US$ 1.400 millones para la meta de reservas de diciembre, pero el respaldo de Estados Unidos sostiene el programa con el FMI",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/al-gobierno-le-faltan-us-1.400-millones-para-la-meta-de-reservas-de-diciembre-pero-el-respaldo-de-estados-unidos-sostiene-el-programa-con-el-fmi-axJKP4o1J4JX",
+   "fecha": "2026-12-05T21:30:37Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Luis Caputo se despegó del endeudamiento durante el Gobierno de Mauricio Macri: \"Finanzas solo ejecuta la orden\"",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/luis-caputo-se-despego-del-endeudamiento-el-gobierno-mauricio-macri-finanzas-solo-ejecuta-la-orden-n6352976",
+   "fecha": "2026-12-05T20:38:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Ley de Competitividad Financiera: cómo funcionará la compra y venta de cupones de tarjetas",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471188-ley-de-competitividad-financiera-como-funcionara-la-compra-y-venta-de-cupones-de-tarjetas",
+   "fecha": "2026-12-05T20:35:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Argentina empieza a ser un “player” global en el negocio del gas: detenta los dos mayores proyectos de GNL flotantes del mundo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
+   "fecha": "2026-12-05T20:24:52Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cadenas Frávega, On City y Cetrogar sufren niveles de morosidad sin precedentes",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471021-fravega-on-city-y-cetrogar-sufren-niveles-de-morosidad-sin-precedentes",
+   "fecha": "2026-12-05T20:15:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Más exportaciones y productividad: los cambios que redefinieron la economía argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/mas-exportaciones-y-productividad-los-cambios-que-redefinieron-la-economia-argentina/",
+   "fecha": "2026-12-05T19:15:29Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "En un raro tuit, Caputo tomó distancia de la política de endeudamiento de Macri",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471164-en-un-raro-tuit-caputo-tomo-distancia-de-la-politica-de-endeudamiento-de-macri",
+   "fecha": "2026-12-05T19:05:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Agustín Salvia cuestionó la metodología del INDEC y advirtió: \"No es autónomo, es como una secretaría\"",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/agustin-salvia-cuestiono-la-metodologia-del-indec-y-advirtio-no-es-autonomo-es-como-una-secretaria-n6352952",
+   "fecha": "2026-12-05T18:52:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Bitcoin llegó a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computación cuántica rompan su cifrado",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/bitcoin-llego-a-desplomarse-un-20-en-24-horas-por-el-temor-a-que-la-inteligencia-artificial-y-la-computacion-cuantica-rompan-su-cifrado-aCaXY6E7a9ha",
+   "fecha": "2026-12-05T18:26:04Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "A cuánto abre el dólar el miércoles 9 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-miercoles-9-de-diciembre-nid05122026/",
+   "fecha": "2026-12-05T18:01:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/05/cripto-colapso-bitcoin-cayo-20-en-las-ultimas-24-horas-y-30-en-la-ultima-semana/",
+   "fecha": "2026-12-05T17:54:38Z",
+   "tema": "mercados"
   },
   {
    "titulo": "A contramano de la motosierra, el gasto en personal de la SIDE creció muy por encima del resto del Estado",
@@ -114,13 +226,6 @@
    "url": "https://www.lanacion.com.ar/economia/compras-navidenas-los-argentinos-buscan-ofertas-cuotas-y-ayuda-de-la-ia-para-afrontar-las-fiestas-nid05122026/",
    "fecha": "2026-12-05T15:03:48Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/cripto-colapso-bitcoin-cayo-20-en-las-ultimas-24-horas-y-30-en-la-ultima-semana/",
-   "fecha": "2026-12-05T13:54:12Z",
-   "tema": "mercados"
   },
   {
    "titulo": "Consejos de Warren Buffett a los jóvenes: qué no ahorrar para la vejez, con quién trabajar, la integridad como requisito y los hábitos como destino",
@@ -648,13 +753,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Siete de cada diez empresas necesitaron crédito, pero la mitad no pudo acceder",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/siete-de-cada-diez-empresas-necesitaron-credito-pero-la-mitad-no-pudo-acceder-nid04122026/",
-   "fecha": "2026-12-04T21:44:09Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "Dólar 2027: el mercado anticipa si habrá que prepararse para la \"trampa del verano\"",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/471139-el-bcra-difundio-nuevos-pronosticos-de-45-economistas-sobre-dolar",
@@ -683,13 +781,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "El BCRA volvió a comprar dólares y ya suma casi u$s130 millones en lo que va del mes",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471140-el-bcra-volvio-a-comprar-dolares-y-ya-suma-casi-130-millones-dolares-en-lo-que-va-del-mes",
-   "fecha": "2026-12-04T21:24:00Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "“Este gobierno ya tocó el fondo de la olla”: la advertencia en RDEco sobre los límites del programa económico",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/este-gobierno-ya-toco-el-fondo-de-la-olla-la-advertencia-en-rdeco-sobre-los-limites-del-programa-economico-ajnxf7p3YAKB",
@@ -711,46 +802,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "El mercado descuenta una economía estancada para este año y un dólar arriba de $2.000 en 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mercado-descuenta-una-economia-estancada-para-este-ano-y-un-dolar-arriba-de-2.000-en-2027-ady4g1d1e8Y3",
-   "fecha": "2026-12-04T21:18:39Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "RDEco: por qué el Gobierno evita comprar más dólares y acumular reservas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-el-gobierno-evita-comprar-mas-dolares-y-acumular-reservas-a1cDb9x60kc3",
-   "fecha": "2026-12-04T21:16:41Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El crédito en pesos rebotó, pero sigue estancado en dólares",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-credito-en-pesos-reboto-pero-sigue-estancado-en-dolares-nid04122026/",
-   "fecha": "2026-12-04T21:04:41Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026/",
-   "fecha": "2026-12-04T21:00:05Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "¿Ya no conviene usar Pix en Brasil?: cómo la brecha impacta en el método de pago preferido para las vacaciones",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/04/ya-no-conviene-usar-pix-en-en-brasil-como-la-brecha-impacta-en-el-metodo-de-pago-preferido-para-las-vacaciones/",
    "fecha": "2026-12-04T20:31:26Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "Wall Street operará 23 horas al día: qué cambia para inversores de acciones y Cedear",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471127-wall-street-operara-23-horas-al-dia-que-cambia-para-inversores-de-acciones-y-cedear",
-   "fecha": "2026-12-04T20:15:00Z",
-   "tema": "mercados"
   },
   {
    "titulo": "La OCDE recortó la proyección de crecimiento para la Argentina: la mejora sería menor al 1% en 2026",
@@ -772,62 +828,6 @@
    "url": "https://www.ambito.com/economia/plazo-fijo-cuanto-rinde-colocar-1000000-30-dias-n6352277",
    "fecha": "2026-12-04T20:00:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "Christine Lagarde es elegida presidenta del Foro Económico Mundial",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/christine-lagarde-es-elegida-presidenta-del-foro-economico-mundial-n6352773",
-   "fecha": "2026-12-04T19:47:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Consumo inteligente: cómo impactará la IA en las compras de Navidad",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/consumo-inteligente-como-impactara-la-ia-en-las-compras-de-navidad/",
-   "fecha": "2026-12-04T19:27:10Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Federico Domínguez: “Si Milei sostiene el rumbo, Argentina puede ser un país desarrollado en diez años”",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/04/federico-dominguez-si-milei-sostiene-el-rumbo-argentina-puede-ser-un-pais-desarrollado-en-diez-anos/",
-   "fecha": "2026-12-04T19:03:38Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "YPF congela el precio de la garrafa y da 10% de descuento",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/471111-ypf-congela-precio-de-garrafa-y-da-10-por-ciento-descuento",
-   "fecha": "2026-12-04T18:42:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La OCDE mejoró su estimación de crecimiento para 2026 a pesar de la guerra en Medio Oriente",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-ocde-mejoro-su-estimacion-crecimiento-2026-pesar-la-guerra-medio-oriente-n6352719",
-   "fecha": "2026-12-04T18:30:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Las tarjetas de crédito vuelven a moverse, pero con una condición: cuotas y descuentos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471110-las-tarjetas-de-credito-se-usan-pero-con-una-condicion-cuotas-y-descuentos",
-   "fecha": "2026-12-04T18:20:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Baja el ABL y las patentes en CABA: cuánto se reduce el costo y qué trámite tengo que hacer",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/baja-el-abl-y-las-patentes-caba-cuanto-se-reduce-el-costo-y-que-tramite-tengo-que-hacer-n6352723",
-   "fecha": "2026-12-04T18:16:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La OCDE recortó su pronóstico de crecimiento para Argentina: prevé una suba menor al 1% en 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-ocde-recorto-su-pronostico-crecimiento-argentina-preve-una-suba-menor-al-1-2026-n6352697",
-   "fecha": "2026-12-04T18:09:00Z",
-   "tema": "otros"
   }
  ]
 }
