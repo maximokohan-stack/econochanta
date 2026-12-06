@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T17:31:30.482903Z",
+ "actualizado": "2026-12-06T23:42:33.073520Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 25
+   "n": 18
   },
   {
    "medio": "Infobae",
@@ -50,15 +50,134 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 22
+   "n": 19
   },
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 25
+   "n": 23
   }
  ],
  "items": [
+  {
+   "titulo": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/medido-al-dolar-financiero-el-peso-sufrio-en-30-dias-su-mayor-caida-desde-la-corrida-electoral-de-nid06122026/",
+   "fecha": "2026-12-06T23:29:55Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel de 2023",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-nueva-geografia-de-los-ingresos-nueve-provincias-ganan-y-el-resto-no-recupera-el-nivel-de-2023-nid06122026/",
+   "fecha": "2026-12-06T23:27:12Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La CGT respaldó a la UCA y cuestionó al Gobierno por sus ataques contra Agustín Salvia",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-cgt-respaldo-a-la-uca-y-cuestiono-al-gobierno-por-sus-ataques-contra-agustin-salvia-atE1M0G8QybE",
+   "fecha": "2026-12-06T22:35:51Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las provincias y la obra pública, las más golpeadas por el recorte del gasto en 2026",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/las-provincias-y-la-obra-publica-las-mas-golpeadas-por-el-recorte-del-gasto-en-2026-ah6615J7rMMA",
+   "fecha": "2026-12-06T22:34:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "A cuánto abre el dólar oficial tras el fin de semana largo luego de tocar un nuevo récord",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471210-a-cuanto-abre-el-dolar-oficial-tras-el-fin-de-semana-largo-de-tocar-un-nuevo-record",
+   "fecha": "2026-12-06T21:51:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Construir cuesta casi lo mismo en distintos barrios porteños, pero conviene hacerlo en los del norte",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/06/construir-cuesta-casi-lo-mismo-en-distintos-barrios-portenos-pero-conviene-hacerlo-en-los-del-norte/",
+   "fecha": "2026-12-06T21:32:25Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Banqueros y economistas prevén que el dólar aumentará más que los precios en 2027",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471149-bancos-preven-que-el-dolar-subira-mas-que-los-precios-en-2027",
+   "fecha": "2026-12-06T21:00:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta primera máquina la consideramos un laboratorio”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/gabriel-pinto-caceres-creador-de-la-ingeniosa-expendedora-de-carne-a-esta-primera-maquina-la-nid06122026/",
+   "fecha": "2026-12-06T20:56:47Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de la Patagonia",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/ni-sonaba-con-esto-invirtio-us200000-con-ocho-amigos-y-recupero-una-bodega-cerrada-de-la-patagonia-nid05122026/",
+   "fecha": "2026-12-06T20:38:37Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Comienza  a afianzarse un  nuevo modelo para la ganadería argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/comienza-a-afianzarse-un-nuevo-modelo-para-la-ganaderia-argentina-nid05122026/",
+   "fecha": "2026-12-06T20:37:09Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas que tenía Lázaro Báez",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tiene-52000-hectareas-buscan-probar-la-siembra-de-cultivos-en-una-de-las-estancias-mas-lujosas-de-nid06122026/",
+   "fecha": "2026-12-06T20:31:56Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cuál fue la evolución de los ingresos en los primeros 30 meses de gestión de Milei y cómo se compara con los 3 gobiernos anteriores",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/06/cual-fue-la-evolucion-de-los-ingresos-en-los-primeros-30-meses-de-gestion-de-milei-y-como-se-compara-con-gobiernos-anteriores/",
+   "fecha": "2026-12-06T19:51:22Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Argentinos en el aire: los datos de venta, vuelos y reservas de pasajes aéreos del último fin de semana XXL del año",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/06/argentinos-en-el-aire-los-datos-de-venta-vuelos-y-reservas-de-pasajes-aereos-del-ultimo-fin-de-semana-xxl-del-ano/",
+   "fecha": "2026-12-06T19:39:47Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La producción textil cae 18,6% y la importación de ropa llega a su nivel más alto",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-produccion-textil-cae-186-y-la-importacion-de-ropa-llega-a-su-nivel-mas-alto-aQT544R0BOlW",
+   "fecha": "2026-12-06T19:26:39Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Entre la cautela y la expectativa: qué se espera para el consumo en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/06/entre-la-cautela-y-la-expectativa-que-se-espera-para-el-consumo-en-2027/",
+   "fecha": "2026-12-06T19:06:10Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La industria textil cayó 18,6% en el año y las importaciones de indumentaria alcanzaron un récord histórico",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-industria-textil-cayo-186-el-ano-y-las-importaciones-indumentaria-alcanzaron-un-record-historico-n6353112",
+   "fecha": "2026-12-06T18:42:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Las ventas minoristas pymes cayeron 1,2% interanual en noviembre y el consumo no logra repuntar",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/las-ventas-minoristas-pymes-cayeron-12-interanual-en-noviembre-y-el-consumo-no-logra-repuntar-aVNUs8e3I6ab",
+   "fecha": "2026-12-06T18:08:43Z",
+   "tema": "actividad"
+  },
   {
    "titulo": "El Senado bonaerense dio media sanción a la ley que elimina Ingresos Brutos para la industria textil, del cuero y el calzado",
    "medio": "Perfil",
@@ -263,27 +382,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento y cuándo se paga el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/servicio-domestico-en-diciembre-2026-cuanto-cobran-quienes-reciben-el-aumento-y-cuando-se-paga-el-nid01122026/",
-   "fecha": "2026-12-06T13:12:24Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritarias-con-aumento-cuanto-cobran-los-empleados-de-comercio-en-diciembre-de-2026-con-el-aguinaldo-nid01122026/",
-   "fecha": "2026-12-06T13:12:20Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La IA eligió a la mejor playa de Pinamar y por qué no es la que creés",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/la-ia-eligio-a-la-mejor-playa-de-pinamar-y-por-que-no-es-la-que-crees-nid06122026/",
-   "fecha": "2026-12-06T13:04:14Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre y el consumo profundiza su caída",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/las-ventas-minoristas-pyme-cayeron-12-interanual-noviembre-y-el-consumo-sigue-repuntar-n6353043",
@@ -296,27 +394,6 @@
    "url": "https://www.ambito.com/economia/ley-competitividad-financiera-que-cambia-las-empresas-los-ahorristas-y-los-inversores-el-proyecto-javier-milei-n6353042",
    "fecha": "2026-12-06T12:46:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "A cuánto abre el dólar el miércoles 9 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-miercoles-9-de-diciembre-nid05122026/",
-   "fecha": "2026-12-06T12:37:27Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Comienza  a afianzarse un  nuevo modelo para la ganadería argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/comienza-a-afianzarse-un-nuevo-modelo-para-la-ganaderia-argentina-nid05122026/",
-   "fecha": "2026-12-06T12:22:30Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Ni soñaba con esto”: invirtió US$200.000 con ocho amigos y recuperó una bodega cerrada de la Patagonia",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/ni-sonaba-con-esto-invirtio-us200000-con-ocho-amigos-y-recupero-una-bodega-cerrada-de-la-patagonia-nid05122026/",
-   "fecha": "2026-12-06T12:19:58Z",
-   "tema": "otros"
   },
   {
    "titulo": "El riesgo de ir a Guatepeor",
@@ -613,18 +690,18 @@
    "tema": "actividad"
   },
   {
-   "titulo": "Dólares para 2027: el Gobierno anunció financiamiento e inversiones por u$s32.000 millones en las últimas 2 semanas",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/dolares-2027-el-gobierno-anuncio-financiamiento-e-inversiones-us32000-millones-las-ultimas-2-semanas-n6352763",
-   "fecha": "2026-12-05T11:00:00Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "La clase media al límite: el estrés económico llegó al 46,7% y se profundiza el riesgo de caer en la pobreza",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-caer-la-pobreza-n6352630",
    "fecha": "2026-12-05T11:00:00Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "Dólares para 2027: el Gobierno anunció financiamiento e inversiones por u$s32.000 millones en las últimas 2 semanas",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/dolares-2027-el-gobierno-anuncio-financiamiento-e-inversiones-us32000-millones-las-ultimas-2-semanas-n6352763",
+   "fecha": "2026-12-05T11:00:00Z",
+   "tema": "politica"
   },
   {
    "titulo": "Cuenta DNI confirmó los descuentos de diciembre: cómo ahorrar hasta un 40% por semana",
@@ -704,34 +781,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "El factor económico detrás de la suspensión de las PASO: qué busca evitar el Gobierno y el antecedente que sacudió al dólar",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/el-factor-economico-detras-de-la-suspension-de-las-paso-que-busca-evitar-el-gobierno-y-el-antecedente-que-sacudio-al-dolar/",
-   "fecha": "2026-12-05T04:47:07Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Riesgo país y errores del pasado: qué es la “prima de castigo” y cuánto tiempo cree el Gobierno que Argentina la seguirá pagando",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/riesgo-pais-y-errores-del-pasado-que-es-la-prima-de-castigo-y-cuanto-tiempo-cree-el-gobierno-que-argentina-la-seguira-pagando/",
-   "fecha": "2026-12-05T04:46:49Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas del país",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
-   "fecha": "2026-12-05T04:46:27Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Autos híbridos y eléctricos: por qué la asignación del cupo 2027 se retrasó una semana",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/autos-hibridos-y-electricos-por-que-la-asignacion-del-cupo-2027-se-retraso-una-semana/",
-   "fecha": "2026-12-05T04:46:07Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La OCDE recortó al 0,8% su previsión de crecimiento para la Argentina en 2026",
    "medio": "Perfil",
    "url": "https://www.perfil.com/actualidad/la-ocde-recorto-al-08-su-prevision-de-crecimiento-para-la-argentina-en-2026-aRat68o9bod6",
@@ -779,55 +828,6 @@
    "url": "https://www.iprofesional.com/finanzas/471163-avanza-la-fusion-entre-valo-y-ppi-que-revolucionara-el-mapa-financiero-en-la-city",
    "fecha": "2026-12-05T00:19:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: las reservas netas negativas y la falta de dólares ponen en duda la capacidad de pago de Argentina",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-las-reservas-netas-negativas-y-la-falta-de-dolares-ponen-en-duda-la-capacidad-de-pago-de-argentina-atFos4G4GJxf",
-   "fecha": "2026-12-04T23:28:49Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: por qué el riesgo país no logra bajar y qué necesita Argentina para sostener el programa económico",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-el-riesgo-pais-no-logra-bajar-y-que-necesita-argentina-para-sostener-el-programa-economico-aDqAv5H8c839",
-   "fecha": "2026-12-04T23:25:37Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "RDEco: economistas analizaron las oportunidades de Vaca Muerta y las condiciones de las inversiones en GNL",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-economistas-analizaron-las-oportunidades-de-vaca-muerta-y-las-condiciones-de-las-inversiones-en-gnl-arwop1Y1PfY9",
-   "fecha": "2026-12-04T23:21:55Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "RDEco: cómo impacta la suba del riesgo país en el financiamiento de las empresas argentinas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-como-impacta-la-suba-del-riesgo-pais-en-el-financiamiento-de-las-empresas-argentinas-aDz7V4v9mv6u",
-   "fecha": "2026-12-04T23:19:12Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "En RDEco analizaron la dependencia del financiamiento externo del modelo económico: “Cada seis meses requiere un salvataje”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/en-rdeco-analizaron-la-dependencia-del-financiamiento-externo-del-modelo-economico-cada-seis-meses-requiere-un-salvataje-ahagh6a1eY83",
-   "fecha": "2026-12-04T23:13:38Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: un economista comparó las transferencias del BCRA durante los gobiernos de Alberto Fernández, Cristina Kirchner y Javier Milei",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-un-economista-comparo-las-transferencias-del-bcra-durante-los-gobiernos-de-alberto-fernandez-cristina-kirchner-y-javier-milei-asFTN9B1s6Ns",
-   "fecha": "2026-12-04T23:09:43Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El déficit bilateral con Brasil creció por primera vez en 12 meses en noviembre",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471158-el-deficit-bilateral-con-brasil-crecio-por-primera-vez-en-12-meses-en-noviembre",
-   "fecha": "2026-12-04T22:54:00Z",
-   "tema": "politica"
   }
  ]
 }
