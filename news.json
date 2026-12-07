@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:42:33.073520Z",
+ "actualizado": "2026-12-07T07:17:29.008237Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -50,28 +50,119 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 19
+   "n": 18
   },
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 23
+   "n": 20
   }
  ],
  "items": [
   {
-   "titulo": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025",
+   "titulo": "Leche de burra: un emprendimiento argentino quedó entre los más innovadores del planeta",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/medido-al-dolar-financiero-el-peso-sufrio-en-30-dias-su-mayor-caida-desde-la-corrida-electoral-de-nid06122026/",
-   "fecha": "2026-12-06T23:29:55Z",
+   "url": "https://www.lanacion.com.ar/economia/campo/leche-de-burra-un-emprendimiento-argentino-quedo-entre-los-mas-innovadores-del-planeta-nid07122026/",
+   "fecha": "2026-12-07T06:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Semana de tasas clave: última licitación de pesos, cambios en fondos para crédito hipotecario y el dato de inflación de CABA",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/07/semana-de-tasas-clave-ultima-licitacion-de-pesos-cambios-en-fondos-para-credito-hipotecario-y-el-dato-de-inflacion-de-caba/",
+   "fecha": "2026-12-07T05:03:01Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Las tres velocidades de la economía argentina: qué revelan los “índices locales del ciclo económico”",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/07/las-tres-velocidades-de-la-economia-argentina-que-revelan-los-indices-locales-del-ciclo-economico/",
+   "fecha": "2026-12-07T05:02:51Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Pese al impulso de agro, energía y minería, las exportaciones per cápita de la Argentina están lejos de las de Uruguay, Chile y Perú",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/07/pese-al-impulso-de-agro-energia-y-mineria-las-exportaciones-per-capita-de-la-argentina-estan-lejos-de-las-de-uruguay-chile-y-peru/",
+   "fecha": "2026-12-07T05:02:41Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Cómo podrían usarse las garantías que dio el BID y cuánto reducirían el costo financiero de la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/07/como-podrian-usarse-las-garantias-que-dio-el-bid-y-cuanto-reducirian-el-costo-financiero-de-la-argentina/",
+   "fecha": "2026-12-07T05:02:33Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las consultoras destacan que aumentaron las chances de reelección de Milei",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/07/las-consultoras-destacan-que-aumentaron-las-chances-de-reeleccion-de-milei/",
+   "fecha": "2026-12-07T05:02:19Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "FMI prevé que la economía de Haití caerá por octavo año consecutivo durante 2026 en medio de su cruzada contra pandillas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/el-salvador/2026/12/07/fmi-preve-que-la-economia-de-haiti-caera-por-octavo-ano-consecutivo-durante-2026-en-medio-de-su-cruzada-contra-pandillas/",
+   "fecha": "2026-12-07T03:30:54Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Wall Street frenó su repunte, espantado por las tribulaciones de la IA y la Fed",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/wall-street-freno-su-repunte-espantado-las-tribulaciones-la-ia-y-la-fed-n6353152",
+   "fecha": "2026-12-07T03:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Franco Santángelo, titular de cámara avícola: \"El consumo de pollo está en los niveles más altos de la historia\"",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/franco-santangelo-titular-camara-avicola-el-consumo-pollo-esta-los-niveles-mas-altos-la-historia-n6353182",
+   "fecha": "2026-12-07T03:00:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Plazo fijo: ¿cuánto deberías colocar para ganar $100.000?",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/plazo-fijo-cuanto-deberias-colocar-ganar-100000-n6352714",
+   "fecha": "2026-12-07T02:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas que tenía Lázaro Báez",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tiene-52000-hectareas-buscan-probar-la-siembra-de-cultivos-en-una-de-las-estancias-mas-lujosas-de-nid06122026/",
+   "fecha": "2026-12-07T01:46:35Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Noviembre también terminó con caída interanual de las ventas minoristas",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471218-noviembre-tambien-termino-con-caida-interanual-de-las-ventas-minoristas",
+   "fecha": "2026-12-07T00:41:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Precio confirmado del dólar tras el fin de semana largo luego de tocar nuevo récord",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471210-a-cuanto-abre-el-dolar-oficial-tras-el-fin-de-semana-largo-luego-de-tocar-un-nuevo-record",
+   "fecha": "2026-12-06T23:51:00Z",
    "tema": "dolar"
   },
   {
    "titulo": "La nueva geografía de los ingresos: nueve provincias ganan y el resto no recupera el nivel de 2023",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/la-nueva-geografia-de-los-ingresos-nueve-provincias-ganan-y-el-resto-no-recupera-el-nivel-de-2023-nid06122026/",
-   "fecha": "2026-12-06T23:27:12Z",
+   "fecha": "2026-12-06T23:40:30Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "Medido al dólar financiero, el peso sufrió en 30 días su mayor caída desde la corrida electoral de 2025",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/medido-al-dolar-financiero-el-peso-sufrio-en-30-dias-su-mayor-caida-desde-la-corrida-electoral-de-nid06122026/",
+   "fecha": "2026-12-06T23:29:55Z",
+   "tema": "dolar"
   },
   {
    "titulo": "La CGT respaldó a la UCA y cuestionó al Gobierno por sus ataques contra Agustín Salvia",
@@ -86,13 +177,6 @@
    "url": "https://www.perfil.com/economia/las-provincias-y-la-obra-publica-las-mas-golpeadas-por-el-recorte-del-gasto-en-2026-ah6615J7rMMA",
    "fecha": "2026-12-06T22:34:46Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "A cuánto abre el dólar oficial tras el fin de semana largo luego de tocar un nuevo récord",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471210-a-cuanto-abre-el-dolar-oficial-tras-el-fin-de-semana-largo-de-tocar-un-nuevo-record",
-   "fecha": "2026-12-06T21:51:00Z",
-   "tema": "dolar"
   },
   {
    "titulo": "Construir cuesta casi lo mismo en distintos barrios porteños, pero conviene hacerlo en los del norte",
@@ -127,13 +211,6 @@
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/comienza-a-afianzarse-un-nuevo-modelo-para-la-ganaderia-argentina-nid05122026/",
    "fecha": "2026-12-06T20:37:09Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "52.000 hectáreas: buscan probar la siembra de cultivos en una de las estancias más lujosas que tenía Lázaro Báez",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiene-52000-hectareas-buscan-probar-la-siembra-de-cultivos-en-una-de-las-estancias-mas-lujosas-de-nid06122026/",
-   "fecha": "2026-12-06T20:31:56Z",
    "tema": "otros"
   },
   {
@@ -375,13 +452,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Paritaria: cuánto gana el personal de la Gendarmería Nacional Argentina en diciembre de 2026 con el aumento y el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritaria-cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-diciembre-de-2026-con-el-nid03122026/",
-   "fecha": "2026-12-06T13:12:55Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre y el consumo profundiza su caída",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/las-ventas-minoristas-pyme-cayeron-12-interanual-noviembre-y-el-consumo-sigue-repuntar-n6353043",
@@ -585,25 +655,11 @@
    "tema": "politica"
   },
   {
-   "titulo": "Argentina empieza a ser un “player” global en el negocio del gas: detenta los dos mayores proyectos de GNL flotantes del mundo",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
-   "fecha": "2026-12-05T20:24:52Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cadenas Frávega, On City y Cetrogar sufren niveles de morosidad sin precedentes",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/471021-fravega-on-city-y-cetrogar-sufren-niveles-de-morosidad-sin-precedentes",
    "fecha": "2026-12-05T20:15:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Más exportaciones y productividad: los cambios que redefinieron la economía argentina",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/mas-exportaciones-y-productividad-los-cambios-que-redefinieron-la-economia-argentina/",
-   "fecha": "2026-12-05T19:15:29Z",
-   "tema": "empresas"
   },
   {
    "titulo": "En un raro tuit, Caputo tomó distancia de la política de endeudamiento de Macri",
@@ -627,13 +683,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/cripto-colapso-bitcoin-cayo-20-en-las-ultimas-24-horas-y-30-en-la-ultima-semana/",
-   "fecha": "2026-12-05T17:54:38Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "A contramano de la motosierra, el gasto en personal de la SIDE creció muy por encima del resto del Estado",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/a-contramano-de-la-motosierra-el-gasto-en-personal-de-la-side-crecio-muy-por-encima-del-resto-del-estado-avKX29s1GELS",
@@ -648,32 +697,11 @@
    "tema": "empresas"
   },
   {
-   "titulo": "Para evitar multas durante el fin de semana largo: qué documentación hay que llevar sí o sí al salir a la ruta",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/para-evitar-multas-durante-el-fin-de-semana-largo-que-documentacion-hay-que-llevar-si-o-si-al-salir-a-la-ruta/",
-   "fecha": "2026-12-05T15:45:17Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Domingo Cavallo reclamó el fin del cepo al dólar y explicó cómo reactivar la economía sin generar un \"efecto inflacionario\"",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/domingo-cavallo-reclamo-el-fin-del-cepo-al-dolar-y-explico-como-reactivar-la-generar-un-efecto-inflacionario-n6352934",
    "fecha": "2026-12-05T15:40:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "“Ley de competitividad financiera”: tras reformar el Banco Central, el gobierno busca revolucionar el mercado de capitales",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/ley-de-competitividad-financiera-tras-reformar-el-banco-central-el-gobierno-busca-revolucionar-el-mercado-de-capitales/",
-   "fecha": "2026-12-05T15:14:48Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Consejos de Warren Buffett a los jóvenes: qué no ahorrar para la vejez, con quién trabajar, la integridad como requisito y los hábitos como destino",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/05/consejos-de-warren-buffett-a-los-jovenes-que-no-ahorrar-para-la-vejez-con-quien-trabajar-la-integridad-como-requisito-y-los-habitos-como-destino/",
-   "fecha": "2026-12-05T13:01:27Z",
-   "tema": "otros"
   },
   {
    "titulo": "ANSES aumenta el pago por nacimiento y cambia el monto en diciembre",
@@ -772,62 +800,6 @@
    "url": "https://www.perfil.com/economia/las-stablecoins-ganan-terreno-mientras-bitcoin-tiene-desafios-aPaEf1c4wYhq",
    "fecha": "2026-12-05T07:30:57Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "La morosidad, más grave en mujeres jóvenes y jubiladas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-morosidad-mas-grave-en-mujeres-jovenes-y-jubiladas-aik1D5L5DCcT",
-   "fecha": "2026-12-05T06:57:36Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La OCDE recortó al 0,8% su previsión de crecimiento para la Argentina en 2026",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/actualidad/la-ocde-recorto-al-08-su-prevision-de-crecimiento-para-la-argentina-en-2026-aRat68o9bod6",
-   "fecha": "2026-12-05T03:59:02Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Mercado Banco, el nuevo gigante que ni un gobierno opositor podrá frenar",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/columnistas/mercado-banco-el-nuevo-gigante-que-ni-un-gobierno-opositor-podra-frenar-a2s4E6w6tSgR",
-   "fecha": "2026-12-05T03:34:14Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Los salarios formales se recuperan, pero el ingreso familiar disponible sigue en caída",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/los-salarios-formales-se-recuperan-pero-el-ingreso-familiar-disponible-sigue-caida-n6352821",
-   "fecha": "2026-12-05T03:00:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Asignaciones familiares SUAF en diciembre 2026: cuánto se cobra por hijo y nuevos topes",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/471165-gnaciones-familiares-suaf-en-diciembre-2026-cuanto-se-cobra-por-hijo-y-nuevos-topes",
-   "fecha": "2026-12-05T02:05:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "YPF aplicará a las garrafas el sistema que usa para amortiguar los aumentos de los combustibles",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/ypf-aplicara-las-garrafas-el-sistema-que-usa-amortiguar-los-aumentos-los-combustibles-n6352864",
-   "fecha": "2026-12-05T01:21:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Aire acondicionado que no enfría: cuánto cuesta arreglarlo y cuándo conviene comprar uno nuevo",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/aire-acondicionado-que-no-enfria-cuanto-cuesta-arreglarlo-y-cuando-conviene-comprar-uno-nuevo-n6352642",
-   "fecha": "2026-12-05T01:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Avanza la fusión entre VALO y PPI que cambiará el mapa financiero en la City",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471163-avanza-la-fusion-entre-valo-y-ppi-que-revolucionara-el-mapa-financiero-en-la-city",
-   "fecha": "2026-12-05T00:19:00Z",
-   "tema": "otros"
   }
  ]
 }
