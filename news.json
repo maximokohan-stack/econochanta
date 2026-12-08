@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:56:34.462906Z",
+ "actualizado": "2026-12-08T10:28:49.911087Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,41 @@
   }
  ],
  "items": [
+  {
+   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
+   "fecha": "2026-12-08T10:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Luis Caputo testea una recompra de bonos antes de que el clima electoral encarezca las tasas",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/caputo-testea-una-recompra-de-bonos-antes-de-que-el-clima-electoral-encarezca-las-tasas-aPk5S7J1UvLN",
+   "fecha": "2026-12-08T09:59:35Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "La estrategia oficial para contener al dólar amenaza al crédito y encarece la deuda pública",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-estrategia-oficial-para-contener-al-dolar-amenaza-al-credito-y-encarece-la-deuda-publica-aoxno3u0XQI6",
+   "fecha": "2026-12-08T09:45:55Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "ANSES: cuándo cobro en diciembre 2026 si mi DNI termina en 7",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/08/anses-cuando-cobro-en-diciembre-2026-si-mi-dni-termina-en-7/",
+   "fecha": "2026-12-08T09:00:01Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "¿Cómo terminás el año? Cuatro perfiles para descubrir qué tan bien están tus finanzas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/como-terminas-el-ano-cuatro-perfiles-para-descubrir-que-tan-bien-estan-tus-finanzas-nid08122026/",
+   "fecha": "2026-12-08T09:00:00Z",
+   "tema": "otros"
+  },
   {
    "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
    "medio": "La Nación",
@@ -592,20 +627,6 @@
    "tema": "empresas"
   },
   {
-   "titulo": "El mapa del petróleo: quiénes controlan el negocio que tracciona los dólares de la exportación",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mapa-del-petroleo-quienes-controlan-el-negocio-que-tracciona-los-dolares-de-la-exportacion-avRYG2r6hgwZ",
-   "fecha": "2026-12-07T16:19:25Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Por qué la inflación no solo es \"en todo momento y lugar un fenómeno monetario\": la respuesta de Orlando Ferreres",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/por-que-la-inflacion-no-solo-es-en-todo-momento-y-lugar-un-fenomeno-monetario-la-respuesta-de-orlando-ferreres-aQ2IM3P0al1r",
-   "fecha": "2026-12-07T16:05:49Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "Cuánto cuesta armar este año el arbolito de Navidad y qué productos aumentaron hasta un 62%",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/07/cuanto-cuesta-armar-este-ano-el-arbolito-de-navidad-y-que-productos-aumentaron-hasta-un-62/",
@@ -739,13 +760,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Un apostador ganó $5.700 millones en el Quini 6: cuánto le va a descontar ARCA por impuestos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/07/un-apostador-gano-5700-millones-en-el-quini-6-cuanto-le-va-a-descontar-arca-por-impuestos/",
-   "fecha": "2026-12-07T13:28:17Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Más salario, crédito y obra pública: la receta de los analistas para reactivar la economía",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/mas-salario-credito-y-obra-publica-la-receta-de-los-analistas-para-reactivar-la-economia-nid06122026/",
@@ -767,24 +781,10 @@
    "tema": "otros"
   },
   {
-   "titulo": "Paritaria con aumento: cuánto cobran las niñeras y cuidadores de adultos en diciembre 2026 y cuál es el valor por hora trabajada",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritaria-con-aumento-cuanto-cobran-las-nineras-y-cuidadores-de-adultos-en-diciembre-2026-y-cual-es-nid07122026/",
-   "fecha": "2026-12-07T12:47:15Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "Nuevo récord de producción petrolera, con el millón de barriles a la vista",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/energia/471243-nuevo-record-de-produccion-petrolera-con-el-millon-de-barriles-a-la-vista",
    "fecha": "2026-12-07T12:01:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/calendario-suaf-cuando-cobro-la-asignacion-familiar-de-diciembre-2026-nid07122026/",
-   "fecha": "2026-12-07T11:37:06Z",
    "tema": "otros"
   },
   {
