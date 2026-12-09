@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T20:59:38.694340Z",
+ "actualizado": "2026-12-09T05:21:21.312030Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 17
+   "n": 15
   },
   {
    "medio": "Infobae",
@@ -60,6 +60,104 @@
  ],
  "items": [
   {
+   "titulo": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-1-nid08122026/",
+   "fecha": "2026-12-09T02:33:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Consumo bajo presión: los ingresos de los hogares cayeron 4% en el último año y empataron los niveles de 2023",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/consumo-presion-los-ingresos-los-hogares-cayeron-4-el-ultimo-ano-y-empataron-los-niveles-2023-n6353717",
+   "fecha": "2026-12-09T01:12:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Las Fuerzas del Cielo convocaron a acompañar a Milei al Banco Central",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/politica/las-fuerzas-del-cielo-convocaron-a-acompanar-a-milei-al-banco-central-a5QFm7e40av4",
+   "fecha": "2026-12-09T00:56:02Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El Gobierno volvió a cruzar a Lula y reclamó mayor apertura comercial en el Mercosur",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-gobierno-volvio-a-cruzar-a-lula-y-reclamo-mayor-apertura-comercial-en-el-mercosur-amSps7D0kh7E",
+   "fecha": "2026-12-09T00:41:34Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La Reserva Federal de Estados Unidos definirá las tasas de interés bajo la presión de Donald Trump",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/internacional/la-reserva-federal-de-estados-unidos-definira-las-tasas-de-interes-bajo-la-presion-de-donald-trump-aQAIC8F1fakv",
+   "fecha": "2026-12-09T00:36:33Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
+   "fecha": "2026-12-09T00:16:10Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "CABA proyecta un impacto económico de $49.000 millones por el último fin de semana largo del año",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/caba-proyecta-un-impacto-economico-de-49.000-millones-por-el-ultimo-fin-de-semana-largo-del-ano-ayH0x9N4K4IP",
+   "fecha": "2026-12-09T00:08:28Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
+   "fecha": "2026-12-08T23:47:11Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El riesgo país perforó los 900 puntos y los ADR argentinos revirtieron las pérdidas en Wall Street",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-perforo-los-900-puntos-y-los-adr-argentinos-revirtieron-las-perdidas-en-wall-street-aeWYA9H8GYHc",
+   "fecha": "2026-12-08T23:20:56Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentina y reincorporar 200 empleados",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/ofrece-us10-millones-un-grupo-inversor-propone-reactivar-una-maderera-de-celulosa-argentina-y-nid08122026/",
+   "fecha": "2026-12-08T22:45:20Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
+   "fecha": "2026-12-08T22:20:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
+   "fecha": "2026-12-08T22:03:58Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Milei abrió la puerta a recomprar deuda y aseguró que con US$ 30.000 millones podría hacer desaparecer el riesgo país",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/milei-abrio-la-puerta-a-recomprar-deuda-y-aseguro-que-con-us-30.000-millones-podria-hacer-desaparecer-el-riesgo-pais-aR6i29c8JYwJ",
+   "fecha": "2026-12-08T21:54:39Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si participaban del robo de ganado con un patrullero",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/escandalo-detuvieron-al-jefe-de-una-comisaria-y-a-un-sargento-e-investigan-si-participaban-del-robo-nid08122026/",
+   "fecha": "2026-12-08T21:52:56Z",
+   "tema": "otros"
+  },
+  {
    "titulo": "El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/el-banco-central-hace-equilibrio-para-tratar-de-evitar-presiones-sobre-las-tasas-en-medio-del-nid08122026/",
@@ -72,6 +170,13 @@
    "url": "https://www.lanacion.com.ar/economia/campo/se-desarma-un-mito-bajan-las-retenciones-y-la-recaudacion-se-mantiene-en-niveles-elevados-nid08122026/",
    "fecha": "2026-12-08T20:33:53Z",
    "tema": "politica"
+  },
+  {
+   "titulo": "El cepo vuelve a escena y reabre una discusión clave sobre la forma de comprar dólares",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471426-el-cepo-vuelve-a-escena-y-reabre-una-discusion-clave-sobre-los-dolares",
+   "fecha": "2026-12-08T20:25:00Z",
+   "tema": "dolar"
   },
   {
    "titulo": "La cereza de Chile avanza en el mercado argentino y piden investigar un presunto dumping",
@@ -130,13 +235,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
-   "fecha": "2026-12-08T19:14:58Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Aguinaldo de diciembre: en qué invertirlo para ganar intereses y proteger los ahorros",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/471422-aguinaldo-diciembre-2026-en-que-invertirlo-para-ganar-intereses-y-proteger-ahorros",
@@ -162,13 +260,6 @@
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/tecnologia/era-la-reina-cripto-desaparecio-con-el-dinero-de-miles-de-personas-y-hoy-es-una-de-las-10-mas-nid08122026/",
    "fecha": "2026-12-08T18:10:51Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Retrocede el riesgo país pero caen las acciones argentinas que se operan en Nueva York",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
-   "fecha": "2026-12-08T18:07:47Z",
    "tema": "mercados"
   },
   {
@@ -254,6 +345,13 @@
    "url": "https://www.perfil.com/economia/el-exdirector-del-indec-que-quiso-actualizar-el-indice-de-inflacion-defendio-el-estudio-de-la-uca-sobre-la-pobreza-a1V4R5J9eV9W",
    "fecha": "2026-12-08T16:03:17Z",
    "tema": "inflacion"
+  },
+  {
+   "titulo": "Las tres medidas del kirchnerismo que hoy ayudan a salvar el modelo económico de Javier Milei",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/las-tres-medidas-kirchneristas-que-ayudan-a-salvar-el-modelo-de-milei-a40-a6eFH6E5pP00",
+   "fecha": "2026-12-08T16:00:00Z",
+   "tema": "politica"
   },
   {
    "titulo": "\"Desaparece el riesgo país\": Milei abrió la puerta a recomprar deuda si continúa bajando el precio de los bonos",
@@ -473,13 +571,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 con el aumento y el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritaria-cuanto-gana-el-personal-de-las-fuerzas-armadas-argentinas-en-diciembre-de-2026-con-el-nid08122026/",
-   "fecha": "2026-12-08T11:57:40Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "La recaudación provincial cayó 4,2% y achicó el margen de los gobernadores para sostener el gasto",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/la-recaudacion-provincial-cayo-42-y-achico-el-margen-de-los-gobernadores-para-sostener-el-gasto-aSCDf0D0RyrS",
@@ -512,27 +603,6 @@
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/08/advierten-por-los-juguetes-que-se-venden-sin-certificacion-como-identificar-los-productos-seguros-antes-de-navidad/",
    "fecha": "2026-12-08T11:08:51Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/calendario-suaf-cuando-cobro-la-asignacion-familiar-de-diciembre-2026-nid07122026/",
-   "fecha": "2026-12-08T11:07:49Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-en-diciembre-2026-segun-el-numero-de-dni-nid04122026/",
-   "fecha": "2026-12-08T11:07:47Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/calendario-auh-de-anses-cuando-se-cobra-la-asignacion-universal-por-hijo-en-diciembre-2026-nid02122026/",
-   "fecha": "2026-12-08T11:07:43Z",
    "tema": "otros"
   },
   {
@@ -613,13 +683,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Se amplía la brecha de los ingresos en el país: qué provincias ganaron y cuáles perdieron en los últimos tres años",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/08/se-amplia-la-brecha-de-los-ingresos-en-el-pais-que-provincias-ganaron-y-cuales-perdieron-en-los-ultimos-tres-anos/",
-   "fecha": "2026-12-08T05:40:25Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Javier Milei reconoció que subestimó la duración de la guerra en Medio Oriente y atribuyó la recesión al conflicto",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/javier-milei-reconocio-que-subestimo-la-duracion-la-guerra-medio-oriente-y-atribuyo-la-recesion-al-conflicto-n6353513",
@@ -697,48 +760,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Las provincias podrían perder $600.000 millones por el cambio en el financiamiento de ARCA",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/las-provincias-podrian-perder-600.000-millones-por-el-cambio-en-el-financiamiento-de-arca-aviNX3h4fJbn",
-   "fecha": "2026-12-07T22:18:42Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "RDEco: el 40% del consumo en supermercados se paga con tarjeta de crédito y crece la preocupación por los ingresos",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-el-40-del-consumo-en-supermercados-se-paga-con-tarjeta-de-credito-y-crece-la-preocupacion-por-los-ingresos-aUP954C1lo1p",
-   "fecha": "2026-12-07T22:15:46Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "RDEco: por qué la actividad no repunta y qué sectores siguen quedando fuera de la recuperación",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-la-actividad-no-repunta-y-que-sectores-siguen-quedando-fuera-de-la-recuperacion-aAEMX6m5pAyv",
-   "fecha": "2026-12-07T22:12:54Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Más de un 20% de caída en las importaciones: en RDEco advirtieron por el retroceso del consumo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/mas-de-un-20-de-caida-en-las-importaciones-en-rdeco-advirtieron-por-el-retroceso-del-consumo-av4Ir9A0MQ4x",
-   "fecha": "2026-12-07T22:10:29Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "La churrería rosarina que se hizo famosa por un pedido de Messi cerrará sus puertas después de tres años y medio",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/sociedad/la-churreria-que-se-hizo-famosa-por-un-pedido-de-messi-cerrara-sus-puertas-despues-de-tres-anos-y-medio-aRtxd2E1es1l",
-   "fecha": "2026-12-07T22:02:11Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Accenture echó a su CEO para las Américas por mantener relaciones extramatrimoniales con una empleada",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/accenture-echo-a-su-ceo-para-las-americas-por-mantener-relaciones-extramatrimoniales-con-una-empleada-aM7C38i2EtLM",
-   "fecha": "2026-12-07T21:50:40Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El riesgo país superó los 940 puntos básicos y los ADR cayeron en Wall Street",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/471293-el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-cayeron-los-adr-en-wall-street",
@@ -760,13 +781,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "RDEco: cómo influye Vaca Muerta en el financiamiento de la deuda y qué dudas persisten sobre las reservas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-como-influye-vaca-muerta-en-el-financiamiento-de-la-deuda-y-que-dudas-persisten-sobre-las-reservas-aOWjI1B14pqx",
-   "fecha": "2026-12-07T21:25:07Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "La UIA pide no romper con Brasil mientras las Pymes temen perder su principal mercado",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/comex/471332-empresas-argentinas-temen-perder-su-principal-mercado-de-exportacion",
@@ -786,13 +800,6 @@
    "url": "https://www.iprofesional.com/energia/471335-pae-abastecera-con-gas-de-vaca-muerta-a-empresa-acero-brasileno",
    "fecha": "2026-12-07T20:17:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "Shell eleva hasta un 50% la rentabilidad de sus estaciones de servicio con tiendas Select",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/471329-shell-eleva-hasta-un-50-la-rentabilidad-de-sus-estaciones-de-servicio",
-   "fecha": "2026-12-07T20:00:00Z",
-   "tema": "otros"
   },
   {
    "titulo": "Deudas, vacaciones e inversiones: en qué gastarán el aguinaldo los argentinos este año",
@@ -821,13 +828,6 @@
    "url": "https://www.ambito.com/economia/javier-milei-garantizo-que-tiene-los-dolares-enfrentar-turbulencias-economicas-2027-n6353297",
    "fecha": "2026-12-07T13:46:36Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Tras las recientes caídas del yen, Japón y EEUU se coordinarán con \"un alto sentido de urgencia\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/tras-las-recientes-caidas-del-yen-japon-y-eeuu-se-coordinaran-un-alto-sentido-urgencia-n6353249",
-   "fecha": "2026-12-07T13:02:00Z",
-   "tema": "otros"
   }
  ]
 }
