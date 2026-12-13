@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T00:42:50.374654Z",
+ "actualizado": "2026-12-13T12:39:55.630840Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 20
+   "n": 19
   },
   {
    "medio": "Infobae",
@@ -60,6 +60,230 @@
  ],
  "items": [
   {
+   "titulo": "Japón vuelve a poner en alerta al carry trade y suma un riesgo para Argentina",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471363-japon-vuelve-a-poner-en-alerta-al-carry-trade-y-suma-un-riesgo-para-argentina",
+   "fecha": "2026-12-13T11:14:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "A partir de qué precio del dólar el carry trade deja de ser negocio para los inversores",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/471572-a-partir-de-que-precio-del-dolar-el-carry-trade-ya-no-es-negocio",
+   "fecha": "2026-12-13T11:12:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Las 5 compañías que más dividendos distribuyen y tienen CEDEARs",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/471370-las-5-empresas-que-mas-dividendos-pagan-y-tienen-cedears",
+   "fecha": "2026-12-13T11:09:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las industrias necesitan crédito, pero la mitad no consigue financiamiento",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471592-las-industrias-necesitan-credito-pero-la-mitad-no-consigue-financiamiento",
+   "fecha": "2026-12-13T10:54:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Trabaja como delivery y creó una app que permite comparar precios entre supermercados",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/471863-es-delivery-y-creo-una-app-que-permite-comparar-precios-entre-supermercados",
+   "fecha": "2026-12-13T10:48:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Argentina frente a América Latina: cuánto concentra el 10% más rico",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471369-desigualdad-cuanto-concentra-el-10-mas-rico-en-argentina",
+   "fecha": "2026-12-13T10:43:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El futuro de la economía: seis balas de plata para que la apuesta de Milei sobreviva a las elecciones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-futuro-de-la-economia-seis-balas-de-plata-para-que-la-apuesta-de-milei-sobreviva-a-las-elecciones-nid13122026/",
+   "fecha": "2026-12-13T10:28:28Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Saldos a favor: las provincias les deben a contribuyentes miles de millones de pesos por Ingresos Brutos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/saldos-a-favor-las-provincias-les-deben-a-contribuyentes-miles-de-millones-de-pesos-por-ingresos-nid13122026/",
+   "fecha": "2026-12-13T10:27:20Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La mora de las familias baja, pero las empresas siguen en rojo",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/470896-la-mora-de-las-familias-baja-pero-las-empresas-siguen-en-rojo",
+   "fecha": "2026-12-13T10:13:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Wall Street: tasas altas y acciones en alza, la previsión para 2027",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/470895-bank-of-america-anticipa-que-pasara-en-wall-street",
+   "fecha": "2026-12-13T10:01:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-13-de-diciembre-nid13122026/",
+   "fecha": "2026-12-13T09:18:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "YPF y Pampa Energía quieren convertir el sur del país en un polo de data centers de escala",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/ypf-y-pampa-energia-quieren-convertir-el-sur-del-pais-en-un-polo-de-data-centers-de-escala-aU0it9h4CwJs",
+   "fecha": "2026-12-13T07:10:09Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Rutas rotas: el think tank de Macri le pasa facturas a Milei",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/rutas-rotas-el-think-tank-de-macri-le-pasa-facturas-a-milei-aJdk81n9i7Sy",
+   "fecha": "2026-12-13T07:05:51Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Boom del puerta a puerta: courier es récord y superó los US$ 1.000 millones",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/boom-del-puerta-a-puerta-courier-es-record-y-supero-los-us-1.000-millones-a2MCA6S3PFBU",
+   "fecha": "2026-12-13T07:03:40Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Gobierno cierra el año con mejor ánimo: inflación en baja, rebote de actividad, avances legislativos y mejora de la imagen",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/13/el-gobierno-cierra-el-ano-con-mejor-animo-inflacion-en-baja-rebote-de-actividad-avances-legislativos-y-mejora-de-la-imagen/",
+   "fecha": "2026-12-13T05:43:30Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Clima de Negocios: el drama de la industria argentina, entre la actividad que no despega y el fantasma de la muerte del Mercosur",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/13/clima-de-negocios-el-drama-de-la-industria-argentina-entre-la-actividad-que-no-despega-y-el-fantasma-de-la-muerte-del-mercosur/",
+   "fecha": "2026-12-13T05:24:07Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "El carry trade perdió terreno con el salto del dólar y quedó reservado sólo para valientes",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/13/el-carry-trade-perdio-terreno-con-el-salto-del-dolar-y-quedo-reservado-solo-para-valientes/",
+   "fecha": "2026-12-13T05:23:42Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Mas allá del cartel: ¿puede la nueva Carta Orgánica del BCRA traer cambios para la economía que viene?",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/13/mas-alla-del-cartel-puede-la-nueva-carta-organica-del-bcra-traer-cambios-para-la-economia-que-viene/",
+   "fecha": "2026-12-13T05:23:09Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Federico Filippini, de Adcap: “Es crucial convertir estabilidad en crecimiento antes de que la elección sume incertidumbre”",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/13/federico-filippini-de-adcap-es-crucial-convertir-estabilidad-en-crecimiento-antes-de-que-la-eleccion-sume-incertidumbre/",
+   "fecha": "2026-12-13T05:22:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "En busca de mayor productividad",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/13/en-busca-de-mayor-productividad/",
+   "fecha": "2026-12-13T05:22:26Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El peso y la cuadratura del círculo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/13/el-peso-y-la-cuadratura-del-circulo/",
+   "fecha": "2026-12-13T05:21:59Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Una elección entre las recetas del siglo XX y la economía de la mente digital",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/13/una-eleccion-entre-las-recetas-del-siglo-xx-y-la-economia-de-la-mente-digital/",
+   "fecha": "2026-12-13T05:21:37Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El FMI liberará dólares, pero alerta por actividad y empleo",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/columnistas/el-fmi-liberara-dolares-pero-alerta-por-actividad-y-empleo-a9Oer8w3xSzN",
+   "fecha": "2026-12-13T04:51:53Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Desde “Don Chatarrín de los tubos caros” al indulto, cómo fue el deshielo entre Milei y Rocca",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/desde-don-chatarrin-de-los-tubos-caros-al-indulto-como-fue-el-deshielo-entre-milei-y-rocca-aLsjc3r5eZVB",
+   "fecha": "2026-12-13T04:12:07Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cinco trucos para recuperar la capacidad de concentración",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/cinco-trucos-para-recuperar-la-capacidad-de-concentracion-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Andrés López: “Se está haciendo una destrucción de capacidades productivas probablemente irreversible”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/andres-lopez-se-esta-haciendo-una-destruccion-de-capacidades-productivas-probablemente-irreversible-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La controversia sobre la medición de la pobreza",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-controversia-sobre-la-medicion-de-la-pobreza-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Nueva Carta Orgánica del BCRA: entre la épica y la dominancia fiscal",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/nueva-carta-organica-del-bcra-entre-la-epica-y-la-dominancia-fiscal-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Qué previsiones de crecimiento manejan los economistas para 2027 y cómo empujar la actividad más allá del año electoral",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-previsiones-de-crecimiento-manejan-los-economistas-para-2027-y-que-se-podria-hacer-para-empujar-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Entre el impacto de la Fed y la expectativa sobre la deuda",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/entre-el-impacto-de-la-fed-y-la-expectativa-sobre-la-deuda-nid13122026/",
+   "fecha": "2026-12-13T03:01:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Importaciones: Luis Caputo elimina medidas antidumping pese a las advertencias de sus propios organismos",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/importaciones-luis-caputo-elimina-medidas-antidumping-pese-las-advertencias-sus-propios-organismos-n6355210",
+   "fecha": "2026-12-13T03:00:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Alerta del IERAL: pidieron flexibilizar el dólar y política monetaria antes de elecciones",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/471928-alerta-del-ieral-pidieron-flexibilizar-el-dolar-y-politica-monetaria-antes-de-elecciones",
+   "fecha": "2026-12-13T01:01:00Z",
+   "tema": "dolar"
+  },
+  {
    "titulo": "Expensas: casi 20% de mora en los pagos, pese a una leve mejora en septiembre",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/12/expensas-casi-20-de-mora-en-los-pagos-pese-a-una-leve-mejora-en-septiembre/",
@@ -67,7 +291,7 @@
    "tema": "otros"
   },
   {
-   "titulo": "Las proyecciones de los expertos para el 2027 para blindar inversiones en el año electoral",
+   "titulo": "Las proyecciones de los expertos para 2027 para blindar inversiones en el año electoral",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282",
    "fecha": "2026-12-12T23:45:00Z",
@@ -361,55 +585,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Las empresas toman cartas en el asunto",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/las-empresas-toman-cartas-en-el-asunto-nid12122026/",
-   "fecha": "2026-12-12T09:04:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "“El balance es favorable”: la ganadería cierra un buen año y no esperan grandes cambios en los precios hasta marzo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-balance-es-favorable-la-ganaderia-cierra-un-ano-favorable-y-no-esperan-grandes-cambios-en-los-nid12122026/",
-   "fecha": "2026-12-12T09:00:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La agroindustria argentina, en la encrucijada del Mercosur",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/la-agroindustria-argentina-en-la-encrucijada-del-mercosur-nid12122026/",
-   "fecha": "2026-12-12T08:59:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El maíz llega a más destinos y el trigo apunta a Brasil",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-maiz-llega-a-mas-destinos-y-el-trigo-apunta-a-brasil-nid12122026/",
-   "fecha": "2026-12-12T08:26:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/opinion-retenciones-un-candado-legal-en-la-organizacion-mundial-del-comercio-nid12122026/",
-   "fecha": "2026-12-12T08:15:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Recomiendan asegurar precios para la cosecha  de soja",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/recomiendan-asegurar-precios-para-la-cosecha-de-soja-nid12122026/",
-   "fecha": "2026-12-12T08:10:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "El Lado B de Don Segundo Sombra: los temores de Güiraldes, el respaldo de Leopoldo Lugones y una película de cine mudo sobre una fiesta gaucha",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-lado-b-de-don-segundo-sombra-los-temores-de-guiraldes-el-respaldo-de-leopoldo-lugones-y-una-nid12122026/",
-   "fecha": "2026-12-12T08:00:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Desafíos que la IA plantea para las mujeres en el trabajo",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/desafios-que-la-ia-plantea-para-las-mujeres-en-el-trabajo-a7gI32F8NBQ3",
@@ -557,13 +732,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-en-positivo-en-el-mercado-agroganadero-de-canuelas-nid11122026/",
-   "fecha": "2026-12-11T22:42:28Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Inflación de noviembre: tras el dato de CABA, consultoras recalibran pronósticos y prevén un IPC del 1,7%",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053",
@@ -578,32 +746,11 @@
    "tema": "politica"
   },
   {
-   "titulo": "Licitación clave: el Gobierno renovó más del 90% de los vencimientos de deuda e inyectó pesos al mercado",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/licitacion-clave-el-gobierno-renovo-mas-del-90-los-vencimientos-de-deuda-e-inyecto-pesos-al-mercado/",
-   "fecha": "2026-12-11T22:15:31Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "“El argentino comió nuestra carne toda la vida”: la ambiciosa apuesta de Hereford para expandir su marca",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-argentino-comio-nuestra-carne-toda-la-vida-la-ambiciosa-apuesta-de-hereford-para-expandir-su-nid11122026/",
-   "fecha": "2026-12-11T22:14:25Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La producción de petróleo marcó un nuevo hito con la producción de un millón de barriles diarios",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/la-produccion-de-petroleo-marco-un-nuevo-hito-con-la-produccion-de-un-millon-de-barriles-diarios-afbuf9E0OhB9",
    "fecha": "2026-12-11T22:03:42Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Jornada financiera: el riesgo país volvió a subir, las acciones argentinas repuntaron y el dólar extendió su avance",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/jornada-financiera-el-riesgo-pais-volvio-a-subir-las-acciones-argentinas-repuntaron-y-el-dolar-extendio-su-avance/",
-   "fecha": "2026-12-11T21:59:23Z",
-   "tema": "dolar"
   },
   {
    "titulo": "La canasta alimentaria de CABA bajó en noviembre por primera vez en 10 años",
@@ -681,153 +828,6 @@
    "url": "https://www.iprofesional.com/economia/471877-por-que-puede-haber-avalancha-de-zapatos-chinos-en-los-proximos-meses",
    "fecha": "2026-12-11T20:56:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "El riesgo país cerró al alza en 932 puntos básicos, y el dólar se mantuvo estable",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-riesgo-pais-cerro-al-alza-en-932-puntos-basicos-y-el-dolar-se-mantuvo-estable-aCGDu9L8GEBt",
-   "fecha": "2026-12-11T20:52:08Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Récord histórico: la producción de petróleo alcanzó el millón de barriles diarios por el boom de Vaca Muerta",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/record-historico-la-produccion-de-petroleo-alcanzo-el-millon-de-barriles-diarios-por-el-boom-de-vaca-muerta/",
-   "fecha": "2026-12-11T20:08:30Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "YPF pone en marcha en Vaca Muerta la primera fractura eléctrica fuera de Estados Unidos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/471872-ypf-pone-en-marcha-en-vaca-muerta-la-primera-fractura-electrica-fuera-de-estados-unidos",
-   "fecha": "2026-12-11T20:07:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Reducen casi 60% el esquema de la CNEA al eliminar áreas duplicadas o sin funciones",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/471811-la-cnea-recorta-un-5845-sus-unidades-tras-una-reforma-interna",
-   "fecha": "2026-12-11T20:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Dora Barrancos: “Estoy segura de que este ciclo político termina el año que viene”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/dora-barrancos-estoy-segura-de-que-este-ciclo-politico-termina-el-ano-que-viene-a7tqa3o0ajNS",
-   "fecha": "2026-12-11T19:56:39Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Pronósticos de Enrique Szewach: deuda, RIGI, actividad, FMI; 2027 y 2028 gane oficialismo u oposición",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/pronosticos-de-enrique-sewach-deuda-rigi-actividad-fmi-2027-y-2028-gane-oficialismo-o-oposicion-aDRPX5r1QqHy",
-   "fecha": "2026-12-11T19:32:05Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El petróleo cayó más de un 6% tras el voto estadounidense por poner fin a la guerra en Medio Oriente",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/uruguay/economia/el-petroleo-cayo-mas-un-6-el-voto-estadounidense-poner-fin-la-guerra-medio-oriente-n6354782",
-   "fecha": "2026-12-11T19:28:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El dólar global se aproximó a su séptima suba semanal, con un mercado escétpico ante el comercio de IA",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-aproximo-su-septima-suba-semanal-un-mercado-escetpico-el-comercio-ia-n6354772",
-   "fecha": "2026-12-11T19:26:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Vacaciones cada vez más lejos: seis de cada diez personas no viajarán este verano por falta de dinero",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/vacaciones-cada-vez-mas-lejos-seis-de-cada-diez-personas-no-viajaran-este-verano-por-falta-de-dinero-a28My5G78GNc",
-   "fecha": "2026-12-11T19:06:27Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El dólar avanzó por quinto día consecutivo antes de una licitación clave de deuda",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/el-dolar-avanzo-por-quinto-dia-consecutivo-antes-de-una-licitacion-clave-de-deuda/",
-   "fecha": "2026-12-11T18:55:22Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Brasil captó US$ 674 millones con la emisión de bonos panda en China",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/brasil-capto-us-674-millones-con-la-emision-de-bonos-panda-en-china-awJyn3x6pF4w",
-   "fecha": "2026-12-11T18:53:30Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Hombres vs. mujeres al volante: qué hay detrás de las cifras de mortalidad en accidentes de tránsito",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/hombres-vs-mujeres-al-volante-que-hay-detras-de-las-cifras-de-mortalidad-en-accidentes-de-transito/",
-   "fecha": "2026-12-11T18:38:41Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Wall Street recorta suba esperada de acciones de bancos argentinos y rearma su ranking",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471716-nuevo-ranking-de-acciones-de-bancos-que-mas-subirian-segun-wall-street",
-   "fecha": "2026-12-11T18:05:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "¿Avalancha de calzado chino?: el Gobierno levanta una medida clave de protección y pone en alerta a la industria",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/avalancha-de-calzado-chino-el-gobierno-levanta-una-medida-clave-de-proteccion-y-pone-en-alerta-a-la-industria/",
-   "fecha": "2026-12-11T18:04:48Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El riesgo país anota una leve suba y el dólar opera calmo a la espera de una licitación clave",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/el-riesgo-pais-anota-una-leve-suba-y-el-dolar-opera-calmo-a-la-espera-de-una-licitacion-clave/",
-   "fecha": "2026-12-11T17:37:10Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Entre pedidos de escolta militar y sin permisos, buque chileno prepara viaje a Malvinas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/471838-entre-tensiones-militares-buque-chileno-prepara-viaje-a-malvinas",
-   "fecha": "2026-12-11T17:02:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Plazo fijo: cuánto obtenés al invertir $250.000 en 30 y en 60 días",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/plazo-fijo-cuanto-obtenes-al-invertir-250000-30-y-60-dias-n6354114",
-   "fecha": "2026-12-11T17:00:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Martín Redrado subrayó que \"la reforma del Banco Central es la más importante que se hizo en la era Milei\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/martin-redrado-subrayo-que-la-reforma-del-banco-central-es-la-mas-importante-que-se-hizo-la-era-milei-n6354927",
-   "fecha": "2026-12-11T16:40:24Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "2. Cuánto cuesta el asado y qué puede pasar con los precios antes de Navidad",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471834-precio-carne-hoy-cuanto-cuesta-corte-baja-donde-conviene-comprarlo-diciembre-2026",
-   "fecha": "2026-12-11T16:20:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Denuncias de coimas, tratos en contra y corrupción salpican a la fábrica de aviones FADEA",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/471831-denuncias-de-corrupcion-salpican-a-la-fabrica-de-aviones-fadea",
-   "fecha": "2026-12-11T16:05:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El dato de inflación de CABA alimenta expectativas de un IPC nacional menor de lo esperado en noviembre",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/11/el-dato-de-inflacion-de-caba-alimenta-expectativas-de-un-ipc-nacional-menor-de-lo-esperado-en-noviembre/",
-   "fecha": "2026-12-11T15:57:27Z",
-   "tema": "inflacion"
   }
  ]
 }
