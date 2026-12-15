@@ -317,7 +317,19 @@
     if (!c) return Promise.reject(new Error("serie desconocida: " + key));
     var limite = n || 120;
     var cached = leerCache(key, c.ttl);
-    if (cached) return Promise.resolve(enriquecer(key, c, cached.slice(-limite)));
+    if (cached) {
+      if (!/^(ipc|infM$|infIA$)/.test(key)) return Promise.resolve(enriquecer(key, c, cached.slice(-limite)));
+      // Un dato mensual publicado no debe quedar tapado por el caché local anterior.
+      return cargarIndec().then(function (doc) {
+        var f = fusionarIndec(key, cached, doc);
+        var puntos = f.puntos.slice(-1300);
+        if (JSON.stringify(puntos) !== JSON.stringify(cached)) {
+          deIndec[key] = f.indec || !!deIndec[key];
+          guardarCache(key, puntos);
+        }
+        return enriquecer(key, c, puntos.slice(-limite));
+      });
+    }
     if (vaciaReciente(key)) return Promise.reject(new Error("sin datos"));
     if (!enCurso[key]) {
       var base = cargarResumen().then(function (res) {

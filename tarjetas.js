@@ -117,6 +117,9 @@
       var RG = X.ipc_regiones || {};
       Object.keys(RG).forEach(function (k) { if (k !== "Nacional" && RG[k].infM.length) reg.push({ n: NOM[k] || k, m: ultimo(RG[k].infM)[1], a: ultimo(RG[k].infIA)[1] }); });
       reg.sort(function (a, b) { return b.m - a.m; });
+      var piso = reg.length ? reg[reg.length - 1].m : null;
+      var minReg = reg.filter(function (r) { return r.m === piso; });
+      var minNombres = minReg.map(function (r) { return r.n.split(" (")[0]; }).join(" y ");
       var nac = RG.Nacional ? ultimo(RG.Nacional.infM)[1] : null;
       function detRub(c) {
         c.innerHTML = '<p class="nx-p">En los últimos 12 meses el que más subió fue <b>' + esc(top.n.toLowerCase()) + " (" + coma(top.a) + "%)</b> y el que menos, " + esc(bajo.n.toLowerCase()) + " (" + coma(bajo.a) + "%). La línea punteada es el nivel general (" + coma(gen) + "%). Alimentos y vivienda son los que más pesan en el gasto de un hogar.</p>" +
@@ -126,9 +129,9 @@
       var t = [{ id: "rub", titulo: "Los 12 rubros", valor: top.n.split(",")[0] + " +" + coma(top.a) + "%", texto: "en un año, el que más subió; el nivel general fue " + coma(gen) + "%", mini: miniBarras(rub.map(function (x) { return x.a; })), detalle: detRub }];
       if (viv) t.push({ id: "viv", titulo: "Vivienda y servicios", valor: "+" + coma(viv.m) + "% en " + mes(viv.f), texto: "agua, luz y gas; " + coma(viv.a) + "% en un año", mini: miniLinea(viv.p.slice(-14).map(function (p) { return p[1]; })), detalle: detRub });
       if (ali) t.push({ id: "ali", titulo: "Alimentos", valor: "+" + coma(ali.m) + "% en " + mes(ali.f), texto: coma(ali.a) + "% en un año: lo que más pesa en el changuito", mini: miniLinea(ali.p.slice(-14).map(function (p) { return p[1]; })), detalle: detRub });
-      if (reg.length) t.push({ id: "reg", titulo: "Por región", valor: reg[0].n.split(" (")[0] + " " + coma(reg[0].m) + "%", texto: "la que más subió en " + mesIpc + "; " + reg[reg.length - 1].n.split(" (")[0] + " la que menos (" + coma(reg[reg.length - 1].m) + "%)", mini: miniBarras(reg.map(function (x) { return x.m; })),
+      if (reg.length) t.push({ id: "reg", titulo: "Por región", valor: reg[0].n.split(" (")[0] + " " + coma(reg[0].m) + "%", texto: "la que más subió en " + mesIpc + "; " + minNombres + (minReg.length === 1 ? " la que menos (" : " las que menos (") + coma(reg[reg.length - 1].m) + "%)", mini: miniBarras(reg.map(function (x) { return x.m; })),
         detalle: function (c) {
-          c.innerHTML = '<p class="nx-p">En ' + mesIpc + " los precios subieron <b>" + coma(nac) + "%</b> en todo el país, pero no igual en todas partes: de " + coma(reg[reg.length - 1].m) + "% en " + esc(reg[reg.length - 1].n) + " a " + coma(reg[0].m) + "% en " + esc(reg[0].n) + ". La línea punteada es el promedio del país.</p>" +
+          c.innerHTML = '<p class="nx-p">En ' + mesIpc + " los precios subieron <b>" + coma(nac) + "%</b> en todo el país, pero no igual en todas partes: de " + coma(reg[reg.length - 1].m) + "% en " + esc(minNombres) + " a " + coma(reg[0].m) + "% en " + esc(reg[0].n) + ". La línea punteada es el promedio del país.</p>" +
             barrasH(reg.map(function (x) { return [esc(x.n), x.m, coma(x.a) + "% en 12 meses"]; }), reg[0].m * 1.1, function (v) { return coma(v) + "%"; }, nac) +
             '<p class="nx-fu">INDEC, IPC por región, nivel general.</p>';
         } });
