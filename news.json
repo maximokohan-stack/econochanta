@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:49:48.806013Z",
+ "actualizado": "2026-12-15T19:04:14.725096Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,18 +60,690 @@
  ],
  "items": [
   {
-   "titulo": "Topper lanzó una liquidación en CABA con zapatillas, remeras y trajes de baño desde $13.000",
+   "titulo": "La inflación se desaceleró fuerte a 1,5% en noviembre y acumula un 28,3% en 2026",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-inflacion-se-desacelero-fuerte-15-noviembre-y-acumula-un-283-2026-n6356172",
+   "fecha": "2026-12-15T19:02:38Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-inflacion-se-desacelero-a-15-en-noviembre-y-cerrara-el-ano-en-torno-al-30-nid15122026/",
+   "fecha": "2026-12-15T19:00:36Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "La inflación se desaceleró al 1,5% en noviembre y la City anticipa cómo cerrará el año",
    "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/472114-topper-abrio-un-nuevo-outlet-con-zapatillas-desde-21000-pesos-y-descuentos-3x2",
-   "fecha": "2026-12-15T04:11:00Z",
+   "url": "https://www.iprofesional.com/economia/472210-la-inflacion-se-desacelero-al-15-en-noviembre-y-la-city-anticipa-como-cerrara-el-ano",
+   "fecha": "2026-12-15T19:00:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Las acciones argentinas suben hasta 5% en Wall Street, mientras que el riesgo país se acerca a los 980 puntos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-suben-hasta-5-en-wall-street-mientras-que-el-riesgo-pais-se-acerca-a-los-980-nid15122026/",
+   "fecha": "2026-12-15T18:58:52Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Quién es el empresario agropecuario que le regaló a sus empleados una casa",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/quien-es-el-empresario-agropecuario-que-le-regalo-a-sus-empleados-una-casa-nid15122026/",
+   "fecha": "2026-12-15T18:52:22Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Economía del conocimiento: crecen las exportaciones, pero cae el empleo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/economia-del-conocimiento-crecen-las-exportaciones-pero-cae-el-empleo-nid15122026/",
+   "fecha": "2026-12-15T18:49:11Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Vacunos: jornada con subas en el Mercado Agroganadero de Cañuelas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/vacunos-jornada-con-subas-en-el-mercado-agroganadero-de-canuelas-nid15122026/",
+   "fecha": "2026-12-15T18:40:12Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Fin de la cumbre entre Luis Caputo y Scott Bessent: \"Fue una excelente reunión\"",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/fin-la-cumbre-luis-caputo-y-scott-bessent-fue-una-excelente-reunion-n6356159",
+   "fecha": "2026-12-15T18:40:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Préstamos para jubilados de hasta $60 millones a pagar en 6 años: quiénes pueden acceder en diciembre",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/prestamos-para-jubilados-de-hasta-60-millones-a-pagar-en-6-anos-quienes-pueden-acceder-en-diciembre/",
+   "fecha": "2026-12-15T18:37:22Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Luis Caputo se reunió con el secretario del Tesoro de EEUU, Scott Bessent: “Más tarde daremos precisiones”",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-del-tesoro-de-eeuu-scott-bessent-mas-tarde-daremos-precisiones/",
+   "fecha": "2026-12-15T18:31:12Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El dólar bajó por primera vez en casi dos semanas pese a la tendencia devaluatoria del real brasileño",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/",
+   "fecha": "2026-12-15T18:24:48Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Hasta qué monto el aguinaldo no paga el impuesto a las Ganancias en diciembre 2026",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/hasta-que-monto-el-aguinaldo-no-paga-el-impuesto-las-ganancias-diciembre-2026-n6356142",
+   "fecha": "2026-12-15T18:22:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/inflacion-de-noviembre-cual-es-el-ipc-acumulado-y-que-proyectan-las-consultoras-para-este-ano-nid15122026/",
+   "fecha": "2026-12-15T18:21:18Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Compras navideñas: qué días aplicar Cuenta DNI y MODO para ahorrar hasta 35% en súper",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/472206-compras-navidenas-que-dias-aplicar-cuenta-dni-y-modo-para-ahorrar-hasta-35-en-super",
+   "fecha": "2026-12-15T18:10:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La inteligencia artificial avanza sobre las compras online, aunque los consumidores todavía desconfían de los pagos autónomos",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-inteligencia-artificial-avanza-sobre-las-compras-online-pero-los-consumidores-todavia-desconfian-de-los-pagos-autonomos-aXznC0d5ND93",
+   "fecha": "2026-12-15T18:01:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 15 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid15122026/",
+   "fecha": "2026-12-15T18:00:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Camuzzi sumará 100 kilómetros de red de gas y ampliará el servicio a 45 localidades bonaerenses",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/camuzzi-sumara-100-kilometros-de-red-de-gas-y-ampliara-el-servicio-a-45-localidades-bonaerenses/",
+   "fecha": "2026-12-15T17:50:13Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Canadá y Brasil abrirán una negociación comercial bilateral ante la \"lentitud del Mercosur\"",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/canada-y-brasil-abriran-una-negociacion-comercial-bilateral-ante-la-lentitud-del-mercosur/",
+   "fecha": "2026-12-15T17:46:51Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Precios en Argentina: qué sectores cuestan hasta 51% más que en América Latina",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472196-precios-en-argentina-que-rubros-son-los-mas-caros-de-la-region",
+   "fecha": "2026-12-15T17:05:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Eric Trump perdió casi USD 1.000 millones por el desplome del bitcoin: su fortuna cayó un 80% en 15 meses",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/eric-trump-perdio-casi-usd-1.000-millones-por-el-desplome-del-bitcoin-su-fortuna-cayo-un-80-en-15-meses-aF9MM4q6Lc1C",
+   "fecha": "2026-12-15T17:00:34Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Argentina se encareció en dólares con sectores hasta 51% más caros que el promedio de la región",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/argentina-se-sigue-encareciendo-en-dolares-y-engloba-sectores-que-son-los-mas-caros-de-la-region-aCGIp3W6tamk",
+   "fecha": "2026-12-15T16:58:35Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Deudas, vacaciones o inversiones: en qué planifican usar el aguinaldo los argentinos en diciembre",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/deudas-vacaciones-o-inversiones-que-planifican-usar-el-aguinaldo-los-argentinos-diciembre-n6356037",
+   "fecha": "2026-12-15T16:48:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "“Tenemos superávit fiscal, pero déficit de infraestructura”: la crítica por el estado de las rutas argentinas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/tenemos-superavit-fiscal-pero-deficit-de-infraestructura-la-critica-por-el-estado-de-las-rutas-argentinas/",
+   "fecha": "2026-12-15T16:40:50Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El dólar se fortalece en el mundo y suma desafíos para el plan del Gobierno y las empresas en 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-dolar-se-fortalece-en-el-mundo-y-suma-desafios-para-el-plan-del-gobierno-y-las-empresas-en-2027-nid15122026/",
+   "fecha": "2026-12-15T16:37:33Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/cuando-se-paga-el-aguinaldo-para-empleadas-domesticas-en-diciembre-2026-nid15122026/",
+   "fecha": "2026-12-15T16:35:06Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El trigo quedó en medio de un fuerte cruce entre el canciller Pablo Quirno y el diputado Guillermo Michel",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/el-trigo-quedo-en-medio-de-un-fuerte-cruce-entre-pablo-quirno-y-un-exfuncionario-de-alberto-nid15122026/",
+   "fecha": "2026-12-15T16:34:32Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este martes 15 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-martes-15-de-diciembre-nid15122026/",
+   "fecha": "2026-12-15T16:25:33Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "“¿Otra aerolínea?\" El anuncio que celebró un ministro y que terminó siendo un malentendido",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/otra-aerolinea-el-anuncio-que-celebro-un-ministro-y-que-termino-siendo-un-malentendido-nid15122026/",
+   "fecha": "2026-12-15T16:24:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Jornadas de 80 horas, salarios atrasados y acoso: las denuncias de los obreros de una automotriz china en Brasil",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/15/jornadas-de-80-horas-salarios-atrasados-y-acoso-las-denuncias-de-los-obreros-de-una-automotriz-china-en-brasil/",
+   "fecha": "2026-12-15T16:16:59Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "El boom minero también reordena el mapa de los estudios de abogados",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-boom-minero-tambien-reordena-el-mapa-de-los-estudios-de-abogados-nid15122026/",
+   "fecha": "2026-12-15T16:13:13Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cambian los desalojos desde hoy: qué debe ocurrir antes de que te obliguen a dejar una vivienda",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/cambian-los-desalojos-desde-hoy-que-debe-ocurrir-antes-de-que-te-obliguen-a-dejar-una-vivienda/",
+   "fecha": "2026-12-15T16:10:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Aguinaldo del IPS: la provincia de Buenos Aires confirmó la fecha de pago para jubilados y pensionados",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/aguinaldo-del-ips-la-provincia-de-buenos-aires-confirmo-la-fecha-de-pago-para-jubilados-y-pensionados/",
+   "fecha": "2026-12-15T16:09:58Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El mercado espera que Bessent pase de los gestos a los dólares",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-mercado-espera-que-bessent-pase-de-los-gestos-a-los-dolares-af3dU2x2ruH1",
+   "fecha": "2026-12-15T16:05:56Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Antes de su encuentro con Bessent, Caputo se reunió con el secretario de Energía de EE.UU para analizar nuevas inversiones en Vaca Muerta",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-de-energia-de-estados-unidos-para-discutir-inversiones-en-vaca-muerta/",
+   "fecha": "2026-12-15T16:02:35Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Según el Ieral: la soja recuperó precio, pero la rentabilidad del campo sigue por debajo de niveles históricos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/segun-el-ieral-la-soja-recupero-precio-pero-la-rentabilidad-del-campo-sigue-por-debajo-de-niveles-nid15122026/",
+   "fecha": "2026-12-15T15:56:16Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "¿El fin de los alambrados en el campo?: llega a la Argentina un unicornio que permite manejar el ganado desde el celular",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/el-fin-de-los-alambrados-en-el-campo-llega-a-la-argentina-un-unicornio-que-permite-manejar-el-ganado-desde-el-celular/",
+   "fecha": "2026-12-15T15:54:59Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La Argentina redujo su riesgo económico pero perdió atractivo para los inversores, según un ranking regional",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/la-argentina-redujo-su-riesgo-economico-pero-perdio-atractivo-para-los-inversores-segun-un-ranking-regional/",
+   "fecha": "2026-12-15T15:45:56Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La Bolsa porteña sube y el riesgo país opera estable a la espera de la reunión de Caputo en Estados Unidos",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/la-bolsa-portena-sube-y-el-riesgo-pais-opera-estable-a-la-espera-de-la-reunion-de-caputo-en-estados-unidos/",
+   "fecha": "2026-12-15T15:43:13Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Varsavsky se quedaron con una estancia de 328.000 hectáreas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/megacompra-de-tierras-un-importante-grupo-mendocino-y-el-empresario-martin-varsavsky-se-quedaron-con-nid14122026/",
+   "fecha": "2026-12-15T15:39:39Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“No tenemos ni un pan dulce encargado”, aseguran con preocupación los panaderos",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/no-tenemos-ni-un-pan-dulce-encargado-aseguran-los-panaderos-aSd2I2c9sS6O",
+   "fecha": "2026-12-15T15:27:26Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Autorizaron la conducción autónoma de Tesla en Europa: qué impacto puede tener en la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/autorizaron-la-conduccion-autonoma-de-tesla-en-europa-que-impacto-puede-tener-en-la-argentina/",
+   "fecha": "2026-12-15T15:26:07Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cómo son los descuentos en el outlet de electrodomésticos de Coto",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/471916-outlet-de-coto-liquida-electrodomesticos-con-hasta-40-por-ciento-descuento",
+   "fecha": "2026-12-15T15:25:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los sueldos de argentinos que trabajan para el exterior crecieron 19,5% en 2026",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/management/472183-los-sueldos-de-argentinos-que-trabajan-para-el-exterior-crecieron-195-en-2026",
+   "fecha": "2026-12-15T15:18:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El gobierno adelantó que el salario mínimo volverá a crecer por encima de la inflación",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/uruguay/economia/el-gobierno-adelanto-que-el-salario-minimo-volvera-crecer-encima-la-inflacion-n6356047",
+   "fecha": "2026-12-15T15:17:31Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Caputo se reunió con el secretario de Energía de Trump mientras EE.UU. busca ampliar su presencia energética en Argentina",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/caputo-se-reunio-con-chris-wright-mientras-ee.uu.-busca-ampliar-su-presencia-energetica-en-argentina-aExZT2y7zi6E",
+   "fecha": "2026-12-15T15:15:12Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "\"Cómo jubilarse rico\", el libro con recomendaciones para planificar el retiro con libertad financiera",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/como-jubilarse-rico-el-libro-con-recomendaciones-para-planificar-el-retiro-con-libertad-financiera/",
+   "fecha": "2026-12-15T15:12:26Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La empresa de US$5300 millones que desembarca en la Argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/la-empresa-de-us5300-millones-que-desembarca-en-la-argentina-nid15122026/",
+   "fecha": "2026-12-15T15:00:11Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Peter Lamelas anticipó “novedades” en la reunión entre Luis Caputo y Scott Bessent",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/internacional/peter-lamelas-anticipo-novedades-en-la-reunion-entre-luis-caputo-y-scott-bessent-aCJrN9y6Ko8r",
+   "fecha": "2026-12-15T14:55:44Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Aires son un problema estructural",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/perdidas-de-hasta-us650-millones-advierten-que-las-inundaciones-en-buenos-aires-son-un-problema-nid15122026/",
+   "fecha": "2026-12-15T14:54:16Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Binance habilitó la compra y venta de USDC directamente con pesos argentinos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/IA/binance-habilito-la-compra-y-venta-de-usdc-directamente-con-pesos-argentinos-nid15122026/",
+   "fecha": "2026-12-15T14:52:19Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Camuzzi invertirá más de $3.500 millones para ampliar la red de gas en 45 localidades bonaerenses",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/camuzzi-invertira-mas-de-3.500-millones-para-ampliar-la-red-de-gas-en-45-localidades-bonaerenses-azjL54i89PIc",
+   "fecha": "2026-12-15T14:52:05Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Compras de Navidad con ahorro: todas las promociones bancarias, descuentos y reintegros",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
+   "fecha": "2026-12-15T14:49:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/sturzenegger-cuestiono-a-los-bancos-por-las-tasas-de-los-plazos-fijos-uva-nid15122026/",
+   "fecha": "2026-12-15T14:47:57Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Una basílica con toboganes y un parque acuático para Tevez: la fábrica que convirtió los juegos para chicos en un negocio de exportación",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/una-basilica-con-toboganes-y-un-parque-acuatico-para-tevez-la-fabrica-que-convirtio-los-juegos-para-nid15122026/",
+   "fecha": "2026-12-15T14:46:16Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Se perdieron 32.862 empresas y 482.596 puestos de trabajo en la era Milei",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/management/472128-se-perdieron-32862-empresas-y-482596-empleos-en-la-era-milei",
+   "fecha": "2026-12-15T14:34:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La herencia de Warren Buffett: la curiosa forma en que el legendario inversor distribuyó su fortuna de USD 160.000 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/la-herencia-de-warren-buffett-la-curiosa-forma-en-que-el-legendario-inversor-distribuyo-su-fortuna-de-usd-160000-millones/",
+   "fecha": "2026-12-15T14:31:54Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Milei busca un golpe de efecto antes de fin de año: menos inflación y gesto clave de Trump",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472091-milei-busca-un-golpe-de-efecto-con-menos-inflacion-y-un-gesto-clave-de-trump",
+   "fecha": "2026-12-15T14:30:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El riesgo país se acerca a los 1.000 puntos y el mercado espera señales de la reunión entre Caputo y Bessent",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-se-acerca-a-los-1.000-puntos-y-el-mercado-espera-senales-de-la-reunion-entre-caputo-y-bessent-aUEpb0t5AZyj",
+   "fecha": "2026-12-15T14:07:13Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Peter Lamelas alimentó las expectativas de una ayuda del Tesoro de EEUU antes de la reunión entre Caputo y Bessent",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/peter-lamelas-alimento-las-expectativas-de-una-ayuda-del-tesoro-de-eeuu-antes-de-la-reunion-entre-caputo-y-bessent/",
+   "fecha": "2026-12-15T14:06:12Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Revés para Donald Trump en su intento por avanzar contra la Fed: Lisa Cook no será investigada",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/reves-donald-trump-su-intento-avanzar-contra-la-fed-lisa-cook-no-sera-investigada-n6356017",
+   "fecha": "2026-12-15T14:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El endeudamiento de las familias cambia de composición: crece el crédito no bancario y cede la mora",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/el-endeudamiento-de-las-familias-cambia-de-composicion-crece-el-credito-no-bancario-y-cede-la-mora/",
+   "fecha": "2026-12-15T13:58:13Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Una láctea cordobesa se consagra como la mejor productora de dulce de leche argentino",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/472168-lactea-cordobesa-elegida-la-mejor-productora-de-dulce-de-leche",
+   "fecha": "2026-12-15T13:56:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Aumento de producción y dudas: cuál es la proyección de la industria automotriz para el 2027 luego de caer 15% este año",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/aumento-de-produccion-y-dudas-cual-es-la-proyeccion-de-la-industria-automotriz-para-el-2027-luego-de-caer-15-este-ano/",
+   "fecha": "2026-12-15T13:51:25Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Buenos Aires en diciembre 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/aguinaldo-del-ips-cuando-cobran-los-jubilados-estatales-y-docentes-de-la-provincia-de-buenos-aires-nid15122026/",
+   "fecha": "2026-12-15T13:46:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Israelíes y un empresario con peso político buscan asociarse a Fabricaciones Militares",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/472163-fabricaciones-militares-interes-de-israelies-y-empresario-local",
+   "fecha": "2026-12-15T13:27:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "En septiembre volvió a caer la cantidad de empresas y ya se perdieron casi 33.000 desde que asumió Milei",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/en-septiembre-volvio-caer-la-cantidad-empresas-y-ya-se-perdieron-casi-33000-que-asumio-milei-n6355998",
+   "fecha": "2026-12-15T13:23:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cuánto cuesta vacacionar en Cancún en el verano 2027 entre vuelos, estadía y alojamiento",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/472161-verano-2027-cuanto-cuesta-vacacionar-en-cancun",
+   "fecha": "2026-12-15T13:15:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Mar del Plata vs. Búzios: cuánto costará viajar a cada destino este verano",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/mar-del-plata-vs-buzios-cuanto-costara-viajar-a-cada-destino-este-verano/",
+   "fecha": "2026-12-15T13:04:43Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Empleadas domésticas: ARCA habilita una nueva herramienta para acreditar ingresos y facilitar trámites",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/empleadas-domesticas-arca-habilita-una-nueva-herramienta-para-acreditar-ingresos-y-facilitar-tramites/",
+   "fecha": "2026-12-15T12:59:47Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El embajador Peter Lamelas anticipó novedades del Tesoro de EEUU y dio una pista sobre Scott Bessent",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-embajador-peter-lamelas-anticipo-novedades-del-tesoro-eeuu-y-dio-una-pista-scott-bessent-n6355983",
+   "fecha": "2026-12-15T12:50:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Nuevo certificado: empleadas de casas particulares podrán acreditar sus ingresos sin pedírselo al empleador",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/empleadas-de-casas-particulares-podran-acreditar-ingresos-sin-pedirselo-al-empleador-aCJHo9h99K1c",
+   "fecha": "2026-12-15T12:46:14Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Una rama, un incendio el día del debut y un pase de facturas: la trama detrás del colectivo eléctrico que no sirve más",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/una-rama-un-incendio-el-dia-del-debut-y-un-pase-de-facturas-la-trama-detras-del-colectivo-electrico-nid15122026/",
+   "fecha": "2026-12-15T12:39:24Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El petróleo baja ligeramente ante la preocupación por el excedente de oferta",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/uruguay/economia/el-petroleo-baja-ligeramente-la-preocupacion-el-excedente-oferta-n6355951",
+   "fecha": "2026-12-15T12:33:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El dólar global se mantiene firme en medio de reuniones de bancos centrales",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-firme-medio-reuniones-bancos-centrales-n6355947",
+   "fecha": "2026-12-15T12:32:53Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/un-violento-temporal-dano-cultivos-derribo-silos-y-dejo-un-trabajador-rural-herido-nid14122026/",
+   "fecha": "2026-12-15T12:29:58Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Reunión clave: Caputo tendrá un mano a mano con Scott Bessent y hay expectativa por el apoyo de EEUU al Gobierno",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/reunion-clave-caputo-tendra-un-mano-a-mano-con-scott-bessent-y-hay-expectativa-por-el-apoyo-de-eeuu-al-gobierno/",
+   "fecha": "2026-12-15T12:14:42Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Probamos los nuevos auriculares abiertos Anker Soundcore AeroClip 2: cómo suenan y qué tan cómodos son",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/tecnologia/probamos-los-nuevos-auriculares-abiertos-anker-soundcore-aeroclip-2-como-suenan-y-que-tan-comodos-nid15122026/",
+   "fecha": "2026-12-15T12:09:27Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cambian los billetes de euros por primera vez en casi 25 años: cómo serán y cuándo entrarán en circulación",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/como-seran-los-nuevos-billetes-de-euros-y-cuando-entran-en-circulacion-aJlv76P35nzD",
+   "fecha": "2026-12-15T12:05:30Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Llegan los poderosos helicópteros Black Hawk que el Gobierno compró a Estados Unidos",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/472008-llegan-los-helicopteros-black-hawk-que-el-gobierno-compro-a-eeuu",
+   "fecha": "2026-12-15T12:05:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Despidos y FOBO: el miedo de quedar obsoletos en la era de la inteligencia artificial",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/15/despidos-y-fobo-el-miedo-de-quedar-obsoletos-en-la-era-de-la-inteligencia-artificial/",
+   "fecha": "2026-12-15T11:57:42Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Tras el acuerdo Argentina-EEUU, el gobierno de Trump financiará con USD 3.500 millones un proyecto de IA en La Patagonia",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/tras-el-acuerdo-argentina-eeuu-el-gobierno-de-trump-financiara-con-usd-3500-millones-un-proyecto-de-ia-en-la-patagonia/",
+   "fecha": "2026-12-15T11:55:07Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cómo participar de las subastas de locomotoras y vagones del Belgrano Cargas",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/como-participar-de-las-subastas-de-locomotoras-y-vagones-del-belgrano-cargas-aXKAM9S1qAnE",
+   "fecha": "2026-12-15T11:48:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "¿La Argentina está cara o barata?: qué lugar ocupa el país en un ranking de precios de América Latina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/15/la-argentina-esta-cara-o-barata-que-lugar-ocupa-el-pais-en-un-ranking-de-precios-de-america-latina/",
+   "fecha": "2026-12-15T11:34:08Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "ARCA habilitó un certificado digital de ingresos para trabajadoras de casas particulares",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/arca-habilito-un-certificado-digital-ingresos-trabajadoras-casas-particulares-n6355920",
+   "fecha": "2026-12-15T11:30:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Monotributo: cómo será la jubilación con el aporte de cada categoría en diciembre de 2026",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/management/472009-jubilacion-del-monotributo-montos-y-aportes-por-categoria-en-2026",
+   "fecha": "2026-12-15T11:21:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Estados Unidos prevé financiar con hasta US$ 3.500 millones el proyecto de IA de Pampa Energía en Neuquén",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/estados-unidos-preve-financiar-con-hasta-us-3.500-millones-el-proyecto-de-ia-de-pampa-energia-en-neuquen-aR1fB6S5z9tF",
+   "fecha": "2026-12-15T11:19:56Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "ARBA inicia la última etapa del régimen especial para regularizar deudas: cómo acceder y fecha límite",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/arba-inicia-la-ultima-etapa-del-regimen-especial-regularizar-deudas-como-acceder-y-fecha-limite-n6355924",
+   "fecha": "2026-12-15T11:11:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Aguinaldo de diciembre 2026: el IPS confirmó la fecha de pago y algunos jubilados cobrarán antes",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-ips-confirmo-la-fecha-de-pago-del-aguinaldo-y-algunos-jubilados-cobraran-antes-atNH31f3OeP6",
+   "fecha": "2026-12-15T11:07:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Gobierno subastará trenes de las líneas Belgrano, San Martín y Urquiza",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/belgrano-cargas-el-gobierno-subastara-los-trenes-tres-lineas-el-18-febrero-n6355918",
+   "fecha": "2026-12-15T11:02:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-diciembre-de-2026-nid24112026/",
+   "fecha": "2026-12-15T10:55:51Z",
    "tema": "otros"
   },
   {
    "titulo": "Cuánto cobra de aguinaldo una empleada doméstica que trabaja 4 horas por semana",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/actualidad/472112-empleada-domestica-cuanto-se-cobra-de-aguinaldo-en-diciembre-y-como-calcularlo",
-   "fecha": "2026-12-15T03:49:00Z",
+   "fecha": "2026-12-15T10:49:00Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "ANSES comienza a pagar dos nuevas asignaciones este martes 15 de diciembre: quiénes cobran hoy según su DNI",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/anses-quienes-cobran-hoy-martes-15-de-diciembre-a40-a77Oc7X9Qpy3",
+   "fecha": "2026-12-15T10:42:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El INDEC revela hoy la inflación de noviembre con expectativas de quebrar nuevamente el 2%",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-indec-revela-hoy-la-inflacion-de-noviembre-con-expectativas-de-quebrar-nuevamente-el-2-aWsKA3O8Cy7u",
+   "fecha": "2026-12-15T10:35:35Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Topper lanzó una liquidación en CABA con zapatillas, remeras y trajes de baño desde $13.000",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/472114-topper-abrio-un-nuevo-outlet-con-zapatillas-desde-21000-pesos-y-descuentos-3x2",
+   "fecha": "2026-12-15T10:11:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Dólares e inversiones: proyectan una mayor llegada de capitales a la Argentina en 2027, pero alertan por las urnas",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/inversiones-el-iif-proyecta-un-mayor-flujo-extranjero-argentina-2027-n6355847",
+   "fecha": "2026-12-15T10:00:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Se agrava la falta de pesos y Caputo ahora pulsea con las empresas por la liquidez",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472089-caputo-ahora-puja-por-los-pesos-que-necesitan-las-empresas",
+   "fecha": "2026-12-15T10:00:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Deuda en pesos: el mercado desconfía de las señales al dólar del Gobierno de cara a 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/deuda-en-pesos-el-mercado-desconfia-de-las-senales-al-dolar-del-gobierno-de-cara-a-2027-afiRv0u1ai4W",
+   "fecha": "2026-12-15T08:30:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El Gobierno convocó a subastas para vender el material rodante del Belgrano Cargas",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-gobierno-convoco-a-subastas-para-vender-el-material-rodante-del-belgrano-cargas-a7fIZ9T78h5h",
+   "fecha": "2026-12-15T08:11:19Z",
+   "tema": "politica"
   },
   {
    "titulo": "El INDEC da a conocer la inflación de noviembre, que podría ser la más baja del año",
@@ -81,39 +753,11 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Luis Perez Companc: uno de los principales inversores de la Argentina, con una estrategia enfocada en energía, agro y alimentos",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/luis-perez-companc-uno-de-los-principales-inversores-de-la-argentina-con-una-estrategia-enfocada-en-nid14122026/",
-   "fecha": "2026-12-15T02:55:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El Gobierno intimó a ATE por el paro de aeropuertos: qué pasará con la medida de fuerza",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/15/el-gobierno-intimo-a-ate-por-el-paro-de-aeropuertos-que-pasara-con-la-medida-de-fuerza/",
-   "fecha": "2026-12-15T02:46:21Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Brasil aprobó un impuesto del 5% a las grandes tecnológicas impulsado por Lula",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/brasil-aprobo-un-impuesto-del-5-a-las-grandes-tecnologicas-impulsado-por-lula-atwRT1B6M7vH",
    "fecha": "2026-12-15T02:15:43Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Advierten que en un municipio bonaerense hay un solo patrullero operativo para vigilar 475.000 hectáreas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/advierten-que-en-un-municipio-bonaerense-hay-un-solo-patrullero-operativo-para-vigilar-475000-nid14122026/",
-   "fecha": "2026-12-14T23:59:01Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural herido",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/un-violento-temporal-dano-cultivos-derribo-silos-y-dejo-un-trabajador-rural-herido-nid14122026/",
-   "fecha": "2026-12-14T23:58:36Z",
-   "tema": "otros"
   },
   {
    "titulo": "Valorización financiera sin deuda externa, el esquema de Caputo según los economistas de Feletti",
@@ -127,20 +771,6 @@
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/india-busca-aliados-disputarle-el-dominio-tierras-raras-china-n6355850",
    "fecha": "2026-12-14T23:28:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Desalojos exprés y expropiaciones más caras: las claves de las reformas que rigen desde mañana con la “ley de tierras”",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/desalojos-expres-y-expropiaciones-mas-caras-las-claves-de-las-reformas-que-rigen-desde-manana-con-la-nid14122026/",
-   "fecha": "2026-12-14T23:15:26Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e hizo un novedoso desarrollo inmobiliario",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/un-imperio-a-los-44-anos-empezo-con-cuatro-empleados-compro-campos-camiones-e-hizo-un-novedoso-nid14122026/",
-   "fecha": "2026-12-14T23:14:48Z",
    "tema": "otros"
   },
   {
@@ -172,13 +802,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Cuándo paga el aguinaldo la provincia de Santa Fe para trabajadores de la administración pública",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-santa-fe-para-trabajadores-de-la-administracion-publica-nid14122026/",
-   "fecha": "2026-12-14T22:48:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El ajuste en salarios, empleo y morosidad en la era Milei impactó de manera desigual en las provincias",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/el-ajuste-en-salarios-empleo-y-morosidad-impacto-de-manera-desigual-en-las-provincias-awZia3l78rM7",
@@ -200,633 +823,10 @@
    "tema": "otros"
   },
   {
-   "titulo": "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Varsavsky se quedaron con una estancia de 328.000 hectáreas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/megacompra-de-tierras-un-importante-grupo-mendocino-y-el-empresario-martin-varsavsky-se-quedaron-con-nid14122026/",
-   "fecha": "2026-12-14T22:37:38Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El petróleo se mantuvo cerca de mínimos de cuatro meses pese a los nuevos ataques en Medio Oriente",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/uruguay/economia/el-petroleo-se-mantuvo-cerca-minimos-cuatro-meses-pese-los-nuevos-ataques-medio-oriente-n6355551",
    "fecha": "2026-12-14T22:37:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina: IA, energía nuclear y exploración espacial",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/estados-unidos-anuncio-un-acuerdo-de-cooperacion-tecnologica-con-argentina-ia-energia-nuclear-y-exploracion-espacial/",
-   "fecha": "2026-12-14T22:35:49Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/aguinaldo-2026-la-fecha-de-cobro-para-los-trabajadores-en-diciembre-nid14122026/",
-   "fecha": "2026-12-14T22:35:05Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Para mí no hay plan”: Ignacio de Mendiguren cuestionó en RDEco la estrategia económica de Milei",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/para-mi-no-hay-plan-ignacio-de-mendiguren-cuestiono-en-rdeco-la-estrategia-economica-de-milei-aewLG6M3bkrP",
-   "fecha": "2026-12-14T22:33:47Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Rio Tinto redobla su apuesta en el país y aumenta su participación en un megaproyecto",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/rio-tinto-redobla-su-apuesta-en-el-pais-y-aumenta-su-participacion-en-un-megaproyecto-nid14122026/",
-   "fecha": "2026-12-14T22:24:19Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Gerardo della Paolera advirtió en RDEco sobre los riesgos electorales de Milei: “El Gobierno se equivocó con el riesgo kuka”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/gerardo-della-paolera-advirtio-en-rdeco-sobre-los-riesgos-electorales-de-milei-el-gobierno-se-equivoco-con-el-riesgo-kuka-aA9Ul6e3m0fe",
-   "fecha": "2026-12-14T22:21:49Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "YPF, Shell y Pluspetrol preparan un RIGI en Vaca Muerta por u$s23.000 millones",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472085-ypf-shell-y-pluspetrol-preparan-un-rigi-en-vaca-muerta-por-23000-millones-dolares",
-   "fecha": "2026-12-14T22:18:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Gerardo della Paolera en RDEco sobre el plan de Milei: “Hace falta un programa de política monetaria y financiera absolutamente clara”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/gerardo-della-paolera-en-rdeco-sobre-el-plan-de-milei-hace-falta-un-programa-de-politica-monetaria-y-financiera-absolutamente-clara-a24cL4E1BsqM",
-   "fecha": "2026-12-14T22:03:02Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "En su testamento, Warren Buffett dejó millones de dólares a su asistente y al menos USD 100.000 a empleados",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/en-su-testamento-warren-buffett-dejo-millones-de-dolares-a-su-asistente-y-al-menos-usd-100.000-a-empleados-awnjL5U7X3Hc",
-   "fecha": "2026-12-14T21:58:14Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Vacunos: el valor de la hacienda se mantuvo muy firme en un remate especial",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/vacunos-el-valor-de-la-hacienda-se-mantuvo-muy-firme-en-un-remate-especial-nid14122026/",
-   "fecha": "2026-12-14T21:55:05Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "De la IA a la energía nuclear: la Argentina y Estados Unidos firman un nuevo acuerdo en el G20",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/de-la-inteligencia-artificial-a-la-energia-nuclear-los-alcances-de-un-nuevo-acuerdo-con-estados-nid14122026/",
-   "fecha": "2026-12-14T21:41:04Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: Ignacio de Mendiguren y Gerardo della Paolera analizaron los extremos de la política económica",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-ignacio-de-mendiguren-y-gerardo-della-paolera-analizaron-los-extremos-de-la-politica-economica-aqhq13P0POcd",
-   "fecha": "2026-12-14T21:38:05Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El riesgo país volvió a acercarse a los 1.000 puntos y el Banco Central no compró dólares por tercer día consecutivo",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
-   "fecha": "2026-12-14T21:32:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "La empresa estadounidense AES reduce su presencia en Argentina y vende acciones de termoeléctricas a Pampa Energía",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-empresa-estadounidense-aes-vende-acciones-de-termoelectricas-a-pampa-energia-a1NI38s0c8TW",
-   "fecha": "2026-12-14T21:16:36Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Subieron las acciones argentinas, mientras cayeron los bonos y se elevó el riesgo país",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/suben-las-acciones-argentinas-mientras-caen-los-bonos-y-se-eleva-el-riesgo-pais/",
-   "fecha": "2026-12-14T21:13:28Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "La presión de Ingresos Brutos sobre el comercio aumentó hasta un 50% desde 2010: cuáles son las provincias que más cobran",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/la-presion-de-ingresos-brutos-sobre-el-comercio-aumento-hasta-un-50-desde-2010-cuales-son-las-provincias-que-mas-cobran/",
-   "fecha": "2026-12-14T21:10:57Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Encargados de edificios: cuánto cobran en diciembre y cómo impactan en las expensas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472083-encargados-de-edificios-cuanto-cobran-en-diciembre-2026-como-impactan-en-expensas",
-   "fecha": "2026-12-14T21:10:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Fecha de cobro de Anses: el calendario de pagos para este lunes 14 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/fecha-de-cobro-de-anses-el-calendario-de-pagos-para-este-lunes-14-de-diciembre-nid14122026/",
-   "fecha": "2026-12-14T21:08:54Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Mercados: el riesgo país volvió a subir y superó los 950 puntos, mientras que las acciones rebotaron 5%",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/mercados-el-riesgo-pais-vuelve-a-subir-y-supera-los-950-puntos-mientras-que-las-acciones-rebotan-5-nid14122026/",
-   "fecha": "2026-12-14T21:05:57Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "ANSES: quiénes cobran hoy, lunes 14 de diciembre de 2026",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/anses-quienes-cobran-hoy-lunes-14-de-diciembre-de-2026/",
-   "fecha": "2026-12-14T20:59:07Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Fue un plan más de desinflación que de estabilización”: Gerardo della Paolera evaluó en RDEco el programa económico de Milei",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/fue-un-plan-mas-de-desinflacion-que-de-estabilizacion-gerardo-della-paolera-evaluo-en-rdeco-el-programa-economico-de-milei-a6xph3W9aoE9",
-   "fecha": "2026-12-14T20:57:09Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La cantidad de empresas registradas acumula 20 meses de caída y es la menor en 19 años",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-cantidad-de-empresas-registradas-acumula-20-meses-de-caida-y-es-la-menor-en-19-anos-nid14122026/",
-   "fecha": "2026-12-14T20:52:39Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Todas las fechas de cobro del aguinaldo para los jubilados de Anses en diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/todas-las-fechas-de-cobro-del-aguinaldo-para-los-jubilados-de-anses-en-diciembre-2026-nid11122026/",
-   "fecha": "2026-12-14T20:51:18Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Consumo masivo: crecen las compras en autoservicios, mientras caen más de 10% en supermercados",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/consumo-masivo-crecen-las-compras-autoservicios-mientras-caen-mas-10-supermercados-n6355695",
-   "fecha": "2026-12-14T20:41:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-3-nid10122026/",
-   "fecha": "2026-12-14T20:40:14Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cuándo paga el aguinaldo la provincia de Córdoba para trabajadores de la administración pública",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-cordoba-para-trabajadores-de-la-administracion-publica-nid14122026/",
-   "fecha": "2026-12-14T20:32:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La carga de Ingresos Brutos sobre el comercio mayorista subió casi 50% desde 2010, en pleno debate por bajar el impuesto",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-carga-de-ingresos-brutos-sobre-el-comercio-mayorista-subio-casi-50-desde-2010-en-pleno-debate-por-bajar-el-impuesto-aIqJ32F4Z6HO",
-   "fecha": "2026-12-14T20:29:31Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 14 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid14122026/",
-   "fecha": "2026-12-14T20:28:29Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "El dólar minorista operó estable en los bancos y subieron las cotizaciones financieras",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
-   "fecha": "2026-12-14T20:17:47Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "El campo ya juega las elecciones de 2027: la ganadería sostiene el ánimo del agro mientras otras actividades pierden confianza",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-campo-ya-juega-las-elecciones-de-2027-la-ganaderia-sostiene-el-animo-del-agro-mientras-otras-nid14122026/",
-   "fecha": "2026-12-14T20:05:59Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El precio del barril se desplomó 30% en 60 días y presiona las exportaciones de petróleo",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472068-el-precio-del-barril-se-desplomo-30-por-ciento-en-60-dias-y-presiona-las-exportaciones-de-petroleo",
-   "fecha": "2026-12-14T19:57:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La quiebra de Aquarium Mar del Plata: cuánto dinero se recuperó y qué pasó con los animales",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/la-quiebra-de-aquarium-mar-del-plata-cuanto-dinero-se-recupero-y-que-paso-con-los-animales-nid14122026/",
-   "fecha": "2026-12-14T19:55:22Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Vía Navegable Argentina avanza en la modernización tecnológica de la Vía Navegable Troncal",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/empresas-y-protagonistas/via-navegable-argentina-avanza-en-la-modernizacion-tecnologica-de-la-via-navegable-troncal-a3V6e8K1I1Ui",
-   "fecha": "2026-12-14T19:54:40Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El Gobierno acelera las gestiones con bancos internacionales y espera el aval del FMI esta semana",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-gobierno-acelera-las-gestiones-con-los-bancos-y-espera-el-aval-del-fmi-esta-semana-nid14122026/",
-   "fecha": "2026-12-14T19:47:41Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El empresario agropecuario que emocionó a todos: le regaló una casa a uno de sus empleados en la fiesta de fin de año",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/el-empresario-agropecuario-que-emociono-a-todos-le-regalo-una-casa-a-uno-de-sus-empleados-en-la-fiesta-de-fin-de-ano/",
-   "fecha": "2026-12-14T19:46:35Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Ingresos Brutos: la carga tributaria de los comercios aumentó hasta 50% en los últimos 16 años",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/ingresos-brutos-la-carga-tributaria-de-los-comercios-aumento-hasta-50-en-los-ultimos-16-anos-nid14122026/",
-   "fecha": "2026-12-14T19:34:18Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "\"El dólar\": Ámbito estrena el segundo capítulo de su informe audiovisual",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-dolar-ambito-estrena-el-segundo-capitulo-su-informe-audiovisual-n6355762",
-   "fecha": "2026-12-14T19:34:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Claudio Loser: \"Aunque gane Milei, en 2028 si no se abren los mercados Argentina tendrá que reestructurar su deuda\"",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/claudio-loser-aunque-gane-milei-en-2028-si-no-se-abren-los-mercados-argentina-tendra-que-reestructurar-su-deuda-aTVC88D6bK1y",
-   "fecha": "2026-12-14T19:10:28Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Plazo fijo de Santander: cuánto ganás si invertís $2 millones a 30 días",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/472055-plazo-fijo-de-santander-cuanto-ganas-si-invertis-2-millones-de-pesos-a-30-dias",
-   "fecha": "2026-12-14T19:10:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Señal de EE.UU. en la cumbre  del G20: Caputo se reunirá con Bessent mañana",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/",
-   "fecha": "2026-12-14T18:57:56Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El Gobierno enfrenta una semana clave: revisión del FMI, dato de inflación y Presupuesto",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472064-el-gobierno-enfrenta-una-semana-clave-revision-del-fmi-dato-de-inflacion-y-presupuesto",
-   "fecha": "2026-12-14T18:48:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "¿De qué vas a vivir cuando dejes de trabajar? Cómo planificar la jubilación a cualquier edad",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/de-que-vas-a-vivir-cuando-dejes-de-trabajar-como-planificar-la-jubilacion-a-cualquier-edad-nid14122026/",
-   "fecha": "2026-12-14T18:38:54Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "AES achica su presencia en el país y Mindlin se posiciona para quedarse con una usina estratégica",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/aes-achica-su-presencia-en-el-pais-y-mindlin-se-posiciona-para-quedarse-con-una-usina-estrategica-nid14122026/",
-   "fecha": "2026-12-14T18:35:59Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "CEDEAR de memorias para IA puede saltar 62% en dólares y es recomendado por expertos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471882-cedear-tecnologico-puede-saltar-62-por-ciento-dolares-analistas-aprovecharlo",
-   "fecha": "2026-12-14T18:25:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Pampa Energía aumentó su participación en dos termoeléctricas que serán privatizadas a comienzos de 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/pampa-energia-aumento-su-participacion-en-dos-termoelectricas-que-seran-privatizadas-a-comienzos-de-2026/",
-   "fecha": "2026-12-14T18:24:11Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Mercado Pago consiguió ser banco y un dato clave hace prever que será el más grande",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471741-por-que-mercado-pago-puede-ser-el-banco-mas-grande-de-argentina",
-   "fecha": "2026-12-14T18:23:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Peritos de la Corte tasaron en casi 9 millones de dólares la mansión de Pilar atribuida a Toviggino",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/peritos-de-la-corte-tasaron-en-casi-9-millones-de-dolares-la-mansion-de-pilar-atribuida-a-toviggino-aWk4E7M7rIBo",
-   "fecha": "2026-12-14T18:17:44Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El calendario ANSES de diciembre 2026: jubilaciones, pensiones y Asignación Universal por Hijo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/consulta-el-calendario-anses-de-diciembre-jubilaciones-pensiones-y-asignacion-universal-por-hijo-a50-aUKB38q5EDq8",
-   "fecha": "2026-12-14T18:13:59Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Eduardo Lahoz: “Cerraron 30 mil PyMEs porque no pueden competir con las importaciones”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/eduardo-lahoz-cerraron-30-mil-pymes-porque-no-pueden-competir-con-las-importaciones-aoIls5V6MF8W",
-   "fecha": "2026-12-14T18:08:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Inauguran la obra vial de Añelo que financiaron las petroleras de Vaca Muerta",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472032-inauguran-la-obra-vial-de-anelo-que-financiaron-las-petroleras-de-vaca-muerta",
-   "fecha": "2026-12-14T17:55:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La estabilidad y los mínimos históricos marcaron el año de brecha de precios con Argentina y Brasil",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/uruguay/economia/la-estabilidad-y-los-minimos-historicos-marcaron-el-ano-brecha-precios-argentina-y-brasil-n6355697",
-   "fecha": "2026-12-14T17:47:11Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Dólar e inflación: qué espera para 2027 uno de los economistas más seguidos en la City",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471893-dolar-e-inflacion-que-espera-un-economista-top-para-2027",
-   "fecha": "2026-12-14T17:30:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "El Gobierno apura una ingeniería financiera para adelantar fondos de CAF y Fonplata que son clave para el pago de deuda de enero",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/el-gobierno-apura-una-ingenieria-financiera-para-adelantar-fondos-de-caf-y-fonplata-que-son-clave-para-el-pago-de-deuda-de-enero/",
-   "fecha": "2026-12-14T17:20:39Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El PBI del G20 aceleró en el tercer trimestre y creció 1%, su mejor registro desde 2024",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-pbi-del-g20-acelero-el-tercer-trimestre-y-crecio-1-su-mejor-registro-2024-n6355689",
-   "fecha": "2026-12-14T17:11:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "YPF presentará al RIGI un proyecto con Shell en Vaca Muerta por US$ 23.000 millones",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/ypf-presentara-al-rigi-un-proyecto-con-shell-en-vaca-muerta-por-us-23.000-millones-aWD0F8X5BMDo",
-   "fecha": "2026-12-14T17:07:01Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Plazo fijo vs. billeteras virtuales: cuánto ganás hoy con $1.000.000 a 30 días",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/plazo-fijo-vs-billeteras-virtuales-cuanto-ganas-hoy-1000000-30-dias-n6355637",
-   "fecha": "2026-12-14T17:00:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Por qué se disparó en Wall Street el valor de la acción de Anthropic y los expertos recomiendan su compra",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/por-que-se-disparo-en-wall-street-el-valor-de-la-accion-de-anthropic-y-los-expertos-recomiendan-su-compra/",
-   "fecha": "2026-12-14T16:56:15Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "La Argentina exportó USD 19.533 millones a Oriente y consolida a la región como principal destino de la agroindustria",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/la-argentina-exporto-usd-19533-millones-a-oriente-y-consolida-a-la-region-como-principal-destino-de-la-agroindustria/",
-   "fecha": "2026-12-14T16:47:55Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Director del Laboratorio del Tiempo: Cómo el informe de Salvia y la UCA explican la pobreza del tiempo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/modo-fontevecchia/director-del-laboratorio-del-tiempo-como-el-informe-de-salvia-y-la-uca-explican-la-pobreza-del-tiempo-aZNnP6x1zpym",
-   "fecha": "2026-12-14T16:45:38Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El financiamiento con tarjetas sigue 12% por debajo de hace un año, aunque mostró su mayor expansión desde junio",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-financiamiento-con-tarjetas-sigue-12-abajo-de-2025-pero-registro-su-mayor-expansion-desde-junio-a1BoV7Z4THn0",
-   "fecha": "2026-12-14T16:43:44Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "YPF y Shell presentarán un RIGI por USD 23.000 millones: cómo será la inversión conjunta",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/ypf-y-shell-presentaran-un-rigi-por-usd-23000-millones-como-sera-la-inversion-conjunta/",
-   "fecha": "2026-12-14T16:41:42Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Cómo son los descuentos en el outlet de electrodomésticos de Coto",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/471916-outlet-de-coto-liquida-electrodomesticos-con-hasta-40-por-ciento-descuento",
-   "fecha": "2026-12-14T16:10:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cumbre Caputo-Bessent: el mercado ya no cree en el poder de fuego del Tesoro estadounidense",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-riesgo-pais-arranca-la-semana-al-alza-mientras-el-mercado-espera-la-reunion-de-luis-caputo-con-scott-bessent-en-eeuu-atPrK4Z382Wm",
-   "fecha": "2026-12-14T16:08:12Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La industria pyme argentina cierra el año en emergencia fabril, según el Observatorio IPA",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-industria-pyme-argentina-cierra-el-ano-en-emergencia-fabril-segun-el-observatorio-ipa-aeLi15b5twdz",
-   "fecha": "2026-12-14T16:03:12Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Javier Milei defiende su programa económico ante el G20 y busca profundizar el vínculo estratégico con EEUU",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/javier-milei-defiende-su-programa-economico-el-g20-y-busca-profundizar-el-vinculo-estrategico-eeuu-n6355611",
-   "fecha": "2026-12-14T15:57:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Menos compras grandes y más visitas al comercio del barrio: cómo la crisis del bolsillo modificó el consumo de los argentinos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/menos-compras-grandes-y-mas-visitas-al-comercio-del-barrio-como-la-crisis-del-bolsillo-modifico-el-consumo-de-los-argentinos/",
-   "fecha": "2026-12-14T15:55:34Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Con la vuelta de un histórico modelo, ya son 13 los autos compactos que se venden en la Argentina: cuáles son y cuánto cuestan",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/con-la-vuelta-de-un-historico-modelo-ya-son-13-los-autos-compactos-que-se-venden-en-la-argentina-cuales-son-y-cuanto-cuestan/",
-   "fecha": "2026-12-14T15:16:37Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Golpe da maquininha”: cómo evitar la estafa más común que sufren los argentinos al pagar con Pix en Brasil",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/golpe-da-maquininha-como-evitar-la-estafa-mas-comun-que-sufren-los-argentinos-al-pagar-con-pix-en-brasil/",
-   "fecha": "2026-12-14T15:07:15Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Histórica láctea se reconvierte en cooperativa y obtiene millones para volver a crecer",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/472033-historica-lactea-se-reconvierte-en-cooperativa-y-obtiene-millones",
-   "fecha": "2026-12-14T14:55:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Ahorrar en la Argentina de Milei: el dato que enciende una alerta de cara al año electoral",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472029-ahorrar-en-la-argentina-de-milei-el-dato-que-enciende-una-alerta-de-cara-al-ano-electoral",
-   "fecha": "2026-12-14T14:39:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Por qué el dólar refleja un 60% de chances de un triunfo de Milei en las elecciones 2027",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471843-por-que-el-dolar-refleja-60-por-ciento-de-chances-de-un-triunfo-de-milei",
-   "fecha": "2026-12-14T14:30:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "La advertencia del Citi para la economía: cómo es \"el dilema de la ambulancia\" que enfrentará Javier Milei en 2027",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-advertencia-del-citi-la-como-es-el-dilema-la-ambulancia-que-enfrentara-javier-milei-2027-n6355607",
-   "fecha": "2026-12-14T14:17:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Expectativa por el apoyo de EEUU en medio del salto del riesgo país: Caputo se reunirá con Scott Bessent",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/",
-   "fecha": "2026-12-14T14:07:20Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "ARBA inició la última etapa para regularizar deudas con descuentos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/arba-inicio-la-ultima-etapa-regularizar-deudas-descuentos-n6355610",
-   "fecha": "2026-12-14T14:02:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Gordo de Navidad 2026: cuánto cuesta el billete entero y la fracción, fecha y premios",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/gordo-navidad-2026-cuanto-cuesta-el-billete-entero-y-la-fraccion-fecha-y-premios-n6355578",
-   "fecha": "2026-12-14T14:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Luis Caputo se reunirá con Scott Bessent en EEUU en medio de las dudas sobre el programa financiero",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/luis-caputo-se-reunira-scott-bessent-eeuu-medio-las-dudas-el-programa-financiero-n6355615",
-   "fecha": "2026-12-14T13:57:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Biocombustibles: las pymes advierten que la nueva ley podría provocar el cierre de 25 empresas y poner en riesgo 9.500 empleos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/biocombustibles-las-pymes-advierten-que-la-nueva-ley-podria-provocar-el-cierre-de-25-empresas-y-poner-en-riesgo-9500-empleos/",
-   "fecha": "2026-12-14T13:54:31Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Una aerolínea con llegada al país no vuela desde octubre pero seguía vendiendo pasajes",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/472015-una-aerolinea-no-vuela-desde-octubre-pero-seguia-vendiendo-tickets",
-   "fecha": "2026-12-14T13:46:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Qué pasó con la actividad económica en octubre tras la caída en recesión técnica del tercer trimestre",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/que-paso-con-la-actividad-economica-en-octubre-tras-la-caida-en-recesion-tecnica-del-tercer-trimestre/",
-   "fecha": "2026-12-14T13:43:58Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón a 30 días",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon-a-30-dias/",
-   "fecha": "2026-12-14T13:39:49Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Aguinaldo de diciembre 2026: casos especiales que generan confusión y cómo calcularlos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-casos-especiales-que-generan-confusion-y-como-calcularlos-n6355588",
-   "fecha": "2026-12-14T13:34:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "En 2027 la Argentina necesitará la mitad de los buques para importar GNL de 2026 y podrían bajar las facturas de gas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/14/en-2027-argentina-necesitara-la-mitad-de-los-buques-para-importar-gnl-de-2026-y-podrian-bajar-las-facturas-de-gas/",
-   "fecha": "2026-12-14T13:26:05Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Aumento para empleados del Seguro: cómo quedaron los básicos de diciembre",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472012-aumento-para-empleados-del-seguro-como-quedaron-los-basicos-de-diciembre",
-   "fecha": "2026-12-14T13:20:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Aguinaldo de diciembre 2026: cuándo se cobra, quiénes lo reciben, fecha límite y cómo calcular el monto según tu sueldo",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-cuando-se-cobra-quienes-lo-reciben-fecha-limite-y-como-calcular-el-monto-segun-tu-sueldo-n6353060",
-   "fecha": "2026-12-14T13:03:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Llegan los poderosos helicópteros Black Hawk que el Gobierno compró a Estados Unidos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/472008-llegan-los-helicopteros-black-hawk-que-el-gobierno-compro-a-eeuu",
-   "fecha": "2026-12-14T12:59:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La canasta alimentaria de CABA bajó por primera vez en 10 años",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/471917-por-que-bajo-la-canasta-alimentaria-en-caba",
-   "fecha": "2026-12-14T12:51:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Fijan en $54,7 millones mensuales el canon que paga TEBA por la terminal de Retiro",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/fijan-547-millones-mensuales-el-canon-que-paga-teba-la-terminal-retiro-n6355503",
-   "fecha": "2026-12-14T12:41:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Qué tiene que funcionar en un negocio antes de escalar",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/14/que-tiene-que-funcionar-en-un-negocio-antes-de-escalar/",
-   "fecha": "2026-12-14T12:33:22Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Ingresos Brutos: desde 2027 cambian las reglas del Convenio Multilateral en las 24 jurisdicciones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/ingresos-brutos-2027-cambian-las-reglas-del-convenio-multilateral-las-24-jurisdicciones-n6355504",
-   "fecha": "2026-12-14T12:33:00Z",
    "tema": "otros"
   }
  ]
