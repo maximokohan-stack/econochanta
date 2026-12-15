@@ -58,6 +58,26 @@ def serie(filas, valor="valor", fin=False, escala=1.0):
     return [[d, pts[d]] for d in sorted(pts)]
 
 
+
+def conservar_puntos(previos, nuevos):
+    """No borra fechas ya publicadas; sí incorpora revisiones de la API."""
+    por_fecha = dict(previos)
+    por_fecha.update(nuevos)
+    return [[fecha, por_fecha[fecha]] for fecha in sorted(por_fecha)]
+
+
+def conservar_ipc_y_canastas(previo, nuevo):
+    """Conserva meses publicados si la API llega tarde o devuelve una serie parcial."""
+    for tabla in ("ipc_rubros", "ipc_regiones", "canastas"):
+        if tabla not in nuevo:
+            continue
+        actuales = nuevo[tabla]
+        for clave, anterior in previo.get(tabla, {}).items():
+            actual = actuales.setdefault(clave, anterior.copy())
+            for campo in (("infM", "infIA") if tabla == "ipc_regiones" else ("puntos",)):
+                actual[campo] = conservar_puntos(anterior[campo], actual[campo])
+
+
 def main():
     if not TOKEN:
         sys.exit("Falta INDEC_TOKEN")
@@ -227,6 +247,7 @@ def main():
                 prev_extra = json.load(fh).get("datos", {})
         except (OSError, ValueError):
             pass
+        conservar_ipc_y_canastas(prev_extra, extra)
         for k, v in prev_extra.items():
             extra.setdefault(k, v)
         with open(ruta_extra, "w", encoding="utf-8") as fh:
@@ -247,7 +268,10 @@ def main():
     except (OSError, ValueError):
         pass
     for k, v in previo.items():
-        out.setdefault(k, v)
+        if k in out and (k.startswith("ipc") or k in ("infM", "infIA")):
+            out[k] = conservar_puntos(v, out[k])
+        else:
+            out.setdefault(k, v)
 
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     doc = {"fuente": "INDEC, API oficial (api.indec.gob.ar)",
