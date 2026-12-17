@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:28:08.878565Z",
+ "actualizado": "2026-12-17T20:06:20.031254Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,18 +60,368 @@
  ],
  "items": [
   {
-   "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
+   "titulo": "Cuenta remunerada o plazo fijo: qué conviene hacer con los pesos y cuál paga más",
    "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/concluye-la-privatizacion-aysa-el-tesoro-recibe-us340-millones-y-los-usara-pagar-vencimientos-deuda-n6356962",
-   "fecha": "2026-12-17T15:27:00Z",
+   "url": "https://www.ambito.com/economia/cuenta-remunerada-o-plazo-fijo-que-conviene-hacer-los-pesos-y-cual-paga-mas-n6356610",
+   "fecha": "2026-12-17T20:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "La UNINOR agradeció la aprobación de la ley de Biocombustibles",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-uninor-agradecio-la-aprobacion-la-ley-biocombustibles-n6357077",
+   "fecha": "2026-12-17T19:59:00Z",
    "tema": "politica"
   },
   {
    "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 17 de diciembre",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid17122026/",
-   "fecha": "2026-12-17T15:26:21Z",
+   "fecha": "2026-12-17T19:57:42Z",
    "tema": "dolar"
+  },
+  {
+   "titulo": "La inflación mayorista desaceleró fuerte y cerró noviembre en 0 por ciento",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/",
+   "fecha": "2026-12-17T19:56:59Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El cofundador de Anthropic asegura que comenzó la etapa en la que la IA se vuelve más inteligente que los seres humanos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/tecnologia/el-cofundador-de-anthropic-asegura-que-comenzo-la-etapa-en-la-que-la-ia-se-vuelve-mas-inteligente-nid17122026/",
+   "fecha": "2026-12-17T19:39:55Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Banco Central cambió su cartel de entrada y dejó una sola misión: preservar el valor de la moneda",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-banco-central-cambio-su-cartel-de-entrada-y-dejo-una-sola-mision-preservar-el-valor-de-la-moneda-aL3Vo8g3fssW",
+   "fecha": "2026-12-17T19:38:48Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Se enfría el mercado aerocomercial: cayeron los pasajeros en vuelos de cabotaje e internacionales en noviembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/se-enfria-el-mercado-aerocomercial-cayeron-los-pasajeros-en-vuelos-de-cabotaje-e-internacionales-en-nid17122026/",
+   "fecha": "2026-12-17T19:31:29Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El dólar se mantuvo calmo en todos los mercados, a la espera del desembolso del FMI",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-dolar-se-mantuvo-calmo-en-todos-los-mercados-a-la-espera-del-desembolso-del-fmi/",
+   "fecha": "2026-12-17T19:31:07Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Inflación mayorista: los precios no subieron en noviembre y Caputo destacó un dato clave",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472541-inflacion-mayorista-fue-del-0-por-ciento-y-caputo-destaco-un-dato-clave",
+   "fecha": "2026-12-17T19:31:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El costo de la construcción subió 2,1% en noviembre ante un salto de los gastos generales",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088",
+   "fecha": "2026-12-17T19:29:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
+   "fecha": "2026-12-17T19:26:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
+   "fecha": "2026-12-17T19:25:01Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "La inflación mayorista volvió a desacelerar en noviembre y cerró el mes en cero",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-inflacion-mayorista-volvio-a-desacelerar-en-noviembre-y-cerro-el-mes-en-cero-nid17122026/",
+   "fecha": "2026-12-17T19:14:28Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "La inflación mayorista de noviembre fue del 0% según el INDEC",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-inflacion-mayorista-de-noviembre-fue-del-0-segun-el-indec-auzLH5R44TEs",
+   "fecha": "2026-12-17T19:12:24Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Se postergó hasta el martes la firma de la nueva concesión de AYSA y se demora el pago de US$340 millones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/se-postergo-hasta-el-martes-la-firma-y-el-pago-de-us340-millones-por-la-nueva-concesion-de-aysa-nid17122026/",
+   "fecha": "2026-12-17T19:09:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
+   "fecha": "2026-12-17T18:58:49Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profesionales del campo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/murio-un-ingeniero-agronomo-que-dedico-mas-de-30-anos-a-la-formacion-de-profesionales-del-campo-nid17122026/",
+   "fecha": "2026-12-17T18:57:24Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "De las zapatillas tucumanas al GNL, el balance del año de Horacio Marín, el presidente de YPF",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/de-las-zapatillas-tucumanas-al-gnl-el-balance-del-ano-de-horacio-marin-el-presidente-de-ypf-nid17122026/",
+   "fecha": "2026-12-17T18:49:44Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Experta en inversiones advierte que 2027 será \"movido\" para dólar y activos argentinos",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/472259-riesgo-pais-record-historico-alerta-argentina-preocupa-mercados-diciembre-2026",
+   "fecha": "2026-12-17T18:46:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El CEDEAR inmobiliario que puede dispararse 15% en dólares y seduce a inversores",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/472424-cedear-inmobiliario-ganar-15-por-ciento-dolares-inversores-argentinos",
+   "fecha": "2026-12-17T18:45:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Luis Caputo aclaró que el swap de EEUU es solo para intervenir en el dólar y no para recomprar deuda",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/luis-caputo-aclaro-que-el-swap-eeuu-es-solo-intervenir-el-dolar-n6357039",
+   "fecha": "2026-12-17T18:31:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Baja el riesgo país y las acciones argentinas rebotan hasta 7% en Wall Street",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-sigue-bajando-y-las-acciones-argentinas-rebotan-hasta-casi-6-en-wall-street-tras-la-nid17122026/",
+   "fecha": "2026-12-17T18:29:30Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El consumo tuvo un leve repunte en noviembre según una medición privada: qué rubros todavía no mejoran",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-consumo-tuvo-un-leve-repunte-en-noviembre-segun-una-medicion-privada-que-rubros-todavia-no-repuntan/",
+   "fecha": "2026-12-17T18:27:05Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Salarios de bancarios: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
+   "fecha": "2026-12-17T18:24:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Día del Contador: cuánto ganan en Argentina y cuáles son los sueldos de cada puesto en 2026",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/dia-del-contador-sueldos-en-argentina-de-cada-puesto-en-2026-a50-jsm-a0i7w7j1hhYo",
+   "fecha": "2026-12-17T18:04:33Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Caputo separa los tantos, los USD 20.000 millones del swap irán al dólar y busca otro mecanismo para recomprar deuda",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/caputo-separa-los-tantos-los-usd-20.000-millones-del-swap-iran-al-dolar-y-busca-otro-mecanismo-para-recomprar-deuda-aK7wI9C9yTyJ",
+   "fecha": "2026-12-17T18:00:06Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Caputo aclaró que el swap con Estados Unidos es solo para el tipo de cambio y no se usará para recomprar deuda",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-aclaro-que-el-swap-con-estados-unidos-es-solo-para-el-tipo-de-cambio-y-no-se-usara-para-nid17122026/",
+   "fecha": "2026-12-17T17:57:04Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El Gobierno volvió a tener superávit fiscal en noviembre",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
+   "fecha": "2026-12-17T17:46:49Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Caputo aclaró que el swap con EEUU es solo para el tipo de cambio y negocian otro mecanismo para la recompra de deuda",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/caputo-aclaro-que-el-swap-con-eeuu-es-solo-para-el-tipo-de-cambio-y-que-negocian-otro-mecanismo-para-la-recompra-de-deuda/",
+   "fecha": "2026-12-17T17:43:55Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "En un año de caída de la bolsa local, empresas argentinas del MSCI Merval aceleran recompra de acciones y ya suman USD 110 millones",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/en-un-ano-de-caida-de-la-bolsa-local-empresas-argentinas-del-msci-merval-aceleran-recompra-de-acciones-y-ya-suman-usd-110-millones-aSsyW0F7iGdI",
+   "fecha": "2026-12-17T17:40:43Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El Banco Central cambió el cartel de su hall central con el mandato de la nueva Carta Orgánica",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/el-banco-central-cambio-el-cartel-de-su-hall-central-con-el-mandato-de-la-nueva-carta-organica/",
+   "fecha": "2026-12-17T17:09:32Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "La semana que viene AySA cambiará de dueños: cuándo ingresan los fondos al Estado",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/la-semana-que-viene-aysa-cambiara-de-duenos-y-de-nombre-cual-sera-su-nueva-denominacion/",
+   "fecha": "2026-12-17T16:59:39Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Gobierno obtuvo superávit fiscal en noviembre y acumula un saldo positivo de 0,4% del PBI en el año",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-gobierno-obtuvo-superavit-en-noviembre-y-acumula-un-saldo-positivo-de-04-del-pbi-en-el-ano-nid17122026/",
+   "fecha": "2026-12-17T16:57:50Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Búnkers y armas: por qué los multimillonarios de Silicon Valley se preparan para lo peor",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/IA/bunkers-y-armas-por-que-los-multimillonarios-de-silicon-valley-se-preparan-para-lo-peor-nid17122026/",
+   "fecha": "2026-12-17T16:57:18Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "España aprobó una suba de hasta 14,2% para las pensiones en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/espana-aprobo-una-suba-de-hasta-142-para-las-pensiones-en-2027-afWUC2l78vez",
+   "fecha": "2026-12-17T16:49:53Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "JPMorgan dejó a la Argentina fuera de su lista de mercados preferidos para invertir en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/jpmorgan-dejo-a-la-argentina-fuera-de-su-lista-de-mercados-preferidos-para-invertir-en-2027-a2gHa9x5jWiG",
+   "fecha": "2026-12-17T16:49:22Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
+   "fecha": "2026-12-17T16:48:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+   "fecha": "2026-12-17T16:44:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El Gobierno volvió a registrar superávit financiero en noviembre",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-gobierno-volvio-a-registrar-superavit-financiero-en-noviembre-aNk2N9I7xTC8",
+   "fecha": "2026-12-17T16:43:31Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las medias arriba de los zapatos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/las-medias-arriba-de-los-zapatos-nid17122026/",
+   "fecha": "2026-12-17T16:25:39Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Fred Perry vuelve a la Argentina con un plan de expansión y una inversión de US$600.000",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/fred-perry-vuelve-a-la-argentina-con-un-plan-de-expansion-y-una-inversion-de-us600000-nid17122026/",
+   "fecha": "2026-12-17T16:21:55Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Un grupo de estudiantes argentinos ganó un certamen internacional de finanzas y busca un lugar en la final del mundo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/un-grupo-de-estudiantes-argentinos-gano-un-certamen-internacional-de-finanzas-y-busca-un-lugar-en-la-nid17122026/",
+   "fecha": "2026-12-17T16:05:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Senado debate hoy el Súper RIGI, una apuesta para atraer megainversiones vinculadas a la inteligencia artificial",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-senado-debate-hoy-el-super-rigi-una-apuesta-para-atraer-inversiones-vinculadas-a-la-inteligencia-artificial-aU6vi7q8oVa9",
+   "fecha": "2026-12-17T16:00:56Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
+   "fecha": "2026-12-17T16:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Biocombustibles: los cambios en los cortes, los cupos y el negocio que divide a la industria",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/biocombustibles-los-cambios-en-los-cortes-los-cupos-y-el-negocio-que-divide-a-la-industria-nid17122026/",
+   "fecha": "2026-12-17T15:57:33Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Industria textil: extendieron hasta fin de año el acuerdo que reduce las cargas laborales",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/industria-textil-extendieron-hasta-fin-de-ano-el-acuerdo-que-reduce-las-cargas-laborales-nid17122026/",
+   "fecha": "2026-12-17T15:50:40Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/17/brasil-preve-ingresos-record-por-turismo-en-la-proxima-temporada-alta-estiman-mas-de-usd-41000-millones/",
+   "fecha": "2026-12-17T15:48:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El riesgo país baja a 859 puntos, los bonos en dólares siguen de racha y las acciones argentinas suben hasta 3,3%",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-859-puntos-los-bonos-en-dolares-siguen-de-racha-y-las-acciones-argentinas-suben-hasta-33-athZT2g6PVIW",
+   "fecha": "2026-12-17T15:42:11Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Nicolás Mindlin: “Hay que terminar con la idea de que el mercado de capitales es timba”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/nicolas-mindlin-hay-que-terminar-con-la-idea-de-que-el-mercado-de-capitales-es-timba-nid17122026/",
+   "fecha": "2026-12-17T15:35:32Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La inflación perdió fuerza en todo el país: el ranking de las provincias y los rubros que más aumentaron",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-perdio-fuerza-en-todo-el-pais-el-ranking-de-las-provincias-y-los-rubros-que-mas-aumentaron/",
+   "fecha": "2026-12-17T15:34:10Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Ranking inmobiliario de América Latina: cuánto vale una propiedad en Buenos Aires en comparación con otras 11 ciudades",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/17/ranking-inmobiliario-de-america-latina-cuanto-vale-una-propiedad-en-buenos-aires-en-comparacion-con-otras-11-ciudades/",
+   "fecha": "2026-12-17T15:27:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/concluye-la-privatizacion-aysa-el-tesoro-recibe-us340-millones-y-los-usara-pagar-vencimientos-deuda-n6356962",
+   "fecha": "2026-12-17T15:27:00Z",
+   "tema": "politica"
   },
   {
    "titulo": "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este jueves 17 de diciembre",
@@ -95,10 +445,17 @@
    "tema": "mercados"
   },
   {
-   "titulo": "La semana que viene AySA cambiará de dueños y de nombre: cuál será su nueva denominación",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/la-semana-que-viene-aysa-cambiara-de-duenos-y-de-nombre-cual-sera-su-nueva-denominacion/",
-   "fecha": "2026-12-17T15:13:36Z",
+   "titulo": "Especial Navidad de Banco Provincia: qué supermercados tienen 25% de ahorro este sábado",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/472502-especial-navidad-de-banco-provincia-que-supermercados-tienen-25-de-ahorro-este-sabado",
+   "fecha": "2026-12-17T15:13:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Ya están en el país los helicópteros Black Hawk comprados a EE.UU. y harán sobrevuelos",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/negocios/472495-llegaron-al-pais-los-helicopteros-black-hawk-y-haran-sobrevuelos",
+   "fecha": "2026-12-17T15:10:00Z",
    "tema": "otros"
   },
   {
@@ -116,7 +473,7 @@
    "tema": "otros"
   },
   {
-   "titulo": "Uruguay confirmó la relocalización de una refinería frente a Entre Ríos, tras protestas y reclamos por el impacto ambiental",
+   "titulo": "Uruguay confirmó la relocalización de una refinería, tras protestas en Entre Ríos",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/uruguay-confirmo-la-relocalizacion-de-una-refineria-frente-a-entre-rios-tras-protestas-y-reclamos-nid17122026/",
    "fecha": "2026-12-17T14:55:39Z",
@@ -144,11 +501,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "El Gobierno firma la privatización del 90% de las acciones de AySA por USD 340,2 millones",
+   "titulo": "El Gobierno volvió a postergar la firma de la privatización del 90% de AySA por USD 340,2 millones",
    "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-gobierno-firma-la-privatizacion-de-aysa-por-usd-3402-millones-aN1290H4Ijy5",
+   "url": "https://www.perfil.com/economia/el-gobierno-volvio-a-postergar-la-firma-de-la-privatizacion-del-90-de-aysa-por-usd-3402-millones-aN1290H4Ijy5",
    "fecha": "2026-12-17T14:32:37Z",
-   "tema": "mercados"
+   "tema": "politica"
   },
   {
    "titulo": "Aviso de viaje para usar la tarjeta en el exterior: cómo hacer el trámite y qué tener en cuenta con cada emisora",
@@ -200,27 +557,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Cuáles fueron las inversiones financieras más elegidas por los argentinos en 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/cuales-fueron-las-inversiones-financieras-mas-elegidas-por-los-argentinos-en-2026-cedears-ons-nid17122026/",
-   "fecha": "2026-12-17T14:10:28Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La inflación perdió fuerza en todo el país: el ranking de las provincias y los rubros que más aumentaron",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-perdio-fuerza-en-todo-el-pais-el-ranking-de-las-provincias-y-los-rubros-que-mas-aumentaron/",
-   "fecha": "2026-12-17T14:08:47Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Elogios, advertencias por el dólar y riesgo 2027: qué dice la letra chica de la última revisión del FMI sobre la economía argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/elogios-advertencias-por-el-dolar-y-riesgo-2027-que-dice-la-letra-chica-de-la-ultima-revision-del-nid16122026/",
-   "fecha": "2026-12-17T13:59:30Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Láctea histórica recién reactivada volvió a paralizar su planta y debe millones en sueldos",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/negocios/472477-lactea-historica-recien-reactivada-volvio-a-paralizar-su-planta",
@@ -256,39 +592,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
-   "fecha": "2026-12-17T13:00:37Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cena de Navidad 2026: cuánto cuesta para un trabajador informal y qué porción del sueldo se lleva",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/cena-navidad-2026-cuanto-cuesta-un-trabajador-informal-y-que-porcion-del-sueldo-se-lleva-n6356398",
    "fecha": "2026-12-17T13:00:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "“Soberanía energética”: fuerte respaldo en la agroindustria a la sanción de la nueva ley de biocombustibles",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/soberania-energetica-fuerte-respaldo-en-la-agroindustria-a-la-sancion-de-la-nueva-ley-de-nid17122026/",
-   "fecha": "2026-12-17T12:42:46Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-   "fecha": "2026-12-17T12:39:51Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica de la economía: “Vinimos a gobernar bien”",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/",
-   "fecha": "2026-12-17T12:22:19Z",
-   "tema": "inflacion"
   },
   {
    "titulo": "La economía mundial no depende tanto de la deuda como parece",
@@ -309,27 +617,6 @@
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/17/vuelve-un-auto-de-origen-japones-que-llego-a-ser-un-clasico-de-las-calles-argentinas-que-novedades-trae/",
    "fecha": "2026-12-17T11:50:54Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Oro verde: una empresa invirtió US$6 millones y quiere tener 2000 hectáreas de pistacho",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/oro-verde-una-empresa-invirtio-us6-millones-y-quiere-tener-2000-hectareas-de-pistacho-nid16122026/",
-   "fecha": "2026-12-17T11:38:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "“Tienen un agro envidiable”: el elogio a la Argentina de Ignacio Vago de Haedo, máximo ejecutivo de Vylor para el Cono Sur, que hará una fuerte apuesta",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/ignacio-vago-de-haedo-presidente-de-vylor-cono-sur-es-un-tema-importante-el-respeto-a-la-propiedad-nid16122026/",
-   "fecha": "2026-12-17T11:35:13Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Nos tomó por sorpresa”: desde la Patagonia, Tango fue elegido el mejor toro Hereford del mundo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/nos-tomo-por-sorpresa-desde-la-patagonia-tango-fue-elegido-el-mejor-toro-hereford-del-mundo-nid16122026/",
-   "fecha": "2026-12-17T11:33:41Z",
    "tema": "otros"
   },
   {
@@ -373,62 +660,6 @@
    "url": "https://www.infobae.com/economia/2026/12/17/ya-se-puede-pagar-el-boleto-de-tren-sin-usar-la-sube-cuales-son-los-medios-habilitados-y-en-que-lineas-funcionan/",
    "fecha": "2026-12-17T11:13:59Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
-   "fecha": "2026-12-17T11:05:07Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/calendario-suaf-cuando-cobro-la-asignacion-familiar-de-diciembre-2026-nid07122026/",
-   "fecha": "2026-12-17T11:04:50Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-en-diciembre-2026-segun-el-numero-de-dni-nid04122026/",
-   "fecha": "2026-12-17T11:04:48Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Empleadas domésticas: a cuánto quedó el mínimo oficial por hora en diciembre 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/empleadas-domesticas-a-cuanto-quedo-el-minimo-oficial-por-hora-en-diciembre-2026-nid10122026/",
-   "fecha": "2026-12-17T11:04:45Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Paritaria: cuánto gana el personal de las Fuerzas Armadas Argentinas en diciembre de 2026 con el aumento y el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritaria-cuanto-gana-el-personal-de-las-fuerzas-armadas-argentinas-en-diciembre-de-2026-con-el-nid08122026/",
-   "fecha": "2026-12-17T11:04:43Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Paritaria: cuánto gana el personal de la Gendarmería Nacional Argentina en diciembre de 2026 con el aumento y el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritaria-cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-diciembre-de-2026-con-el-nid03122026/",
-   "fecha": "2026-12-17T11:04:41Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento y cuándo se paga el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/servicio-domestico-en-diciembre-2026-cuanto-cobran-quienes-reciben-el-aumento-y-cuando-se-paga-el-nid01122026/",
-   "fecha": "2026-12-17T11:04:39Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Paritarias con aumento: cuánto cobran los empleados de comercio en diciembre de 2026 con el aguinaldo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/paritarias-con-aumento-cuanto-cobran-los-empleados-de-comercio-en-diciembre-de-2026-con-el-aguinaldo-nid01122026/",
-   "fecha": "2026-12-17T11:04:36Z",
-   "tema": "inflacion"
   },
   {
    "titulo": "Scott Bessent volvió a respaldar a Javier Milei tras la renovación del swap: “Ha aplastado a la inflación”",
@@ -494,55 +725,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Cupo de autos híbridos y eléctricos 2027: dieron a conocer cuántos autos podrá traer cada marca, con una reducción para las líneas chinas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/cupo-de-autos-hibridos-y-electricos-2027-dieron-a-conocer-cuantos-autos-podra-traer-cada-marca-con-una-reduccion-para-las-lineas-chinas/",
-   "fecha": "2026-12-17T07:33:33Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El FMI prevé que la economía argentina crecerá 3% en 2027: cuáles serían los tres motores del repunte",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/el-fmi-preve-que-la-economia-argentina-crecera-3-en-2027-cuales-serian-los-tres-motores-del-repunte/",
-   "fecha": "2026-12-17T05:45:07Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Cuánto se ahorra el Gobierno con la suspensión de las PASO y el factor económico detrás de la decisión política",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/cuanto-se-ahorra-el-gobierno-con-la-suspension-de-las-paso-y-el-factor-economico-detras-de-la-decision-politica/",
-   "fecha": "2026-12-17T05:44:39Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Inflación de servicios: cuánto aumentaron los rubros que más presionan en el bolsillo de los argentinos en el último año",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/inflacion-de-servicios-cuanto-aumentaron-los-rubros-que-mas-presionan-en-el-bolsillo-de-los-argentinos-en-el-ultimo-ano/",
-   "fecha": "2026-12-17T05:44:21Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "El FMI atribuyó gran parte de la suba del riesgo país a factores locales y no prevé un regreso a los mercados en 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/el-fmi-atribuyo-gran-parte-de-la-suba-del-riesgo-pais-a-factores-locales-y-no-preve-un-regreso-a-los-mercados-en-2027/",
-   "fecha": "2026-12-17T05:44:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Luego de una década de ausencia, el año que viene volverá a hacerse el Salón del Automóvil a Buenos Aires",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/luego-de-una-decada-de-ausencia-el-ano-que-viene-volvera-a-hacerse-el-salon-del-automovil-a-buenos-aires/",
-   "fecha": "2026-12-17T05:43:40Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El apoyo explícito de Estados Unidos y el cumplimiento de una meta clave impulsaron la fuerte baja del riesgo país",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/",
-   "fecha": "2026-12-17T05:43:05Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "La UOCRA cerró nuevos aumentos salariales para diciembre, enero y febrero: cómo quedan los sueldos",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/la-uocra-cerro-nuevos-aumentos-salariales-diciembre-enero-y-febrero-como-quedan-los-sueldos-n6356762",
@@ -585,25 +767,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Cómo el Grinch le robó el consumo a los chinos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/como-el-grinch-le-robo-el-consumo-los-chinos-n6356740",
-   "fecha": "2026-12-16T23:03:00Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "RDEco: pymes advierten sobre la industria del juicio y la burocracia laboral en la provincia de Buenos Aires",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-pymes-advierten-sobre-la-industria-del-juicio-y-la-burocracia-laboral-en-la-provincia-de-buenos-aires-aG9BS0z9CA4D",
    "fecha": "2026-12-16T22:56:21Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Los bonos argentinos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos básicos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
-   "fecha": "2026-12-16T22:53:49Z",
-   "tema": "mercados"
   },
   {
    "titulo": "RDEco: empresarias analizaron el impacto de la reforma laboral en las pequeñas y medianas empresas",
@@ -627,20 +795,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "El empleo privado formal cayó por 16° mes seguido en septiembre: en ese lapso se perdieron casi 180.000 puestos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-empleo-privado-formal-cayo-16-mes-seguido-septiembre-ese-lapso-se-perdieron-casi-180000-puestos-n6356624",
-   "fecha": "2026-12-16T22:28:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Pampa Energía consiguió USD 1.585 millones de organismos multilaterales y bancos para hacer la mayor fábrica de urea de la región",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/16/pampa-energia-consiguio-usd-1585-millones-de-organismos-multilaterales-y-bancos-para-hacer-la-mayor-fabrica-de-urea-de-la-region/",
-   "fecha": "2026-12-16T22:26:24Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "RDEco: por qué el swap con Estados Unidos no alcanzó para cambiar las expectativas de los inversores",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-el-swap-con-estados-unidos-no-alcanzo-para-cambiar-las-expectativas-de-los-inversores-aaGQF1H11ff1",
@@ -648,46 +802,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Pampa Energía consiguió el segundo mayor crédito para un proyecto privado para industrializar Vaca Muerta",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/pampa-energia-consiguio-el-segundo-mayor-credito-para-un-proyecto-privado-para-industrializar-vaca-muerta-aAuUc9x0IpvG",
-   "fecha": "2026-12-16T22:19:38Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "El Banco Central compró USD 276 millones en dos ruedas y ya roza el total de compras de noviembre",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-banco-central-compro-usd-276-millones-en-dos-ruedas-y-diciembre-ya-roza-el-total-de-compras-de-noviembre-at52T4l65Blr",
-   "fecha": "2026-12-16T22:10:27Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: las pymes buscan integrarse a las cadenas de valor de las grandes empresas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-las-pymes-buscan-integrarse-a-las-cadenas-de-valor-de-las-grandes-empresas-aVHsd7l7Aqeb",
-   "fecha": "2026-12-16T22:10:19Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "Llegaron 20.000 caños para el gasoducto que permitirá la primera exportación de GNL",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/energia/472404-llegaron-20-000-canos-para-el-gasoducto-que-permitira-la-primera-exportacion-de-gnl",
    "fecha": "2026-12-16T22:06:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: cuánto pagan las pymes en Ingresos Brutos y tasas municipales",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-cuanto-pagan-las-pymes-en-ingresos-brutos-y-tasas-municipales-aN0dj4o3Eh79",
-   "fecha": "2026-12-16T22:05:58Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: las pymes industriales reclaman condiciones para competir frente a las importaciones",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-las-pymes-industriales-reclaman-condiciones-para-competir-frente-a-las-importaciones-a2a7K8p34bSo",
-   "fecha": "2026-12-16T22:03:07Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Los salarios volvieron a perder con la inflación y acumularon una caída del 1,4% en un año",
@@ -704,130 +823,11 @@
    "tema": "empresas"
   },
   {
-   "titulo": "“El crédito es demasiado caro y es imposible el repago”: en RDEco advirtieron sobre las dificultades de las pymes",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/el-credito-es-demasiado-caro-y-es-imposible-el-repago-en-rdeco-advirtieron-sobre-las-dificultades-de-las-pymes-aybVQ8k9vNoM",
-   "fecha": "2026-12-16T22:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: “Es muy difícil sostener el empleo”, la preocupación de una empresaria industrial por la situación de las pymes",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-es-muy-dificil-sostener-el-empleo-la-preocupacion-de-una-empresaria-industrial-por-la-situacion-de-las-pymes-aI1ev0F7557c",
-   "fecha": "2026-12-16T21:51:24Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El jefe del BID respaldó a Javier Milei con otros u$s6.000 millones, pero advirtió por el crecimiento: \"Todavía no llegó\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-jefe-del-bid-respaldo-javier-milei-otros-us6000-millones-pero-advirtio-el-crecimiento-todavia-no-llego-n6356708",
-   "fecha": "2026-12-16T21:46:00Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "El PBI cayó 1,6% en el tercer trimestre y se confirmó que la economía entró en recesión",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/472400-el-pbi-cayo-16-en-el-tercer-trimestre-y-se-confirmo-que-la-economia-entro-en-recesion",
    "fecha": "2026-12-16T21:35:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "El salario mínimo que garantiza cubrir 9 necesidades básicas llegó a $3,3 millones en noviembre",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-salario-minimo-que-garantiza-cubrir-9-necesidades-basicas-llego-a-33-millones-en-noviembre-aOZGb1g7pte0",
-   "fecha": "2026-12-16T21:26:52Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "RDEco: la industria utilizó el 59,3% de su capacidad instalada y sigue sin recuperar dinamismo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-la-industria-utilizo-el-593-de-su-capacidad-instalada-y-sigue-sin-recuperar-dinamismo-aBGIX0n08Z2k",
-   "fecha": "2026-12-16T21:26:16Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El Indec confirmó la recesión en el tercer trimestre del año, la economía terminaría 2026 prácticamente estancada",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/tras-confirmarse-la-recesion-en-el-tercer-trimestre-del-ano-la-economia-terminaria-2026-practicamente-estancada-ae5kO6z1E7QD",
-   "fecha": "2026-12-16T21:16:18Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La industria volvió a utilizar menos del 60% de su capacidad instalada en octubre, según el INDEC",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-industria-volvio-utilizar-menos-del-60-su-capacidad-instalada-octubre-segun-el-indec-n6356660",
-   "fecha": "2026-12-16T20:01:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Bancarios acordaron un aumento del 1,5% en noviembre: el sueldo inicial superará los $2,7 millones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/bancarios-acordaron-un-aumento-del-15-noviembre-el-sueldo-inicial-superara-los-27-millones-n6356657",
-   "fecha": "2026-12-16T19:55:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome en la inversión",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636",
-   "fecha": "2026-12-16T19:20:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El salario registrado perdió contra la inflación en octubre: acumula caída de 7,1% en la era de Javier Milei",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-salario-registrado-volvio-perder-terreno-contra-la-inflacion-octubre-n6356637",
-   "fecha": "2026-12-16T19:08:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Los intereses de deuda que el Gobierno no cuenta para el resultado fiscal representan el 1,5% del PBI, según el FMI",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/los-intereses-deuda-que-el-gobierno-no-cuenta-el-resultado-fiscal-representan-el-15-del-pbi-segun-el-fmi-n6356613",
-   "fecha": "2026-12-16T19:05:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Qué modelos de autos, SUV y camionetas Ford y Volkswagen traerán de México sin impuestos",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/autos/472373-que-modelos-de-autos-traeran-ford-y-volkswagen-de-mexico-sin-impuestos",
-   "fecha": "2026-12-16T18:43:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "EE.UU. avala financiamiento por u$s3.500 millones para la SuperIA de Pampa en Vaca Muerta",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472378-eeuu-avala-financiamiento-por-3500-millones-dolares-para-la-superia-de-pampa-en-vaca-muerta",
-   "fecha": "2026-12-16T18:43:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "La actividad empresarial de EEUU se desacelera en diciembre y la producción manufacturera se contrae",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-actividad-empresarial-eeuu-se-desacelera-diciembre-y-la-produccion-manufacturera-se-contrae-n6356575",
-   "fecha": "2026-12-16T17:51:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Álvarez Agis cuestionó el plan de Milei y advirtió sobre el dólar antes de las elecciones.",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472367-alvarez-agis-advirtio-por-el-dolar-y-la-estrategia-de-caputo-para-2027",
-   "fecha": "2026-12-16T17:42:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Suba del dólar triplica a la inflación y la City dice que la tendencia llegó para quedarse",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472248-suba-del-dolar-triplica-a-la-inflacion-y-la-city-habla-de-nueva-tendencia",
-   "fecha": "2026-12-16T17:30:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "El consumo de carne cayó a su nivel más bajo desde 2005: qué pasará con los precios",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472356-carne-caida-consumo-impacto-bolsillo-familias-diciembre-2026",
-   "fecha": "2026-12-16T15:00:00Z",
-   "tema": "inflacion"
   }
  ]
 }
