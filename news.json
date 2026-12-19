@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:57:05.757363Z",
+ "actualizado": "2026-12-19T21:49:23.840287Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 20
+   "n": 18
   },
   {
    "medio": "Infobae",
@@ -60,6 +60,62 @@
  ],
  "items": [
   {
+   "titulo": "El Gobierno negocia una recompra de deuda con Estados Unidos: cómo funciona y para qué sirve",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-negocia-una-recompra-de-deuda-con-estados-unidos-como-funciona-y-para-que-sirve/",
+   "fecha": "2026-12-19T20:56:09Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "JP Morgan puso la lupa en 5 acciones argentinas con un potencial de suba de hasta 220%",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/472070-5-acciones-argentinas-que-pueden-dar-el-salto-segun-el-gigante-jp-morgan",
+   "fecha": "2026-12-19T20:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Caputo empezó a sumar dólares para enero: expectativa sobre cuántos le comprará el Tesoro al Banco Central",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/caputo-empezo-sumar-dolares-para-enero-expectativa-sobre-cuantos-le-comprara-el-tesoro-al-banco-central/",
+   "fecha": "2026-12-19T19:52:08Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Nucleoeléctrica Argentina abre una licitación para construir un reactor nuclear junto al de Atucha",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+   "fecha": "2026-12-19T19:50:32Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Por qué subió la desocupación en el tercer trimestre de 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/por-que-subio-la-desocupacion-en-el-tercer-trimestre-de-2026-nid19122026/",
+   "fecha": "2026-12-19T19:44:21Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/riesgo-pais-en-805-puntos-los-cinco-factores-que-explican-la-fuerte-caida-de-esta-semana-nid19122026/",
+   "fecha": "2026-12-19T19:19:53Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "La mora de las familias volvió a caer, pero una parte de los créditos impagos dejó de figurar en los balances bancarios",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/la-mora-de-las-familias-volvio-a-caer-pero-una-parte-de-los-creditos-impagos-dejo-de-figurar-en-los-balances-bancarios/",
+   "fecha": "2026-12-19T19:04:27Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Inversiones y altos rendimientos: cuál es el error más común al buscar mayor rentabilidad, según un especialista",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/inversiones-y-altos-rendimientos-cual-es-el-error-mas-comun-al-buscar-mayor-rentabilidad-segun-un-nid19122026/",
+   "fecha": "2026-12-19T19:00:00Z",
+   "tema": "empresas"
+  },
+  {
    "titulo": "Apuesta oficial: más de 530.000 argentinos adhirieron a la iniciativa para usar los “dólares del colchón”",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/apuesta-oficial-mas-de-530000-argentinos-adhirieron-a-la-iniciativa-para-usar-los-dolares-del-nid19122026/",
@@ -72,13 +128,6 @@
    "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
    "fecha": "2026-12-19T17:38:50Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Caputo empezó sumar dólares para enero: expectativa sobre cuántos le comprará el Tesoro al Banco Central",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/caputo-empezo-sumar-dolares-para-enero-expectativa-sobre-cuantos-le-comprara-el-tesoro-al-banco-central/",
-   "fecha": "2026-12-19T17:37:29Z",
-   "tema": "politica"
   },
   {
    "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
@@ -113,13 +162,6 @@
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/navidad-2026-todas-las-promociones-y-descuentos-de-bancos-y-billeteras-virtuales-nid19122026/",
    "fecha": "2026-12-19T15:27:29Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular junto a Atucha",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
-   "fecha": "2026-12-19T15:25:07Z",
    "tema": "otros"
   },
   {
@@ -508,25 +550,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se podría exportar carne a Japón y vislumbran un negocio de US$90 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/faltan-varios-pasos-recien-entre-el-segundo-y-tercer-trimestre-de-2027-se-podria-exportar-carne-a-nid18122026/",
-   "fecha": "2026-12-18T21:38:48Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "RDEco: las pymes reclaman menos presión impositiva y crédito accesible para poder exportar",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-las-pymes-reclaman-menos-presion-impositiva-y-credito-accesible-para-poder-exportar-ahjfa3i84bfJ",
    "fecha": "2026-12-18T21:35:25Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su mayor nivel desde mayo de 2022",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-mora-bancaria-volvio-a-bajar-en-octubre-pero-entre-las-empresas-alcanzo-su-mayor-nivel-desde-mayo-nid18122026/",
-   "fecha": "2026-12-18T21:32:10Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Nuevas boyas, identificación automática y conectividad satelital: el plan tecnológico de Vía Navegable Argentina",
@@ -583,13 +611,6 @@
    "url": "https://www.perfil.com/economia/golpe-al-modelo-de-milei-el-desempleo-salto-al-83-y-toco-su-nivel-mas-alto-en-cinco-anos-awX3G1h99RiJ",
    "fecha": "2026-12-18T20:55:53Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-   "fecha": "2026-12-18T20:51:59Z",
-   "tema": "inflacion"
   },
   {
    "titulo": "La balanza comercial registró un superávit de USD 3.259 millones",
@@ -711,13 +732,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "La Cámara Argentina de Turismo celebró 60 años con autoridades y empresarios del sector",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/la-camara-argentina-de-turismo-celebro-60-anos-con-autoridades-y-empresarios-del-sector/",
-   "fecha": "2026-12-18T17:55:52Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Plazo fijo UVA vs. tradicional: la City anticipa cuál será mejor negocio para ahorristas",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/472407-plazo-fijo-uva-vs-tradicional-cual-sera-mejor-negocio",
@@ -730,13 +744,6 @@
    "url": "https://www.ambito.com/economia/carlos-melconian-critico-la-situacion-del-empleo-y-los-salarios-el-pescado-esta-vender-todavia-n6357451",
    "fecha": "2026-12-18T16:51:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Transferencias de autos y motos usadas 100% remotas y digitales: cómo funcionará la nueva plataforma que lanzó el Gobierno",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/transferencias-de-autos-usados-100-remotas-y-digitales-como-funcionara-la-nueva-plataforma-que-lanzo-el-gobierno/",
-   "fecha": "2026-12-18T16:39:08Z",
-   "tema": "politica"
   },
   {
    "titulo": "El INDEC actualizó la canasta de crianza: cuánto costó mantener un hijo en noviembre",
@@ -821,13 +828,6 @@
    "url": "https://www.iprofesional.com/negocios/472608-super-rigi-las-claves-del-nuevo-regimen-de-inversiones-y-los-cambios-del-senado",
    "fecha": "2026-12-18T11:17:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Fijan en 8% anual la tasa para evaluar los proyectos de inversión pública nacional",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/fijan-8-anual-la-tasa-evaluar-los-proyectos-inversion-publica-nacional-n6357254",
-   "fecha": "2026-12-18T10:37:00Z",
-   "tema": "mercados"
   }
  ]
 }
