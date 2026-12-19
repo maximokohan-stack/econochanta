@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:58:39.432674Z",
+ "actualizado": "2026-12-19T04:36:49.525368Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,17 +60,59 @@
  ],
  "items": [
   {
-   "titulo": "Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profesionales del campo",
+   "titulo": "Marcela Garavano: \"Las mujeres tienen una potencia productiva enorme, pero el Estado tiene que ayudar a emparejar la cancha\"",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/marcela-garavano-las-mujeres-tienen-una-potencia-productiva-enorme-pero-el-estado-tiene-que-ayudar-a-emparejar-la-cancha-axhqr0Y7mF9a",
+   "fecha": "2026-12-19T04:08:18Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Lucía González: “Los algoritmos te destrozan si dependés exclusivamente de ellos para conseguir audiencia”",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/murio-un-ingeniero-agronomo-que-dedico-mas-de-30-anos-a-la-formacion-de-profesionales-del-campo-nid17122026/",
-   "fecha": "2026-12-18T23:48:09Z",
+   "url": "https://www.lanacion.com.ar/economia/negocios/lucia-gonzalez-los-algoritmos-te-destrozan-si-dependes-exclusivamente-de-ellos-para-conseguir-nid19122026/",
+   "fecha": "2026-12-19T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cuál es el colchón de pesos que le queda a Luis Caputo para afrontar diciembre sin incumplir la meta fiscal",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
+   "fecha": "2026-12-19T03:00:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "RDEco: las dificultades que enfrentan las pymes argentinas para competir con los productos importados",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-las-dificultades-que-enfrentan-las-pymes-argentinas-para-competir-con-los-productos-importados-anu6U8V1cXsY",
+   "fecha": "2026-12-19T02:37:20Z",
    "tema": "otros"
   },
   {
    "titulo": "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abierto que recibe 150 toneladas de residuos por día",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/fallo-historico-la-justicia-ordeno-limpiar-una-estancia-afectada-por-un-basural-a-cielo-abierto-que-nid18122026/",
-   "fecha": "2026-12-18T23:47:18Z",
+   "fecha": "2026-12-19T02:28:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El riesgo país cerró la semana cercano a los 800 puntos y las reservas del BCRA llegaron al nivel más alto desde 2019",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-riesgo-pais-cierra-la-semana-cercano-a-los-800-puntos-y-las-reservas-del-bcra-llegaron-al-nivel-mas-alto-desde-2019-aSNJl5S46rtd",
+   "fecha": "2026-12-19T00:35:19Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera del 1,5%",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
+   "fecha": "2026-12-19T00:21:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profesionales del campo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/murio-un-ingeniero-agronomo-que-dedico-mas-de-30-anos-a-la-formacion-de-profesionales-del-campo-nid17122026/",
+   "fecha": "2026-12-18T23:48:09Z",
    "tema": "otros"
   },
   {
@@ -396,13 +438,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Postergan cargas: exportadores de legumbres advierten sobre dificultades para conseguir contenedores",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/postergan-cargas-exportadores-de-legumbres-advierten-sobre-dificultades-para-conseguir-contenedores-nid18122026/",
-   "fecha": "2026-12-18T20:24:10Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de 3.259 millones de dólares",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
@@ -613,13 +648,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Carlos Del Santo asume en Pro Tejer con un diagnóstico duro: \"Fueron los tres años más duros\"",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/carlos-del-santo-asume-en-pro-tejer-con-un-diagnostico-duro-fueron-los-tres-anos-mas-duros-azENH2d4kkns",
-   "fecha": "2026-12-18T15:26:36Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cómo funcionará el plan de almacenamiento de energía con baterías que busca evitar cortes de luz en el AMBA",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/18/como-funcionara-el-plan-de-almacenamiento-de-energia-con-baterias-que-busca-evitar-cortes-de-luz-en-el-amba/",
@@ -631,13 +659,6 @@
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/se-derrumbo-17-el-ingreso-disponible-los-hogares-el-inicio-del-gobierno-javier-milei-n6357405",
    "fecha": "2026-12-18T15:09:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El Banco Central suspendió por 30 días a un banco salteño y el Galicia se hará cargo de sus depósitos",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-banco-central-suspendio-por-30-dias-a-un-banco-salteno-y-el-galicia-se-hara-cargo-de-sus-depositos-anBUQ9T9NV2x",
-   "fecha": "2026-12-18T15:04:44Z",
    "tema": "politica"
   },
   {
@@ -702,13 +723,6 @@
    "url": "https://www.iprofesional.com/negocios/472633-gremio-lechero-atilra-subio-la-cuota-sindical-y-disparo-malestar",
    "fecha": "2026-12-18T13:24:00Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "La industria metalúrgica volvió a caer en noviembre y registró su peor nivel de uso de la capacidad instalada en una década",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-industria-metalurgica-volvio-a-caer-en-noviembre-y-registro-su-peor-nivel-de-capacidad-instalada-en-una-decada-aTv102j1FFQM",
-   "fecha": "2026-12-18T13:11:34Z",
-   "tema": "actividad"
   },
   {
    "titulo": "“Menos Brutos”: un empresario pyme convocó a juntar 100.000 firmas y a un cacerolazo contra los 4 peores impuestos",
@@ -814,20 +828,6 @@
    "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-la-bendicion-del-fmi-el-guino-scott-bessent-y-las-suspicacias-la-city-n6357204",
    "fecha": "2026-12-18T03:00:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
-   "fecha": "2026-12-18T00:42:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
-   "fecha": "2026-12-17T22:18:00Z",
-   "tema": "inflacion"
   }
  ]
 }
