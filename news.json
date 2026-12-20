@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:58:49.007678Z",
+ "actualizado": "2026-12-20T22:07:51.695383Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 18
+   "n": 16
   },
   {
    "medio": "Infobae",
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 17
+   "n": 10
   },
   {
    "medio": "Perfil",
@@ -59,6 +59,76 @@
   }
  ],
  "items": [
+  {
+   "titulo": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/los-bancos-internacionales-preparan-creditos-multimillonarios-para-vaca-muerta-pese-al-salto-del-nid20122026/",
+   "fecha": "2026-12-20T21:50:37Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+   "fecha": "2026-12-20T21:38:38Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Con dudas de las cerealeras, el Gobierno abre este lunes las ofertas para privatizar los trenes de carga",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/con-dudas-de-las-cerealeras-el-gobierno-abre-las-ofertas-para-privatizar-los-trenes-de-carga-aYTfj3n6Txrw",
+   "fecha": "2026-12-20T21:10:35Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Caputo recibe a la UIA en medio de la preocupación de los industriales por la actividad, el empleo y el Mercosur",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-recibe-a-la-uia-en-medio-de-la-preocupacion-de-los-industriales-por-la-actividad-el-empleo-y-nid20122026/",
+   "fecha": "2026-12-20T20:37:52Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La confusión de Milei al celebrar el boom del consumo con un video de una protesta social",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-confusion-de-milei-al-celebrar-el-boom-del-consumo-con-un-video-de-una-protesta-social-aVLPP4Y0h5iK",
+   "fecha": "2026-12-20T20:36:49Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Las economías regionales mejoraron en 2026, pero todavía no recuperan los niveles de 2023",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/las-economias-regionales-mejoraron-en-2026-pero-todavia-no-recuperan-los-niveles-de-2023-aHWFu2E6kakg",
+   "fecha": "2026-12-20T20:23:55Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Ingresos Brutos, el impuesto que enfrenta a Caputo con los gobernadores, suma el reclamo de los mayoristas por el precio de los alimentos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/ingresos-brutos-el-impuesto-que-enfrenta-a-caputo-con-los-gobernadores-suma-el-reclamo-de-los-nid20122026/",
+   "fecha": "2026-12-20T20:13:16Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana del 21 al 25 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/calendario-anses-comienza-el-pago-de-las-prestaciones-sociales-que-se-cobran-en-la-semana-del-21-al-nid20122026/",
+   "fecha": "2026-12-20T19:48:34Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+   "fecha": "2026-12-20T19:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Bajó la carne en noviembre: cuánto cuesta hacer vitel toné para las Fiestas",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
+   "fecha": "2026-12-20T19:00:00Z",
+   "tema": "otros"
+  },
   {
    "titulo": "De la góndola a las urnas: los seis factores clave que pondrán a prueba la economía en 2027",
    "medio": "Infobae",
@@ -613,13 +683,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "El saldo comercial en lo que va del año se acerca a los US$30.000 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-saldo-comercial-en-lo-que-va-del-ano-se-acerca-a-los-us30000-millones-impulsado-por-las-nid18122026/",
-   "fecha": "2026-12-19T13:36:42Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Paso a paso: cómo es el trámite de transferencia remota y digital para vender o comprar un auto usado",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/19/paso-a-paso-como-es-el-tramite-de-transferencia-remota-y-digital-para-vender-o-comprar-un-auto-usado/",
@@ -632,27 +695,6 @@
    "url": "https://www.perfil.com/economia/el-bolsillo-es-protagonista-arUdg9q9FwH0",
    "fecha": "2026-12-19T12:56:20Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profesionales del campo",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/murio-un-ingeniero-agronomo-que-dedico-mas-de-30-anos-a-la-formacion-de-profesionales-del-campo-nid17122026/",
-   "fecha": "2026-12-19T12:45:08Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abierto que recibe 150 toneladas de residuos por día",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/fallo-historico-la-justicia-ordeno-limpiar-una-estancia-afectada-por-un-basural-a-cielo-abierto-que-nid18122026/",
-   "fecha": "2026-12-19T12:43:29Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-19-de-diciembre-nid19122026/",
-   "fecha": "2026-12-19T12:27:52Z",
-   "tema": "dolar"
   },
   {
    "titulo": "Crisis de 2001: el día que la city se transformó en un set de \"The Walking Dead\"",
@@ -697,31 +739,10 @@
    "tema": "otros"
   },
   {
-   "titulo": "2001 y el FMI: internas en Washington, un viaje desesperado post-corralito y la salida ordenada que no fue",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/2001-y-el-fmi-internas-en-washington-un-viaje-desesperado-post-corralito-y-la-salida-ordenada-que-no-fue-asSB97e6bSCN",
-   "fecha": "2026-12-19T07:59:53Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/19/el-ano-electoral-amenaza-con-recalentar-la-demanda-de-dolares-que-hacen-los-argentinos-con-los-billetes-que-compran/",
    "fecha": "2026-12-19T04:42:16Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Estoico, quirúrgico, adaptado y resignado: radiografía del hiperconsumo argentino y cómo la caída de ventas puede impactar en las urnas",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/estoico-quirurgico-adaptado-y-resignado-radiografia-del-hiperconsumo-argentino-y-como-la-caida-de-ventas-puede-impactar-en-las-urnas/",
-   "fecha": "2026-12-19T04:41:54Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Marcela Garavano: \"Las mujeres tienen una potencia productiva enorme, pero el Estado tiene que ayudar a emparejar la cancha\"",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/marcela-garavano-las-mujeres-tienen-una-potencia-productiva-enorme-pero-el-estado-tiene-que-ayudar-a-emparejar-la-cancha-axhqr0Y7mF9a",
-   "fecha": "2026-12-19T04:08:18Z",
    "tema": "otros"
   },
   {
@@ -730,13 +751,6 @@
    "url": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
    "fecha": "2026-12-19T03:00:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: las dificultades que enfrentan las pymes argentinas para competir con los productos importados",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-las-dificultades-que-enfrentan-las-pymes-argentinas-para-competir-con-los-productos-importados-anu6U8V1cXsY",
-   "fecha": "2026-12-19T02:37:20Z",
-   "tema": "otros"
   },
   {
    "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera del 1,5%",
@@ -750,83 +764,6 @@
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/cuanto-cuesta-llenar-el-tanque-y-viajar-auto-la-costa-o-brasil-n6357452",
    "fecha": "2026-12-18T23:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Baja el riesgo país y respira el mercado: ¿solo un amague o cambio real de tendencia?",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/472694-baja-el-riesgo-pais-solo-un-amague-o-cambio-real-de-tendencia",
-   "fecha": "2026-12-18T22:05:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Un temporal dañó el 60% del parque solar El Quemado, el primer RIGI de la Argentina",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472691-temporal-dano-el-60-por-ciento-del-parque-solar-el-quemado-el-primer-rigi-construido",
-   "fecha": "2026-12-18T22:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Desempleo en máximos desde la pandemia: los 5 centros urbanos más afectados y dónde ya supera el 13%",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582",
-   "fecha": "2026-12-18T21:19:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Boom del petróleo impulsó otro superávit comercial, que llegará a u$s30.000 M en 2026",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472685-el-petroleo-le-deja-a-caputo-mas-de-us3200-millones-para-la-bazuca-de-dolares",
-   "fecha": "2026-12-18T20:15:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El superávit comercial alcanzó los u$s27.800 M en el año, un salto del 145% frente a 2025",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472687-el-superavit-comercial-alcanzo-los-us27800-m-en-el-ano-un-salto-del-145-frente-a-2025",
-   "fecha": "2026-12-18T20:03:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Precios de pan dulce artesanal en Argentina 2026: cuánto cuesta y qué opciones hay para las Fiestas",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/precios-pan-dulce-artesanal-argentina-2026-cuanto-cuesta-y-que-opciones-hay-las-fiestas-n6356859",
-   "fecha": "2026-12-18T20:00:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "La desocupación saltó al 8,3% en el tercer trimestre y tocó nuevo máximo desde la pandemia",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472684-la-desocupacion-salto-al-8-3-por-ciento-en-el-tercer-trimestre-y-toco-nuevo-maximo-desde-la-pandemia",
-   "fecha": "2026-12-18T19:34:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, apoyado en efecto precio",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
-   "fecha": "2026-12-18T19:30:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Los cinco cultivos argentinos que desde hoy pueden inscribirse para vender a China",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/472681-los-cinco-cultivos-argentinos-que-desde-hoy-pueden-inscribirse-para-vender-a-china",
-   "fecha": "2026-12-18T19:22:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y afectó a 1,9 millones de argentinos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
-   "fecha": "2026-12-18T19:08:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Comenzó a funcionar la primera central de baterías para evitar cortes de luz en el AMBA",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/472677-como-es-la-central-de-baterias-para-evitar-cortes-de-luz-en-el-amba",
-   "fecha": "2026-12-18T19:00:00Z",
    "tema": "otros"
   }
  ]
