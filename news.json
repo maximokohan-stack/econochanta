@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:14:35.740187Z",
+ "actualizado": "2026-12-20T04:24:56.571270Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 20
+   "n": 19
   },
   {
    "medio": "Infobae",
@@ -59,6 +59,125 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar al año electoral",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
+   "fecha": "2026-12-20T04:06:16Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Clima de Negocios: Marcelo Mindlin, el zar de un imperio energético que participa en mega proyectos por más de USD 40.000 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/clima-de-negocios-marcelo-mindlin-el-zar-de-un-imperio-energetico-que-participa-en-mega-proyectos-por-mas-de-usd-40000-millones/",
+   "fecha": "2026-12-20T04:05:23Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cómo seguirá la desinflación tras la sorpresa positiva de noviembre: el límite que ponen los precios de servicios",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/",
+   "fecha": "2026-12-20T04:04:59Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Por qué el nuevo cupo para que entren autos sin arancel cambiará el mercado local y cómo impacta en las marcas y los precios",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/por-que-el-nuevo-cupo-para-que-entren-autos-sin-arancel-cambiara-el-mercado-local-y-como-impacta-en-las-marcas-y-los-precios/",
+   "fecha": "2026-12-20T03:29:48Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
+   "fecha": "2026-12-20T03:29:22Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Los desafíos de una transformación todavía incompleta",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/20/los-desafios-de-una-transformacion-todavia-incompleta/",
+   "fecha": "2026-12-20T03:28:49Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Inestabilidad financiera",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/20/inestabilidad-financiera/",
+   "fecha": "2026-12-20T03:28:28Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "A 3 años de Gobierno: lo que se logró vs lo que falta",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/20/a-3-anos-de-gobierno-lo-que-se-logro-vs-lo-que-falta/",
+   "fecha": "2026-12-20T03:28:09Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El 2026 fue el año de la IA y en el 2027 decidiremos si nos subimos a la nueva ola",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-2026-fue-el-ano-de-la-ia-y-en-el-2027-decidiremos-si-nos-subimos-a-la-nueva-ola-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El fatal desfiladero económico que condujo al estallido de 2001",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-fatal-desfiladero-economico-que-condujo-al-estallido-de-2001-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "¿Arranca el crédito en 2027? La visión de los especialistas y los bancos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/arranca-el-credito-en-2027-la-vision-de-los-especialistas-y-los-bancos-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Lucas Llach: “Más importante que la carta orgánica es saber cuál es nuestro régimen de política monetaria”",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/lucas-llach-mas-importante-que-la-carta-organica-es-saber-cual-es-nuestro-regimen-de-politica-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las 4 trabas del cepo que el FMI todavía pide desarmar antes de liberar el mercado",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472752-las-4-trabas-del-cepo-que-el-fmi-todavia-pide-desarmar-antes-de-liberar-el-mercado",
+   "fecha": "2026-12-20T01:32:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Alivio para la industria bonaerense: aprobaron ley de emergencia textil y baja de alícuotas para sectores clave",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/alivio-para-la-industria-de-buenos-aires-el-impacto-de-la-ley-de-emergencia-textil-y-la-baja-de-alicuotas-para-sectores-clave/",
+   "fecha": "2026-12-20T01:22:24Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La canasta de servicios públicos subió 6,4% en diciembre y rozó los $310.000: acumula un alza del 1.016% con Milei",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769",
+   "fecha": "2026-12-20T01:08:00Z",
+   "tema": "inflacion"
+  },
   {
    "titulo": "El gobierno volvió a cuestionar los datos de pobreza de Agustín Salvia, el investigador de la UCA",
    "medio": "Infobae",
@@ -361,20 +480,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/del-caballo-al-empedrado-julian-centeya-y-el-eco-de-un-gaucho-animado-nid19122026/",
-   "fecha": "2026-12-19T08:18:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Mercado pesado para el maíz de la campaña 2026/27",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/mercado-pesado-para-el-maiz-de-la-campana-202627-nid19122026/",
-   "fecha": "2026-12-19T08:05:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "2001 y el FMI: internas en Washington, un viaje desesperado post-corralito y la salida ordenada que no fue",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/2001-y-el-fmi-internas-en-washington-un-viaje-desesperado-post-corralito-y-la-salida-ordenada-que-no-fue-asSB97e6bSCN",
@@ -431,24 +536,10 @@
    "tema": "otros"
   },
   {
-   "titulo": "El “Súper” RIGI podría impulsar la inversión en centros de datos en Argentina",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/19/el-super-rigi-podria-impulsar-la-inversion-en-centros-de-datos-en-argentina/",
-   "fecha": "2026-12-19T04:39:03Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "Marcela Garavano: \"Las mujeres tienen una potencia productiva enorme, pero el Estado tiene que ayudar a emparejar la cancha\"",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/marcela-garavano-las-mujeres-tienen-una-potencia-productiva-enorme-pero-el-estado-tiene-que-ayudar-a-emparejar-la-cancha-axhqr0Y7mF9a",
    "fecha": "2026-12-19T04:08:18Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Lucía González: “Los algoritmos te destrozan si dependés exclusivamente de ellos para conseguir audiencia”",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/lucia-gonzalez-los-algoritmos-te-destrozan-si-dependes-exclusivamente-de-ellos-para-conseguir-nid19122026/",
-   "fecha": "2026-12-19T03:01:00Z",
    "tema": "otros"
   },
   {
@@ -478,27 +569,6 @@
    "url": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
    "fecha": "2026-12-19T00:21:00Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "Tiene 100 millones de consumidores: Vietnam habilitó más frigoríficos argentinos para la exportación de carne vacuna y aviar",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiene-100-millones-de-consumidores-vietnam-habilito-mas-frigorificos-argentinos-para-la-exportacion-nid18122026/",
-   "fecha": "2026-12-18T23:39:13Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Revés para el Gobierno: la Justicia anuló una resolución que eliminaba el financiamiento de una entidad del vino",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/reves-para-el-gobierno-la-justicia-anulo-una-resolucion-que-eliminaba-el-financiamiento-de-una-nid18122026/",
-   "fecha": "2026-12-18T23:33:05Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "“No tengo miedo ni voy a bajar los brazos”: el mensaje del CEO de YPF tras el intento de atentado en su contra",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/no-tengo-miedo-ni-voy-a-bajar-los-brazos-el-mensaje-del-ceo-de-ypf-tras-el-intento-de-atentado-contra-el/",
-   "fecha": "2026-12-18T23:32:23Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Carlos Burgueño cuestionó en RDEco el financiamiento del Gobierno: “Si te los tiene que dar otro, quiere decir que no los tenés”",
@@ -543,13 +613,6 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Carne a EE.UU.: el Gobierno no prevé novedades por la millonaria cuota ampliada, que está por vencer, hasta que el Congreso apruebe el acuerdo comercial",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/carne-a-eeuu-el-gobierno-no-preve-novedades-por-la-millonaria-cuota-ampliada-que-esta-por-vencer-nid18122026/",
-   "fecha": "2026-12-18T22:39:34Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "RDEco: Carlos Burgueño analizó qué cambios podría tener el RIGI y qué sectores buscan acceder a sus beneficios",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-carlos-burgueno-analizo-que-cambios-podria-tener-el-rigi-y-que-sectores-buscan-acceder-a-sus-beneficios-aGTA96b6EXZ1",
@@ -585,24 +648,10 @@
    "tema": "actividad"
   },
   {
-   "titulo": "El riesgo país cayó por cuarto día consecutivo y las acciones argentinas repuntaron con el impulso de Wall Street",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/",
-   "fecha": "2026-12-18T21:45:05Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "RDEco: las pymes reclaman menos presión impositiva y crédito accesible para poder exportar",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-las-pymes-reclaman-menos-presion-impositiva-y-credito-accesible-para-poder-exportar-ahjfa3i84bfJ",
    "fecha": "2026-12-18T21:35:25Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Nuevas boyas, identificación automática y conectividad satelital: el plan tecnológico de Vía Navegable Argentina",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/",
-   "fecha": "2026-12-18T21:31:47Z",
    "tema": "otros"
   },
   {
@@ -613,13 +662,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Los bonos argentinos subieron por quinta rueda seguida y el riesgo país quedó cerca de los 800 puntos básicos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/los-bonos-argentinos-suben-por-quinta-rueda-seguida-y-el-riesgo-pais-rompe-el-piso-de-los-800-puntos-basicos/",
-   "fecha": "2026-12-18T21:28:05Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "Revés para el Gobierno: la Justicia anuló el cierre del Plan Estratégico Vitivinícola y frenó el desfinanciamiento de la COVIAR",
    "medio": "Perfil",
    "url": "https://www.perfil.com/politica/la-justicia-anulo-el-cierre-del-plan-estrategico-vitivinicola-y-freno-el-desfinanciamiento-de-la-coviar-aMplh4o7SiKF",
@@ -627,25 +669,11 @@
    "tema": "politica"
   },
   {
-   "titulo": "El nuevo mapa de la desocupación: cuáles son las ciudades con más y menos personas sin empleo",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/el-nuevo-mapa-de-la-desocupacion-cuales-son-las-ciudades-con-mas-y-menos-personas-sin-empleo/",
-   "fecha": "2026-12-18T21:21:07Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Desempleo en máximos desde la pandemia: los 5 centros urbanos más afectados y dónde ya supera el 13%",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582",
    "fecha": "2026-12-18T21:19:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y IFC dieron detalles del crédito inédito a Pampa Energía",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
-   "fecha": "2026-12-18T21:00:58Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Golpe al modelo de Milei: el desempleo saltó al 8,3% y tocó su nivel más alto en cinco años",
@@ -659,20 +687,6 @@
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/la-balanza-comercial-registro-un-superavit-usd-3.259-millones-aHJku8Z8u3wr",
    "fecha": "2026-12-18T20:43:03Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El Banco Central superó su meta máxima de compra de dólares tras sumar más de USD 17.000 millones en 2026",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/",
-   "fecha": "2026-12-18T20:27:08Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de 3.259 millones de dólares",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
-   "fecha": "2026-12-18T20:22:38Z",
    "tema": "politica"
   },
   {
@@ -814,20 +828,6 @@
    "url": "https://www.iprofesional.com/energia/472590-exportaciones-mineras-record-historico-de-8089-millones-de-dolares-en-2026",
    "fecha": "2026-12-18T13:41:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "Gremio lechero ATILRA aumentó la cuota sindical y disparó malestar en empleados y lácteas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/472633-gremio-lechero-atilra-subio-la-cuota-sindical-y-disparo-malestar",
-   "fecha": "2026-12-18T13:24:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Cuánto gana un empleado de Starbucks en diciembre 2026",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/management/472500-cuanto-cobra-un-empleado-de-starbucks-en-diciembre-2026-montos",
-   "fecha": "2026-12-18T12:22:00Z",
-   "tema": "otros"
   }
  ]
 }
