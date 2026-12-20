@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:49:23.840287Z",
+ "actualizado": "2026-12-20T00:14:35.740187Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 18
+   "n": 20
   },
   {
    "medio": "Infobae",
@@ -59,6 +59,62 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El gobierno volvió a cuestionar los datos de pobreza de Agustín Salvia, el investigador de la UCA",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-volvio-a-criticar-los-datos-de-pobreza-de-agustin-salvia-el-investigador-de-la-uca/",
+   "fecha": "2026-12-20T00:02:17Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El impacto de la Inteligencia Artificial en el empleo: la mayoría de las empresas no piensa en despedir, sino en aumentar productividad",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-impacto-la-inteligencia-artificial-el-empleo-la-mayoria-las-empresas-no-piensa-despedir-sino-aumentar-productividad-n6357759",
+   "fecha": "2026-12-19T23:26:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/19-12-2026-m-plazo-fijo-30-dias-que-bancos-pagan-tasas-encima-la-inflacion-noviembre-n6357173",
+   "fecha": "2026-12-19T23:00:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Desempleo en 8,3%: la advertencia del FMI que pone en foco un riesgo para Javier Milei de cara a 2027",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/desempleo-83-la-advertencia-del-fmi-que-pone-foco-un-riesgo-javier-milei-cara-2027-n6357762",
+   "fecha": "2026-12-19T22:52:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen más empleo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
+   "fecha": "2026-12-19T22:03:28Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Ex director del BCRA cuestionó el swap con EE.UU. por u$s20.000 millones y dejó una alerta",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/actualidad/472746-ex-director-del-bcra-cuestiono-el-swap-con-ee-uu-por-us20-000-millones-y-dejo-una-alerta",
+   "fecha": "2026-12-19T22:02:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las claves para entender cómo se miden las variables económicas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/variables-economicas-concepto-y-medicion-nid19122026/",
+   "fecha": "2026-12-19T22:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los planes de YPF: de Argentina LNG a nuevos desarrollos en Vaca Muerta, apunta a inversiones por USD 189.000 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/19/los-planes-de-ypf-de-argentina-lng-a-nuevos-desarrollos-en-vaca-muerta-apunta-a-inversiones-por-usd-189000-millones/",
+   "fecha": "2026-12-19T21:57:08Z",
+   "tema": "empresas"
+  },
   {
    "titulo": "El Gobierno negocia una recompra de deuda con Estados Unidos: cómo funciona y para qué sirve",
    "medio": "Infobae",
@@ -121,13 +177,6 @@
    "url": "https://www.lanacion.com.ar/economia/apuesta-oficial-mas-de-530000-argentinos-adhirieron-a-la-iniciativa-para-usar-los-dolares-del-nid19122026/",
    "fecha": "2026-12-19T18:47:47Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen más empleo",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
-   "fecha": "2026-12-19T17:38:50Z",
-   "tema": "actividad"
   },
   {
    "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
@@ -543,13 +592,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de recuperación",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/por-debajo-de-2023-el-ingreso-disponible-cayo-en-octubre-pero-da-senales-de-recuperacion-nid18122026/",
-   "fecha": "2026-12-18T21:41:02Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "RDEco: las pymes reclaman menos presión impositiva y crédito accesible para poder exportar",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-las-pymes-reclaman-menos-presion-impositiva-y-credito-accesible-para-poder-exportar-ahjfa3i84bfJ",
@@ -655,13 +697,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "La desocupación aumentó al 8,3% en el tercer trimestre, afectó a 1,84 millones y alcanzó el nivel más alto desde 2021",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
-   "fecha": "2026-12-18T19:53:42Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "La desocupación saltó al 8,3% en el tercer trimestre y tocó nuevo máximo desde la pandemia",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/472684-la-desocupacion-salto-al-8-3-por-ciento-en-el-tercer-trimestre-y-toco-nuevo-maximo-desde-la-pandemia",
@@ -722,13 +757,6 @@
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/472669-banco-proyecta-que-la-mineria-puede-llegar-a-aportar-34000-dolares-millones-al-ano-para-2036",
    "fecha": "2026-12-18T18:30:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La lista de los 100 vuelos que quedarían afectados por el paro de ATE",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/18/la-lista-de-los-100-vuelos-que-quedarian-afectados-por-el-paro-de-ate/",
-   "fecha": "2026-12-18T18:02:06Z",
    "tema": "otros"
   },
   {
@@ -799,34 +827,6 @@
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/management/472500-cuanto-cobra-un-empleado-de-starbucks-en-diciembre-2026-montos",
    "fecha": "2026-12-18T12:22:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El Banco de Japón subió la tasa a su nivel más alto en 31 años y se fortalece el yen",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
-   "fecha": "2026-12-18T11:47:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "La industria metalúrgica volvió a caer en noviembre y acumula un desplome del 4,7% en 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
-   "fecha": "2026-12-18T11:46:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El Senado definió su agenda para el martes y el acuerdo comercial con EE.UU. será el eje del debate",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/politica/472609-el-senado-aprobo-cinco-tratados-internacionales-y-debatira-el-acuerdo-con-estados-unidos",
-   "fecha": "2026-12-18T11:33:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Súper RIGI: cuáles son los principales puntos del proyecto y qué beneficios ofrece",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/472608-super-rigi-las-claves-del-nuevo-regimen-de-inversiones-y-los-cambios-del-senado",
-   "fecha": "2026-12-18T11:17:00Z",
    "tema": "otros"
   }
  ]
