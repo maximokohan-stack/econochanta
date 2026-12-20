@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:56:30.975052Z",
+ "actualizado": "2026-12-20T18:58:49.007678Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 21
+   "n": 17
   },
   {
    "medio": "Perfil",
@@ -59,6 +59,76 @@
   }
  ],
  "items": [
+  {
+   "titulo": "De la góndola a las urnas: los seis factores clave que pondrán a prueba la economía en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/de-las-urnas-a-la-gondola-los-seis-factores-clave-que-pondran-a-prueba-la-economia-en-2027/",
+   "fecha": "2026-12-20T18:21:05Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El alivio de la inflación de noviembre no alcanza y más del 62% sigue sin llegar al día 20, según Zentrix",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/encuestas-el-alivio-de-noviembre-no-alcanza-y-mas-del-62-sigue-sin-llegar-al-dia-20-segun-zentrix-a19lP4M38iwS",
+   "fecha": "2026-12-20T18:06:07Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
+   "fecha": "2026-12-20T18:01:55Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Caputo recibe a la UIA en medio de los reclamos por la caída industrial y la presión de las importaciones",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/caputo-recibe-a-la-uia-en-medio-de-los-reclamos-por-la-caida-industrial-y-la-presion-de-las-importaciones-an1dd4A4H54o",
+   "fecha": "2026-12-20T16:53:33Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/",
+   "fecha": "2026-12-20T16:52:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Economías regionales: pese a la mejora en 2026, cae el consumo y los productores pierden participación en el precio final",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862",
+   "fecha": "2026-12-20T16:46:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "¿Qué va a pasar con el dólar en 2027?: el superávit comercial y el swap con EEUU, dos barreras contra la presión cambiaria",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/",
+   "fecha": "2026-12-20T16:04:43Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Argentina acelera en la carrera del litio y apunta a desplazar a Chile como líder regional",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/argentina-acelera-en-la-carrera-del-litio-y-apunta-a-desplazar-a-chile-como-lider-regional-avymW7n6OZh3",
+   "fecha": "2026-12-20T16:01:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La inflación desacelera, pero los servicios y el año electoral amenazan con ponerle un piso en 2027",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-inflacion-desacelera-pero-los-servicios-y-el-ano-electoral-amenazan-ponerle-un-piso-2027-n6357849",
+   "fecha": "2026-12-20T15:46:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-21-de-diciembre-nid19122026/",
+   "fecha": "2026-12-20T15:45:11Z",
+   "tema": "dolar"
+  },
   {
    "titulo": "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor registro para ese mes en una década",
    "medio": "Infobae",
@@ -79,6 +149,13 @@
    "url": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
    "fecha": "2026-12-20T14:40:16Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "La inflación mayorista llegó a cero: qué tan cerca está Milei de cumplir su objetivo",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/472768-la-inflacion-mayorista-llego-a-cero-que-tan-cerca-esta-milei-de-cumplir-su-objetivo",
+   "fecha": "2026-12-20T14:36:00Z",
+   "tema": "inflacion"
   },
   {
    "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
@@ -135,13 +212,6 @@
    "url": "https://www.perfil.com/economia/el-ecosistema-minero-dos-negocios-en-uno-acOQX3j0ByLt",
    "fecha": "2026-12-20T12:30:17Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
-   "fecha": "2026-12-20T12:05:17Z",
-   "tema": "politica"
   },
   {
    "titulo": "Plazo fijo: cuánto podés ganar si invertís $1.500.000 en 30, 60 o 90 días",
@@ -319,18 +389,18 @@
    "tema": "politica"
   },
   {
-   "titulo": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
-   "fecha": "2026-12-20T03:01:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/finanzas-el-gobierno-hilvano-tres-buenas-noticias-para-el-mercado-nid20122026/",
    "fecha": "2026-12-20T03:01:00Z",
    "tema": "politica"
+  },
+  {
+   "titulo": "Por qué 2027 será un año de turbulencia y malas noticias para la IA",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/por-que-2027-sera-un-ano-de-turbulencia-y-malas-noticias-para-la-ia-nid20122026/",
+   "fecha": "2026-12-20T03:01:00Z",
+   "tema": "otros"
   },
   {
    "titulo": "El 2026 fue el año de la IA y en el 2027 decidiremos si nos subimos a la nueva ola",
@@ -501,13 +571,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-21-de-diciembre-nid19122026/",
-   "fecha": "2026-12-19T17:11:00Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Las tres grandes secuelas que dejó la crisis de 2001 en la economía y que aún persisten 25 años después",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/las-tres-grandes-secuelas-que-dejo-la-crisis-2001-la-y-que-aun-persisten-25-anos-despues-n6357608",
@@ -606,13 +669,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "En busca del tiempo perdido",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/en-busca-del-tiempo-perdido-nid19122026/",
-   "fecha": "2026-12-19T10:32:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El Tequila, la crisis asiática, el efecto Vodka y Caipirinha: las crisis internacionales que precedieron a la de 2001 y que impactaron en el país",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/el-tequila-la-crisis-asiatica-el-efecto-vodka-y-caipirinha-las-crisis-internacionales-que-precedieron-a-la-de-2001-y-que-impactaron-en-el-pais-aDeR08k1zv3N",
@@ -662,20 +718,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "A 25 años de la crisis del 2001: los hechos económicos clave que terminaron en el estallido político y social",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/a-25-anos-de-la-crisis-del-2001-los-hechos-economicos-clave-que-terminaron-en-el-estallido-politico-y-social/",
-   "fecha": "2026-12-19T04:41:24Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Semana financiera: el riesgo país cayó 140 puntos y las acciones argentinas escalaron hasta 15% tras el respaldo de EEUU",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/19/semana-financiera-el-riesgo-pais-cayo-140-puntos-y-las-acciones-argentinas-escalaron-hasta-15-tras-el-respaldo-de-eeuu/",
-   "fecha": "2026-12-19T04:41:04Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "Marcela Garavano: \"Las mujeres tienen una potencia productiva enorme, pero el Estado tiene que ayudar a emparejar la cancha\"",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/marcela-garavano-las-mujeres-tienen-una-potencia-productiva-enorme-pero-el-estado-tiene-que-ayudar-a-emparejar-la-cancha-axhqr0Y7mF9a",
@@ -697,32 +739,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "El riesgo país cerró la semana cercano a los 800 puntos y las reservas del BCRA llegaron al nivel más alto desde 2019",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-riesgo-pais-cierra-la-semana-cercano-a-los-800-puntos-y-las-reservas-del-bcra-llegaron-al-nivel-mas-alto-desde-2019-aSNJl5S46rtd",
-   "fecha": "2026-12-19T00:35:19Z",
-   "tema": "mercados"
-  },
-  {
    "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera del 1,5%",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
    "fecha": "2026-12-19T00:21:00Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "Carlos Burgueño cuestionó en RDEco el financiamiento del Gobierno: “Si te los tiene que dar otro, quiere decir que no los tenés”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/carlos-burgueno-cuestiono-en-rdeco-el-financiamiento-del-gobierno-si-te-los-tiene-que-dar-otro-quiere-decir-que-no-los-tenes-aKeh37Z9akgu",
-   "fecha": "2026-12-18T23:09:15Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: el récord del superávit comercial convive con las preocupaciones por la deuda y la actividad industrial",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-el-record-del-superavit-comercial-convive-con-las-preocupaciones-por-la-deuda-y-la-actividad-industrial-auPlP3A6JG2Q",
-   "fecha": "2026-12-18T23:04:52Z",
-   "tema": "actividad"
   },
   {
    "titulo": "Cuánto cuesta llenar el tanque de nafta y viajar en auto a la Costa o Brasil",
@@ -807,27 +828,6 @@
    "url": "https://www.iprofesional.com/energia/472677-como-es-la-central-de-baterias-para-evitar-cortes-de-luz-en-el-amba",
    "fecha": "2026-12-18T19:00:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "El riesgo país, en baja: cómo se calcula y cuál es el impacto en la economía argentina",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/472679-el-riesgo-pais-en-baja-como-se-calcula-y-cual-es-el-impacto-en-la-economia-argentina",
-   "fecha": "2026-12-18T18:43:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Banco proyecta que la minería puede llegar a aportar u$s34.000 millones al año para 2036",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/472669-banco-proyecta-que-la-mineria-puede-llegar-a-aportar-34000-dolares-millones-al-ano-para-2036",
-   "fecha": "2026-12-18T18:30:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Plazo fijo UVA vs. tradicional: la City anticipa cuál será mejor negocio para ahorristas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/472407-plazo-fijo-uva-vs-tradicional-cual-sera-mejor-negocio",
-   "fecha": "2026-12-18T17:30:00Z",
-   "tema": "mercados"
   }
  ]
 }
