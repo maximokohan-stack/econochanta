@@ -31,7 +31,7 @@ window.EconoAnalisis = [
       { t: "datos", titulo: "Lo que muestran los indicadores hoy", ids: ["infM", "infIA", "nucleo", "regulados", "estacionales"],
         nota: "Ojo con las fechas: el INDEC carga los detalles (núcleo, regulados y estacionales) en la base de datos abiertos con más demora que el nivel general, así que esos tres llegan hasta agosto. Las cifras de septiembre que aparecen en el texto son las que informaron los medios." },
       { t: "h", x: "¿Qué significa para tu bolsillo?" },
-      { t: "p", x: "El 1,9% es un promedio. Si en tu hogar pesan mucho los servicios, la educación o la verdura, tu inflación del mes fue probablemente mayor. Si gastás más en otros rubros, puede haber sido menor. Para eso existe la sección **Tu plata**, que cruza tus gastos con el índice de cada rubro." },
+      { t: "p", x: "El 1,9% es un promedio. Si en tu hogar pesan mucho los servicios, la educación o la verdura, tu inflación del mes fue probablemente mayor. Si gastás más en otros rubros, puede haber sido menor. En **Indicadores**, Precios, está cuánto subió cada rubro." },
       {
         t: "quien", titulo: "Quién se ve más y menos afectado",
         grupos: [

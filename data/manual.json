@@ -1,0 +1,297 @@
+{
+ "_": "Datos que se cargan a mano: se ven con su fecha y no se actualizan solos.",
+ "region": {
+  "mes": "2026-11",
+  "fuente": "INE Uruguay, IBGE (IPCA) e INE Chile",
+  "paises": [
+   {
+    "n": "Uruguay",
+    "m": 0.3,
+    "ia": 5.04,
+    "tM": "0,30%",
+    "tIa": "5,04%"
+   },
+   {
+    "n": "Brasil",
+    "m": 0.36,
+    "ia": 4.82,
+    "tM": "0,36%",
+    "tIa": "4,82%"
+   },
+   {
+    "n": "Chile",
+    "m": 0.6,
+    "ia": 4.8,
+    "tM": "0,6%",
+    "tIa": "4,8%"
+   }
+  ]
+ },
+ "comercio": {
+  "fuente": "INDEC, Intercambio comercial argentino, informe de noviembre de 2026 (valores revisados)",
+  "expo": {
+   "2025": [
+    5915,
+    6140,
+    6642,
+    6674,
+    7095,
+    7275,
+    7761,
+    7903,
+    8128,
+    7963,
+    8133,
+    7482
+   ],
+   "2026": [
+    7245,
+    5963,
+    8697,
+    8916,
+    9578,
+    9112,
+    8854,
+    8866,
+    10036,
+    10118,
+    9202
+   ]
+  },
+  "impo": {
+   "2025": [
+    5753,
+    5864,
+    6019,
+    6460,
+    6488,
+    6396,
+    6854,
+    6463,
+    7191,
+    7150,
+    5598,
+    5556
+   ],
+   "2026": [
+    5057,
+    5167,
+    6116,
+    6203,
+    6128,
+    6877,
+    6756,
+    6707,
+    7083,
+    6675,
+    5943
+   ]
+  }
+ },
+ "mandatos": {
+  "_": "Los tres primeros valores de cada lista son períodos terminados. El del mandato en curso lo calcula build_indicadores.py.",
+  "base": {
+   "dolar": 401,
+   "riesgo": 1920,
+   "reservas": 21513,
+   "desocupacion": 5.7,
+   "pobreza": 40.1
+  },
+  "gob": [
+   [
+    "Cristina Fernández de Kirchner",
+    "2011–2015"
+   ],
+   [
+    "Mauricio Macri",
+    "2015–2019"
+   ],
+   [
+    "Alberto Fernández",
+    "2019–2023"
+   ],
+   [
+    "Javier Milei",
+    "2023–hoy"
+   ]
+  ],
+  "inds": [
+   {
+    "id": "inf",
+    "c": "Inflación",
+    "t": "Inflación acumulada en el período",
+    "v": [
+     74,
+     278,
+     927
+    ],
+    "s": [
+     "+74,0%",
+     "+278%",
+     "+927%"
+    ],
+    "d": [
+     "1,2% por mes en promedio",
+     "2,8% por mes en promedio",
+     "5,0% por mes en promedio"
+    ],
+    "nota": "Los períodos no duran lo mismo: el actual todavía está en curso. Por eso conviene mirar también el promedio por mes.",
+    "fu": "INDEC, IPC empalmado."
+   },
+   {
+    "id": "dol",
+    "c": "Dólar oficial",
+    "t": "Cuánto subió el dólar oficial",
+    "v": [
+     150,
+     530,
+     536
+    ],
+    "s": [
+     "+150%",
+     "+530%",
+     "+536%"
+    ],
+    "d": [
+     "de $ 4 a $ 10",
+     "de $ 10 a $ 63",
+     "de $ 63 a $ 401"
+    ],
+    "nota": "Es la suba en pesos, sin descontar la inflación. Descontándola, el dólar se encareció 43,7% y 66,5% en los dos primeros períodos, y se abarató 38,1% y 10,3% en los dos últimos.",
+    "fu": "ArgentinaDatos y DolarAPI."
+   },
+   {
+    "id": "rie",
+    "c": "Riesgo país",
+    "t": "Cuánto cambió el riesgo país",
+    "v": [
+     -414,
+     1700,
+     -245
+    ],
+    "s": [
+     "−414 pb",
+     "+1.700 pb",
+     "−245 pb"
+    ],
+    "d": [
+     "de 909 a 495",
+     "de 480 a 2.180",
+     "de 2.165 a 1.920"
+    ],
+    "nota": "Compara solo el principio y el final de cada período. En el medio puede haber sido mucho más alto o más bajo.",
+    "fu": "J.P. Morgan, vía ArgentinaDatos."
+   },
+   {
+    "id": "res",
+    "c": "Reservas",
+    "t": "Cuánto cambiaron las reservas brutas",
+    "v": [
+     -44.4,
+     70.9,
+     -50.9
+    ],
+    "s": [
+     "−44,4%",
+     "+70,9%",
+     "−50,9%"
+    ],
+    "d": [
+     "de US$ 46.062 M a 25.615 M",
+     "de US$ 25.615 M a 43.772 M",
+     "de US$ 43.772 M a 21.513 M"
+    ],
+    "nota": "Son reservas brutas: incluyen préstamos del FMI y el swap con China. No muestran cuánto puede usar el Central.",
+    "fu": "BCRA."
+   },
+   {
+    "id": "act",
+    "c": "Actividad",
+    "t": "Cuánto cambió la actividad económica",
+    "v": [
+     0.9,
+     -5.1,
+     3.8
+    ],
+    "s": [
+     "+0,9%",
+     "−5,1%",
+     "+3,8%"
+    ],
+    "d": [
+     "índice de 147,2 a 148,5",
+     "índice de 148,5 a 141,0",
+     "índice de 141,0 a 146,4"
+    ],
+    "nota": "Es el total de la economía. Como la población también crece, un aumento chico puede significar menos producción por persona.",
+    "fu": "INDEC, EMAE sin estacionalidad."
+   },
+   {
+    "id": "des",
+    "c": "Desocupación",
+    "t": "Cuánto cambió la desocupación",
+    "v": [
+     -1.3,
+     3.8,
+     -4.0
+    ],
+    "s": [
+     "−1,3 pp",
+     "+3,8 pp",
+     "−4,0 pp"
+    ],
+    "d": [
+     "de 7,2% a 5,9%",
+     "de 5,9% a 9,7%",
+     "de 9,7% a 5,7%"
+    ],
+    "nota": "No mide la informalidad: quien hace changas cuenta como ocupado.",
+    "fu": "INDEC, Encuesta permanente de hogares."
+   },
+   {
+    "id": "pob",
+    "c": "Pobreza",
+    "t": "Cuánto cambió la pobreza",
+    "v": [
+     null,
+     5.1,
+     4.7
+    ],
+    "s": [
+     "",
+     "+5,1 pp",
+     "+4,7 pp"
+    ],
+    "d": [
+     "el INDEC no la publicaba",
+     "de 30,3% a 35,4%, desde fines de 2016",
+     "de 35,4% a 40,1%; máximo 42,0%"
+    ],
+    "nota": "Se publica por semestre. El máximo del período actual fue 52,9%, en el 1.er semestre de 2024.",
+    "fu": "INDEC, Encuesta permanente de hogares."
+   },
+   {
+    "id": "sal",
+    "c": "Sueldo real",
+    "t": "Cuánto cambió el poder de compra del sueldo en blanco",
+    "v": [
+     null,
+     -17.1,
+     -4.7
+    ],
+    "s": [
+     "",
+     "−17,1%",
+     "−4,7%"
+    ],
+    "d": [
+     "la serie empieza en octubre de 2015",
+     "descontada la inflación",
+     "descontada la inflación"
+    ],
+    "nota": "Es un promedio de los sueldos registrados. No incluye a quienes trabajan de manera informal.",
+    "fu": "INDEC, Índice de salarios e IPC."
+   }
+  ]
+ }
+}

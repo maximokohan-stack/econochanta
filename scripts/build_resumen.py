@@ -1,13 +1,12 @@
-"""Arma data/resumen.json: las series de la web ya recortadas, para que abra con un solo pedido.
+"""Arma data/resumen.json: las series historicas que despues usa build_indicadores.py.
 
-Lee el catalogo de series.js (CAT) y baja cada serie de su fuente (ArgentinaDatos, datos.gob.ar y
+Lee scripts/catalogo.json y baja cada serie de su fuente (ArgentinaDatos, datos.gob.ar y
 BCRA). Las diarias se guardan con sus ultimos ~3 años y las mensuales con hasta 10 años, que es lo
-que usan el Inicio y las secciones. La web igual completa en vivo lo que cambia durante el dia.
+que usan los graficos. La web no lee este archivo: lee data/indicadores.json.
 No usa claves ni tokens.
 """
 import json
 import os
-import re
 import ssl
 import subprocess
 import sys
@@ -24,12 +23,8 @@ MAX_PUNTOS = 1300
 
 
 def catalogo():
-    txt = open(os.path.join(RAIZ, "series.js"), encoding="utf-8").read()
-    cat = {}
-    patron = re.compile(r'^\s{4}(\w+): \{ src: "(ad|adc|dg|bcra)", (?:path|id): ("[^"]*"|\d+)(?:, mult: ([\d.]+))?', re.M)
-    for m in patron.finditer(txt):
-        cat[m.group(1)] = {"src": m.group(2), "ref": m.group(3).strip('"'), "mult": float(m.group(4) or 1)}
-    return cat
+    with open(os.path.join(RAIZ, "scripts", "catalogo.json"), encoding="utf-8") as fh:
+        return json.load(fh)
 
 
 def get(url, timeout=60):

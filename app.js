@@ -1,1200 +1,406 @@
+/*
+ * Econochanta: navegación, datos en vivo y armado de cada pantalla.
+ *
+ *  - Los datos vienen armados en data/indicadores.json (scripts/build_indicadores.py, cada hora) y acá se
+ *    pisan con las cotizaciones del momento: DolarAPI (dólares) y data912 (acciones y bonos, con demora).
+ *  - La plantilla está en index.html y la pinta motor.js. Cada pantalla es una función que devuelve sus valores.
+ *  - Si una fuente falla, queda el último dato real con su fecha. Nunca se completa con un valor inventado.
+ */
 (function () {
-  "use strict";
+"use strict";
 
-  var KEY_PERFIL = "econochanta:v1:perfil";
-  var KEY_ALERTAS = "econochanta:v1:alertas";
-  var KEY_TEMA = "econochanta:v1:tema";
-  var KEY_PLATA = "econochanta:v1:plata";
-  var KEY_PERFIL_PROPIO = "econochanta:v1:perfil-propio";
+const KEY_TEMA = "econochanta:v1:tema";
+const CADA_MS = 5 * 60 * 1000;
+const MES3 = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+const MESL = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
-  /* ---------- utilidades ---------- */
+// direcciones: #indicadores/<dato o vista>. Las viejas (de versiones anteriores y accesos directos) siguen andando.
+const VISTAS = { movimientos: "mov", mandatos: "man", tabla: "tab" };
+const TEMAS_VIEJOS = { dolares: "oficial", inflacion: "infM", tasas: "tasaDep", estado: "primario", actividad: "emae", bcra: "reservas", mercados: "riesgo", argentina: "", recientes: "movimientos", mandatos: "mandatos", tabla: "tabla", tablero: "" };
+const PAGINAS_VIEJAS = { metodologia: "fuentes", glosario: "fuentes" };
+// nombres de datos que cambiaron: los usan las notas de Análisis, el glosario y los enlaces viejos
+const ID_NUEVO = { transporte: "rTrans", salud: "rSalud", educacion: "rEduc", prendas: "rRopa", equipamiento: "rEqui", comunicaciones: "rComu", bebidas: "rBeb", tcMay: "mayorista", circ: "circ", tasaPases: "pases", tasaBaibar: "baibar", tasaAdelantos: "adel", depCC: "dCta", depCA: "dAho", depPlazo: "dPlazo", credAdelantos: "cAde", credDocumentos: "cDoc", credHipotecarios: "cHip", credPrendarios: "cPre", salarios: "sueldo", salNoReg: "salInf", resPrim: "primario", resFin: "financiero", intereses: "gInt", iva: "iIva", ganancias: "iGan", aportes: "iAport", derExp: "iRet", debCred: "iCheq", bienesPers: "iBp", jubil: "gJub", pami: "gPam", asig: "gAsi", pensNC: "gPnc", salEstado: "gSal", recaudIA: "recaud", bpCC: "cc", bpCF: "bpF", bpBienes: "bpB", bpServicios: "bpS" };
+const GLOSA_NO = ["salarios", "salNoReg", "salPriv", "salPub", "pbi", "recaud"]; // el dato de ahora se calcula distinto que el que explica el glosario
+const CINTA = [["riesgo", "Riesgo país"], ["oficial", "Dólar oficial"], ["blue", "Dólar blue"], ["mep", "Dólar MEP"], ["ccl", "Dólar CCL"], ["tarjeta", "Dólar tarjeta"], ["cripto", "Dólar cripto"], ["brecha", "Brecha"], ["reservas", "Reservas"], ["compras", "Compras del día"], ["badlar", "BADLAR"], ["tasaDep", "Plazo fijo"], ["uva", "UVA"]];
+const EMPRESA = { GGAL: "Galicia", YPFD: "YPF", PAMP: "Pampa", BMA: "Macro", TXAR: "Ternium", ALUA: "Aluar", CEPU: "Central Puerto", TGSU2: "TGS", BBAR: "Francés", LOMA: "Loma Negra", TGNO4: "TGN", SUPV: "Supervielle", TECO2: "Telecom", EDN: "Edenor", TRAN: "Transener", CRES: "Cresud", COME: "Comercial del Plata", VALO: "Grupo Valores", BYMA: "BYMA", METR: "Metrogas", IRSA: "IRSA", MIRG: "Mirgor", AGRO: "Agrometal", CVH: "Cablevisión Holding", BHIP: "Banco Hipotecario", ECOG: "Ecogas", MOLI: "Molinos", LEDE: "Ledesma", HARG: "Holcim", TS: "Tenaris" };
 
-  function $(id) { return document.getElementById(id); }
-  function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
-  function num(v) { var n = Number(v); return isFinite(n) ? n : 0; }
-  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+const nb = (t) => t.replace(/\$ /g, "$\u00a0").replace(/ bill\./g, "\u00a0bill.").replace(/ pp/g, "\u00a0pp").replace(/ pb"/g, '\u00a0pb"'); // el número no se corta de su unidad
+const bsas = (t) => new Date(t - 3 * 3600000).toISOString(); // fecha y hora de Buenos Aires (UTC-3)
+const diaMes = (f) => Number(f.slice(8, 10)) + " " + MES3[Number(f.slice(5, 7)) - 1];
+const pedir = (url, ms) => { const c = new AbortController(); const t = setTimeout(() => c.abort(), ms || 15000); return fetch(url, { signal: c.signal }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); }).finally(() => clearTimeout(t)); };
 
-  function load(key, fallback) {
-    var base = clone(fallback);
-    try {
-      var raw = localStorage.getItem(key);
-      if (!raw) return base;
-      var saved = JSON.parse(raw);
-      Object.keys(base).forEach(function (k) {
-        if (base[k] !== null && typeof base[k] === "object") {
-          if (saved[k] && typeof saved[k] === "object") {
-            Object.keys(base[k]).forEach(function (kk) {
-              if (typeof saved[k][kk] === typeof base[k][kk]) base[k][kk] = saved[k][kk];
-            });
-          }
-        } else if (typeof saved[k] === typeof base[k]) {
-          base[k] = saved[k];
-        }
-      });
-    } catch (e) { /* sin storage: se usa el ejemplo */ }
-    return base;
+class App {
+  constructor() {
+    this.state = {}; this.scrolls = {};
+    this.pintar = window.Motor(document.getElementById("vista"), document.getElementById("app"));
   }
-
-  function save(key, value) {
-    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* ignorar */ }
-  }
-
-  var f0 = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 0 });
-  function ars(n) { return "$ " + f0.format(Math.round(n)); }
-  function pct(n, d) {
-    var dec = d === undefined ? 2 : d;
-    var s = n.toLocaleString("es-AR", { minimumFractionDigits: dec, maximumFractionDigits: dec });
-    return (n > 0 ? "+" : "") + s + "%";
-  }
-  function pctPlain(n, d) {
-    var dec = d === undefined ? 1 : d;
-    return n.toLocaleString("es-AR", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + "%";
-  }
-  function el(tag, cls, text) {
-    var e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text !== undefined) e.textContent = text;
-    return e;
-  }
-  function hace(iso) {
-    var min = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
-    if (min < 1) return "recién";
-    if (min < 60) return "hace " + min + " min";
-    var h = Math.round(min / 60);
-    if (h < 24) return "hace " + h + " h";
-    return "hace " + Math.round(h / 24) + " d";
-  }
-  function hora(iso) {
-    return new Date(iso).toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
-  }
-  function hay(v) { return v !== null && v !== undefined && isFinite(v); }
-  var NOMBRE_DATO = {
-    oficial: "la cotización del dólar oficial", mep: "la cotización del dólar MEP", ccl: "la cotización del dólar CCL", blue: "la cotización del dólar blue",
-    ayer: "las cotizaciones del día anterior", serie: "el histórico del dólar MEP", infM: "la inflación del mes", infIA: "la inflación de 12 meses",
-    tna: "la tasa de plazo fijo", reservas: "la variación de las reservas"
-  };
-  // qué datos de la lista no están disponibles ahora
-  function faltantes(lista) {
-    var d = M.dolar || {};
-    var chk = {
-      oficial: hay(d.oficial), mep: hay(d.mep), ccl: hay(d.ccl), blue: hay(d.blue),
-      ayer: !!(d.ayer && hay(d.ayer.mep) && hay(d.ayer.oficial)), serie: !!(M.serieMep30d && M.serieMep30d.length >= 10),
-      infM: hay(M.inflacionMensual), infIA: hay(M.inflacionInteranual), tna: hay(M.tnaPlazoFijo), reservas: hay(M.reservasVar30d)
-    };
-    return lista.filter(function (k) { return !chk[k]; }).map(function (k) { return NOMBRE_DATO[k]; });
-  }
-  function listaY(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1]; }
-  // "dato de septiembre 2026" o "consultado 13:05", según la pieza
-  function estadoPieza(nombre) {
-    var mt = M.meta && M.meta[nombre];
-    if (!mt) return { estado: "cargando", txt: "Cargando…" };
-    if (mt.estado === "falta") return { estado: "falta", txt: "Sin dato: no se pudo consultar " + (mt.fuente || "la fuente") + "." };
-    var per = mt.periodo && /^\d{4}-\d{2}-\d{2}$/.test(mt.periodo) ? mt.periodo : null;
-    var mensual = nombre === "inflacion" || nombre === "ipc";
-    var cuando = per ? (mensual ? "Dato de " : "Dato del ") + new Date(per + "T12:00:00").toLocaleDateString("es-AR", mensual ? { month: "long", year: "numeric" } : { day: "numeric", month: "long", year: "numeric" }) : null;
-    var consulta = mt.consultado ? "consultado a las " + hora(mt.consultado) : "";
-    var base = [cuando, consulta].filter(Boolean).join(" · ");
-    if (mt.estado === "previo") return { estado: "previo", txt: "Último dato disponible (" + base + "); la última consulta falló · Fuente: " + mt.fuente + "." };
-    return { estado: "ok", txt: base.charAt(0).toUpperCase() + base.slice(1) + " · Fuente: " + mt.fuente + "." };
-  }
-  function urlSegura(u) {
-    return typeof u === "string" && /^https?:\/\//i.test(u) ? u : null;
-  }
-
-  /* ---------- estado ---------- */
-
-  // los datos de mercado arrancan vacíos: nunca se muestra un valor de ejemplo como si fuera real
-  var M = window.EconoAPI ? window.EconoAPI.vacio() : { dolar: {}, meta: {} };
-  var perfil = load(KEY_PERFIL, window.ECONO_PERFIL_DEFAULT);
-  // el perfil precargado es un ejemplo; pasa a ser "tuyo" recién cuando lo editás o traés tus datos
-  var perfilPropio = false;
-  try {
-    var marca = localStorage.getItem(KEY_PERFIL_PROPIO);
-    if (marca !== null) perfilPropio = marca === "1";
-    else if (localStorage.getItem(KEY_PERFIL)) perfilPropio = JSON.stringify(perfil) !== JSON.stringify(window.ECONO_PERFIL_DEFAULT);
-  } catch (e) { /* sin storage */ }
-  function marcarPropio(v) { perfilPropio = v; try { localStorage.setItem(KEY_PERFIL_PROPIO, v ? "1" : "0"); } catch (e) { /* ignorar */ } }
-  var alertas = load(KEY_ALERTAS, window.ECONO_ALERTAS_DEFAULT);
-  var plata = null;
-  try { plata = JSON.parse(localStorage.getItem(KEY_PLATA) || "null"); } catch (e) { plata = null; }
-  var filtro = { tema: "todos", medio: "todos" };
-  var cargando = false;
-
-  /* ---------- modelo ---------- */
-
-  function serie() {
-    var s = M.serieMep30d;
-    if (!s || s.length < 2) return null;
-    var min = Math.min.apply(null, s);
-    var max = Math.max.apply(null, s);
-    return { rango: (max - min) / min * 100, var30: (s[s.length - 1] / s[0] - 1) * 100 };
-  }
-
-  var MAPA_IPC = {
-    "Transporte": "transporte", "Hogar": "equipamiento", "Salud": "salud",
-    "Ocio": "recreacion", "Compras": "prendas", "Educación": "educacion"
-  };
-
-  function inflacionPersonal() {
-    if (!plata || !plata.gastoPorCat || !M.ipc || !M.ipc.general) return null;
-    var gen = M.ipc.general.mom;
-    var total = 0, suma = 0, cubierto = 0, filas = [];
-    Object.keys(plata.gastoPorCat).forEach(function (c) {
-      if (c === "Deudas") return;
-      var monto = plata.gastoPorCat[c];
-      if (!(monto > 0)) return;
-      var key = MAPA_IPC[c];
-      var dato = key && M.ipc[key] ? M.ipc[key].mom : null;
-      var v = dato !== null ? dato : gen;
-      total += monto; suma += monto * v;
-      if (dato !== null) cubierto += monto;
-      filas.push({ cat: c, monto: monto, v: v, propio: dato !== null });
-    });
-    if (total <= 0) return null;
-    filas.forEach(function (f) { f.share = f.monto / total * 100; });
-    filas.sort(function (a, b) { return b.share - a.share; });
-    var pers = suma / total;
-    return {
-      personal: pers, general: gen,
-      ratio: gen > 0 ? clamp(pers / gen, 0.5, 2) : 1,
-      cobertura: cubierto / total * 100, filas: filas, fecha: M.ipc.general.fecha
-    };
-  }
-
-  function exposicion(p) {
-    var mep = hay(M.dolar && M.dolar.mep) ? M.dolar.mep : 0;
-    var ingreso = num(p.ingreso), ahARS = num(p.ahorroARS), ahUSD = num(p.ahorroUSD);
-    var alq = num(p.alquiler), gUSD = num(p.gastoUSD);
-    var pesosIngreso = ingreso * 3;
-    var usdEnPesos = ahUSD * mep;
-    var total = pesosIngreso + ahARS + usdEnPesos;
-    var base = total > 0 ? total : 1;
-    return {
-      total: total,
-      wIngreso: pesosIngreso / base,
-      wAhorroARS: ahARS / base,
-      wUSD: usdEnPesos / base,
-      idx: ingreso > 0 ? clamp(alq / ingreso, 0, 1) : 0,
-      viaje: ingreso > 0 ? clamp(gUSD * mep / ingreso, 0, 1) : 0,
-      sinMep: !mep
-    };
-  }
-
-  function factores(p) {
-    var e = exposicion(p);
-    var s = serie();
-    var ip = inflacionPersonal();
-    var infl = M.inflacionMensual * (ip ? ip.ratio : 1);
-    var brechaCcl = (M.dolar.ccl / M.dolar.oficial - 1) * 100;
-    var tasaReal = M.tnaPlazoFijo / 12 - infl;
-
-    var lista = [
-      {
-        id: "inflacion", nombre: ip ? "Tu inflación del mes" : "Inflación del mes", valor: pctPlain(infl, 1),
-        score: clamp(100 - (infl - 0.5) / 5 * 100, 0, 100),
-        peso: 1 + 2 * (e.wIngreso + e.wAhorroARS) + 2 * e.idx
-      },
-      {
-        id: "tasaReal", nombre: "Plazo fijo contra precios", valor: pct(tasaReal, 1) + " por mes",
-        score: clamp((tasaReal + 3) / 4 * 100, 0, 100),
-        peso: 1 + 3 * e.wAhorroARS
-      },
-      {
-        id: "brecha", nombre: "Brecha CCL", valor: pctPlain(brechaCcl, 1),
-        score: clamp(100 - brechaCcl / 20 * 100, 0, 100),
-        peso: 1 + 2 * e.wUSD + 2 * e.viaje
-      },
-      {
-        id: "volatilidad", nombre: "Movimiento del dólar, 30 días", valor: pctPlain(s.rango, 1),
-        score: clamp(100 - s.rango / 15 * 100, 0, 100),
-        peso: 1 + 1.5 * e.wUSD + 1.5 * e.viaje
-      },
-      {
-        id: "reservas", nombre: "Reservas, 30 días", valor: pct(M.reservasVar30d, 1),
-        score: clamp((M.reservasVar30d + 10) / 15 * 100, 0, 100),
-        peso: 1
-      }
-    ];
-
-    var sumaPesos = lista.reduce(function (a, f) { return a + f.peso; }, 0);
-    var score = lista.reduce(function (a, f) { return a + f.peso * f.score; }, 0) / sumaPesos;
-    lista.forEach(function (f) { f.pesoPct = f.peso / sumaPesos * 100; });
-
-    return { lista: lista, score: Math.round(score), e: e, s: s, infl: infl, brechaCcl: brechaCcl, tasaReal: tasaReal, ip: ip };
-  }
-
-  function mood(score) {
-    if (score >= 70) return { id: "tranquilo", texto: "tranquilo" };
-    if (score >= 50) return { id: "atento", texto: "atento" };
-    if (score >= 30) return { id: "turbulento", texto: "turbulento" };
-    return { id: "critico", texto: "crítico" };
-  }
-
-  function tono(score) {
-    if (score >= 65) return { t: "ok", texto: "Bien" };
-    if (score >= 40) return { t: "warn", texto: "Ojo" };
-    return { t: "bad", texto: "Mal" };
-  }
-
-  function variaciones(r) {
-    var e = r.e;
-    var infD = r.infl / 30;
-    var plazoD = M.tnaPlazoFijo / 365;
-    var dMep = (M.dolar.mep / M.dolar.ayer.mep - 1) * 100;
-    var dia = e.wIngreso * (-infD) + e.wAhorroARS * (plazoD - infD) + e.wUSD * (dMep - infD);
-    var mes = e.wIngreso * (-r.infl) + e.wAhorroARS * (M.tnaPlazoFijo / 12 - r.infl) + e.wUSD * (r.s.var30 - r.infl);
-    return { dia: dia, mes: mes, pesos: mes / 100 * e.total };
-  }
-
-  function mensajeDelDia(r) {
-    var peor = r.lista.slice().sort(function (a, b) {
-      return b.peso * (100 - b.score) - a.peso * (100 - a.score);
-    })[0];
-    switch (peor.id) {
-      case "inflacion":
-        return "Lo que más te pega es la inflación del mes: " + pctPlain(r.infl, 1) + (r.ip ? " según lo que gastás vos" : "") + ". Tu sueldo y tus ahorros en pesos tienen que rendir al menos eso para no perder.";
-      case "tasaReal":
-        return r.tasaReal < 0
-          ? "Tu plazo fijo pierde " + pctPlain(Math.abs(r.tasaReal), 1) + " por mes contra los precios. Mirá la calculadora antes de renovar."
-          : "Tu plazo fijo le gana a la inflación por poco: " + pctPlain(r.tasaReal, 1) + " por mes. No es para festejar.";
-      case "brecha":
-        return "La brecha CCL está en " + pctPlain(r.brechaCcl, 1) + ". Si vas a comprar o vender dólares, fijate qué cotización te aplican.";
-      case "volatilidad":
-        return "El dólar se movió " + pctPlain(r.s.rango, 1) + " entre su mínimo y su máximo de los últimos 30 días. Evitá decidir apurado.";
-      default:
-        return "Las reservas " + (M.reservasVar30d < 0 ? "cayeron " : "subieron ") + pctPlain(Math.abs(M.reservasVar30d), 1) + " en 30 días. Es la señal más débil del día y no te toca de forma directa, pero conviene saberlo.";
-    }
-  }
-
-  /* ---------- Inicio: tapa de noticias ---------- */
-
-  var TEMAS_FALLBACK = [
-    { id: "dolar", label: "Dólar" }, { id: "inflacion", label: "Inflación y precios" },
-    { id: "mercados", label: "Mercados" }, { id: "actividad", label: "Actividad y empleo" },
-    { id: "politica", label: "Política económica" }, { id: "empresas", label: "Empresas" },
-    { id: "otros", label: "Otros" }
-  ];
-
-  function temasDe(n) { return (n && n.temas) || TEMAS_FALLBACK; }
-  function labelTema(n, id) {
-    var t = temasDe(n).filter(function (x) { return x.id === id; })[0];
-    return t ? t.label : "Otros";
-  }
-
-  function chip(texto, activo, onClick) {
-    var b = el("button", "chip", texto);
-    b.type = "button";
-    b.setAttribute("aria-pressed", activo ? "true" : "false");
-    b.addEventListener("click", onClick);
-    return b;
-  }
-
-  function itemNoticia(it, n, mostrarTema) {
-    var li = el("li");
-    var url = urlSegura(it.url);
-    var a = el(url ? "a" : "span", "news");
-    if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
-    var meta = el("span", "news__meta");
-    meta.appendChild(el("span", "news__medio", String(it.medio || "")));
-    meta.appendChild(el("span", "news__time", it.fecha ? hace(it.fecha) : ""));
-    if (mostrarTema) {
-      var p = el("span", "pill pill--tema", labelTema(n, it.tema));
-      meta.appendChild(p);
-    }
-    a.appendChild(meta);
-    a.appendChild(el("span", "news__title", String(it.titulo || "")));
-    li.appendChild(a);
-    return li;
-  }
-
-  function renderNoticias() {
-    var cont = $("noticias");
-    var nota = $("noticias-nota");
-    var chipsT = $("chips-tema"), chipsM = $("chips-medio");
-    cont.textContent = ""; chipsT.textContent = ""; chipsM.textContent = "";
-    var n = M.noticias;
-
-    if (!n || !n.items || !n.items.length) {
-      var vacio = el("div", "card empty");
-      vacio.appendChild(el("p", "empty__title", "No hay titulares todavía"));
-      vacio.appendChild(el("p", "empty__text", "Las noticias se generan con scripts/fetch_news.py y se guardan en news.json. Corré el script o revisá tu conexión y tocá Actualizar."));
-      cont.appendChild(vacio);
-      nota.textContent = "";
-      return;
-    }
-
-    var items = n.items;
-    var conteoTema = {}, conteoMedio = {};
-    items.forEach(function (it) {
-      conteoTema[it.tema] = (conteoTema[it.tema] || 0) + 1;
-      conteoMedio[it.medio] = (conteoMedio[it.medio] || 0) + 1;
-    });
-
-    chipsT.appendChild(chip("Todas (" + items.length + ")", filtro.tema === "todos", function () { filtro.tema = "todos"; renderNoticias(); }));
-    temasDe(n).forEach(function (t) {
-      if (!conteoTema[t.id]) return;
-      chipsT.appendChild(chip(t.label + " (" + conteoTema[t.id] + ")", filtro.tema === t.id, function () { filtro.tema = t.id; renderNoticias(); }));
-    });
-    chipsM.appendChild(chip("Todos los medios", filtro.medio === "todos", function () { filtro.medio = "todos"; renderNoticias(); }));
-    Object.keys(conteoMedio).forEach(function (m) {
-      chipsM.appendChild(chip(m, filtro.medio === m, function () { filtro.medio = m; renderNoticias(); }));
-    });
-
-    var filtrados = items.filter(function (it) {
-      return (filtro.tema === "todos" || it.tema === filtro.tema) && (filtro.medio === "todos" || it.medio === filtro.medio);
-    });
-    $("noticias-estado").textContent = "Mostrando " + filtrados.length + " titulares";
-
-    function seccion(titulo, lista, verMas) {
-      var sec = el("section", "card news-sec");
-      var h = el("h2", "label", titulo);
-      sec.appendChild(h);
-      var ul = el("ul", "news-list");
-      lista.forEach(function (it) { ul.appendChild(itemNoticia(it, n, true)); });
-      sec.appendChild(ul);
-      if (verMas) sec.appendChild(verMas);
-      return sec;
-    }
-
-    if (!filtrados.length) {
-      var v = el("div", "card empty");
-      v.appendChild(el("p", "empty__title", "Sin resultados"));
-      v.appendChild(el("p", "empty__text", "No hay titulares con ese filtro en las últimas " + (n.ventanaHoras || 48) + " horas."));
-      cont.appendChild(v);
-    } else if (filtro.tema === "todos" && filtro.medio === "todos") {
-      var ultimas = filtrados.slice(0, 8);
-      cont.appendChild(seccion("Lo último", ultimas, null));
-      var usados = {};
-      ultimas.forEach(function (it) { usados[it.url] = true; });
-      temasDe(n).forEach(function (t) {
-        var resto = filtrados.filter(function (it) { return it.tema === t.id && !usados[it.url]; });
-        if (!resto.length) return;
-        var btn = null;
-        if (resto.length > 4) {
-          btn = el("button", "link link--btn", "Ver las " + resto.length + " de " + t.label);
-          btn.type = "button";
-          btn.addEventListener("click", function () { filtro.tema = t.id; renderNoticias(); window.scrollTo(0, 0); });
-        }
-        cont.appendChild(seccion(t.label, resto.slice(0, 4), btn));
-      });
-    } else {
-      var titulo = (filtro.tema === "todos" ? "Todos los temas" : labelTema(n, filtro.tema)) + (filtro.medio === "todos" ? "" : " en " + filtro.medio);
-      cont.appendChild(seccion(titulo + " (" + filtrados.length + ")", filtrados.slice(0, 60), null));
-    }
-
-    var okMedios = (n.fuentes || []).filter(function (f) { return f.ok; }).map(function (f) { return f.medio; });
-    nota.textContent = "Titulares de " + okMedios.join(", ") + ". Se abren en el sitio de cada medio. Ventana de " + (n.ventanaHoras || 48) +
-      " horas, con temas asignados por palabras del título. Actualizado " + (n.actualizado ? hace(n.actualizado) : "sin dato") + ".";
-  }
-
-  function renderInicio() {
-    renderNoticias();
-  }
-
-  /* ---------- estado de datos ---------- */
-
-  var ETIQUETAS = {
-    dolar: "cotizaciones", historia: "histórico del dólar", inflacion: "inflación",
-    plazoFijo: "plazo fijo", reservas: "reservas", ipc: "inflación por rubro", noticias: "noticias"
-  };
-
-  function renderEstado() {
-    var banner = $("banner");
-    var stamp = $("actualizado");
-    var meta = M.meta || {};
-    var claves = Object.keys(ETIQUETAS);
-    var faltan = claves.filter(function (k) { return meta[k] && meta[k].estado === "falta"; });
-    var previos = claves.filter(function (k) { return meta[k] && meta[k].estado === "previo"; });
-    if (!M.actualizadoEn) stamp.textContent = "Cargando datos…";
-    else stamp.textContent = "Consultado a las " + hora(M.actualizadoEn) + (faltan.length || previos.length ? " · con datos incompletos" : "");
-
-    var partes = [];
-    if (faltan.length) partes.push("Sin dato de " + faltan.map(function (k) { return ETIQUETAS[k]; }).join(", ") + ": esas partes quedan vacías, sin valores inventados.");
-    if (previos.length) partes.push("De " + previos.map(function (k) { return ETIQUETAS[k]; }).join(", ") + " se muestra el último dato que se pudo traer.");
-    if (partes.length) { banner.hidden = false; banner.textContent = partes.join(" "); }
-    else banner.hidden = true;
-  }
-
-  /* ---------- Tu plata ---------- */
-
-  function renderAvisoEjemplo() {
-    var box = $("plata-aviso");
-    if (!box) return;
-    box.textContent = "";
-    var p = el("p", "aviso__txt");
-    if (perfilPropio) {
-      p.appendChild(el("strong", "", "Con tus datos. "));
-      p.appendChild(document.createTextNode("Se guardan solo en este dispositivo."));
-      box.dataset.modo = "propio";
-      box.appendChild(p);
-      var ed = el("a", "btn btn--ghost btn--sm", "Editar mis datos"); ed.href = "#perfil";
-      box.appendChild(ed);
-      return;
-    }
-    box.dataset.modo = "ejemplo";
-    p.appendChild(el("strong", "", "Estás viendo un ejemplo, no tus datos. "));
-    p.appendChild(document.createTextNode("Es una persona inventada que cobra " + ars(perfil.ingreso) + ", tiene " + ars(perfil.ahorroARS) + " y USD " + f0.format(perfil.ahorroUSD) +
-      " ahorrados y paga " + ars(perfil.alquiler) + " de alquiler. Los datos de mercado sí son reales."));
-    box.appendChild(p);
-    var acc = el("div", "aviso__acc");
-    var mios = el("a", "btn btn--sm", "Usar mis datos"); mios.href = "#perfil";
-    acc.appendChild(mios);
-    acc.appendChild(el("span", "hint", "Se guardan solo en este dispositivo."));
-    box.appendChild(acc);
-  }
-
-  function renderPlataSinDatos(falta) {
-    $("hero-num").textContent = "—";
-    $("hero-num").dataset.signo = "";
-    $("plata-sub").textContent = "Ahora no lo podemos calcular: falta " + listaY(falta) + ". No usamos valores inventados en su lugar; probá actualizar en un rato.";
-    $("hero-dia").textContent = "—";
-    $("hero-mes").textContent = "—";
-    $("mensaje").textContent = "Sin todos los datos del día no damos una lectura personal.";
-    $("score").textContent = "—";
-    $("mood").textContent = "sin datos";
-    var g = $("gauge-valor");
-    g.dataset.mood = "";
-    g.style.strokeDashoffset = "100";
-    $("gauge-svg").setAttribute("aria-label", "Termómetro personal sin datos suficientes");
-    var ul = $("factores");
-    ul.textContent = "";
-    var li = el("li");
-    li.appendChild(el("span", "factors__note", "Falta " + listaY(falta) + "."));
-    ul.appendChild(li);
-  }
-
-  var NECESARIOS_PLATA = ["oficial", "mep", "ccl", "ayer", "serie", "infM", "tna", "reservas"];
-
-  function renderMiPlata() {
-    renderAvisoEjemplo();
-    var falta = faltantes(NECESARIOS_PLATA);
-    if (falta.length) {
-      renderPlataSinDatos(falta);
-      renderPersonal(inflacionPersonal());
-      renderCotizaciones();
-      renderAlertasHoy();
-      return;
-    }
-    var r = factores(perfil);
-    var v = variaciones(r);
-    var m = mood(r.score);
-
-    var heroNum = $("hero-num");
-    heroNum.textContent = pct(v.mes, 2);
-    heroNum.dataset.signo = v.mes < 0 ? "neg" : v.mes > 0 ? "pos" : "";
-    $("plata-sub").textContent = v.mes < 0
-      ? "En 30 días, tu plata perdió contra los precios."
-      : "En 30 días, tu plata le ganó a los precios.";
-    $("hero-dia").textContent = pct(v.dia, 2);
-    $("hero-mes").textContent = (v.pesos < 0 ? "-" : "+") + ars(Math.abs(v.pesos));
-
-    $("mensaje").textContent = mensajeDelDia(r);
-
-    $("score").textContent = String(r.score);
-    $("mood").textContent = m.texto;
-    var g = $("gauge-valor");
-    g.dataset.mood = m.id;
-    g.style.strokeDashoffset = String(100 - r.score);
-    $("gauge-svg").setAttribute("aria-label", "Termómetro personal: " + r.score + " de 100, " + m.texto);
-
-    var ul = $("factores");
-    ul.textContent = "";
-    r.lista.forEach(function (f) {
-      var t = tono(f.score);
-      var li = el("li");
-      var name = el("span", "factors__name", f.nombre);
-      var pill = el("span", "pill", t.texto);
-      pill.dataset.t = t.t;
-      name.appendChild(pill);
-      li.appendChild(name);
-      li.appendChild(el("span", "factors__val", f.valor));
-      li.appendChild(el("span", "factors__note", "Pesa " + f.pesoPct.toFixed(0) + "% en tu caso."));
-      ul.appendChild(li);
-    });
-
-    renderPersonal(r.ip);
-    renderCotizaciones();
-    renderAlertasHoy();
-  }
-
-  function renderPersonal(ip) {
-    var box = $("personal-cuerpo");
-    box.textContent = "";
-    if (!ip) {
-      box.appendChild(el("p", "note__text", plata
-        ? "Todavía no hay índices por rubro para calcularla. Probá actualizar."
-        : "Traé tus gastos desde Plata y te mostramos cuánto subió el costo de vida de tus gastos, no el promedio del país."));
-      var a = el("a", "link", "Traer datos de Plata");
-      a.href = "#perfil";
-      box.appendChild(a);
-      return;
-    }
-    var dif = ip.personal - ip.general;
-    box.appendChild(el("p", "hero__num hero__num--sm", pctPlain(ip.personal, 2)));
-    box.appendChild(el("p", "hero__sub", (dif >= 0 ? "Por encima" : "Por debajo") + " del " + pctPlain(ip.general, 2) +
-      " general de " + new Date(ip.fecha + "T12:00:00").toLocaleDateString("es-AR", { month: "long", year: "numeric" }) + "."));
-
-    var ul = el("ul", "factors");
-    ip.filas.slice(0, 6).forEach(function (f) {
-      var li = el("li");
-      li.appendChild(el("span", "factors__name", f.cat));
-      li.appendChild(el("span", "factors__val", pctPlain(f.v, 1)));
-      li.appendChild(el("span", "factors__note", "Es el " + f.share.toFixed(0) + "% de tu gasto" + (f.propio ? "." : ", con la inflación general porque no hay índice del rubro.")));
-      ul.appendChild(li);
-    });
-    box.appendChild(ul);
-    box.appendChild(el("p", "hint", "El " + ip.cobertura.toFixed(0) + "% de tu gasto tiene índice propio del INDEC. Se usa para ajustar la inflación del mes en tu termómetro."));
-  }
-
-  function renderCotizaciones() {
-    var d = M.dolar || {};
-    function brecha(k) { return hay(d[k]) && hay(d.oficial) ? "Brecha " + pctPlain((d[k] / d.oficial - 1) * 100, 1) : "Sin dato"; }
-    var items = [
-      { k: "oficial", n: "Oficial", extra: hay(d.oficial) && d.ayer && hay(d.ayer.oficial) ? pct((d.oficial / d.ayer.oficial - 1) * 100, 2) + " hoy" : (hay(d.oficial) ? "" : "Sin dato") },
-      { k: "mep", n: "MEP", extra: brecha("mep") },
-      { k: "ccl", n: "CCL", extra: brecha("ccl") },
-      { k: "blue", n: "Blue", extra: brecha("blue") }
-    ];
-    var ul = $("cotizaciones");
-    ul.textContent = "";
-    items.forEach(function (it) {
-      var li = el("li");
-      li.appendChild(el("span", "quotes__name", it.n));
-      li.appendChild(el("span", "quotes__val", hay(d[it.k]) ? ars(d[it.k]) : "—"));
-      li.appendChild(el("span", "quotes__gap", it.extra));
-      ul.appendChild(li);
-    });
-
-    var est = $("cotizaciones-estado");
-    if (est) est.textContent = estadoPieza("dolar").txt;
-    var s = M.serieMep30d;
-    if (!s || s.length < 2) { $("spark").textContent = ""; return; }
-    var min = Math.min.apply(null, s), max = Math.max.apply(null, s);
-    var pts = s.map(function (y, i) {
-      var x = 4 + i / (s.length - 1) * 292;
-      var yy = 62 - (y - min) / (max - min || 1) * 54;
-      return x.toFixed(1) + "," + yy.toFixed(1);
-    }).join(" ");
-    var svg = $("spark");
-    svg.textContent = "";
-    var pl = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
-    pl.setAttribute("points", pts);
-    svg.appendChild(pl);
-  }
-
-  var NOMBRES_ALERTA = { mep: "MEP", ccl: "CCL", blue: "Blue" };
-  function brechaDe(k) { var d = M.dolar || {}; return hay(d[k]) && hay(d.oficial) ? (d[k] / d.oficial - 1) * 100 : null; }
-
-  function renderAlertasHoy() {
-    var ul = $("alertas-hoy");
-    ul.textContent = "";
-    var activas = Object.keys(alertas).filter(function (k) { return alertas[k].activa; });
-    if (!activas.length) {
-      var vacio = el("li");
-      vacio.appendChild(el("p", "alerts__body", "No tenés alertas activas. Prendé alguna en la pestaña Alertas."));
-      ul.appendChild(vacio);
-    } else {
-      activas.forEach(function (k) {
-        var b = brechaDe(k);
-        if (b === null) {
-          var sd = el("li");
-          sd.appendChild(el("p", "alerts__title", "Brecha " + NOMBRES_ALERTA[k] + ": sin dato"));
-          sd.appendChild(el("p", "alerts__body", "No se pudo traer la cotización. La alerta no se evalúa hasta que vuelva el dato."));
-          ul.appendChild(sd);
-          return;
-        }
-        var u = alertas[k].umbral;
-        var dispara = b >= u;
-        var li = el("li");
-        li.dataset.on = dispara ? "1" : "0";
-        li.appendChild(el("p", "alerts__title", "Brecha " + NOMBRES_ALERTA[k] + ": " + pctPlain(b, 1)));
-        li.appendChild(el("p", "alerts__body", dispara
-          ? "Superó tu umbral de " + pctPlain(u, 1) + "."
-          : "Tu umbral es " + pctPlain(u, 1) + ". Faltan " + (u - b).toFixed(1).replace(".", ",") + " puntos."));
-        ul.appendChild(li);
-      });
-    }
-    Object.keys(NOMBRES_ALERTA).forEach(function (k) {
-      var now = $("al-" + k + "-now");
-      if (now) now.textContent = brechaDe(k) === null ? "Hoy: sin dato" : "Hoy: " + pctPlain(brechaDe(k), 1) + " sobre el oficial";
-    });
-  }
-
-  /* ---------- Perfil ---------- */
-
-  var CAMPOS = { ingreso: "p-ingreso", ahorroARS: "p-ahorroARS", ahorroUSD: "p-ahorroUSD", alquiler: "p-alquiler", gastoUSD: "p-gastoUSD" };
-
-  function pintarPerfil() {
-    Object.keys(CAMPOS).forEach(function (k) { $(CAMPOS[k]).value = String(perfil[k]); });
-  }
-
-  function renderExposicion() {
-    var e = exposicion(perfil);
-    var filas = [
-      { n: "Sueldo (3 meses de referencia)", v: pctPlain(e.wIngreso * 100, 0), t: "De toda tu plata, lo que depende de cobrar en pesos." },
-      { n: "Ahorros en pesos", v: pctPlain(e.wAhorroARS * 100, 0), t: "Lo que sufre la inflación pero cobra tasa." },
-      { n: "Ahorros en dólares", v: pctPlain(e.wUSD * 100, 0), t: "Lo que se mueve con la cotización." },
-      { n: "Gastos que se indexan", v: pctPlain(e.idx * 100, 0), t: "Alquiler o cuota UVA contra tu sueldo." },
-      { n: "Gasto en dólares", v: pctPlain(e.viaje * 100, 0), t: "Lo que gastás en dólares contra tu sueldo." }
-    ];
-    if (e.sinMep) filas[2].t = "Sin la cotización del MEP no podemos pasar tus dólares a pesos: por ahora no se cuentan.";
-    var ul = $("exposicion");
-    ul.textContent = "";
-    filas.forEach(function (f) {
-      var li = el("li");
-      li.appendChild(el("span", "factors__name", f.n));
-      li.appendChild(el("span", "factors__val", f.v));
-      li.appendChild(el("span", "factors__note", f.t));
-      ul.appendChild(li);
-    });
-  }
-
-  function refrescarTodoSegunPerfil() {
-    renderExposicion();
-    renderInicio();
-    renderMiPlata();
-    var s = $("s-hoy");
-    if (!s.dataset.tocado) { s.value = perfilPropio && perfil.ingreso > 0 ? f0.format(perfil.ingreso) : ""; calcSueldo(); }
-  }
-
-  function resumirPlata(json) {
-    if (!json || !Array.isArray(json.tx)) throw new Error("No parece un backup de Plata (falta la lista de movimientos).");
-    var hoyMs = Date.now();
-    var corte = new Date(hoyMs - 90 * 86400000).toISOString().slice(0, 10);
-    var gasto = {}, ingresos = 0, n = 0, mesesConDatos = {};
-    json.tx.forEach(function (t) {
-      if (!t || typeof t.date !== "string" || t.date < corte) return;
-      var a = Number(t.amount);
-      if (!isFinite(a) || a <= 0) return;
-      mesesConDatos[t.date.slice(0, 7)] = true;
-      if (t.type === "ingreso") { ingresos += a; n++; }
-      else {
-        var c = typeof t.cat === "string" && t.cat.trim() ? t.cat.trim().slice(0, 40) : "Otros";
-        gasto[c] = (gasto[c] || 0) + a; n++;
-      }
-    });
-    if (!n) throw new Error("No hay movimientos en los últimos 90 días.");
-    var meses = clamp(Object.keys(mesesConDatos).length, 1, 3);
-    var porMes = {}, total = 0;
-    Object.keys(gasto).forEach(function (c) { porMes[c] = Math.round(gasto[c] / meses); total += porMes[c]; });
-    return {
-      importado: new Date().toISOString(), meses: Math.round(meses * 10) / 10, nMov: n,
-      gastoPorCat: porMes, gastoTotalMes: total, ingresoMes: Math.round(ingresos / meses)
-    };
-  }
-
-  function renderPlataEstado() {
-    var st = $("plata-estado");
-    var usar = $("plata-usar-sueldo"), quitar = $("plata-quitar");
-    if (!plata) {
-      st.textContent = "Todavía no importaste nada.";
-      usar.hidden = true; quitar.hidden = true;
-      return;
-    }
-    st.textContent = "Importado " + hace(plata.importado) + ": " + plata.nMov + " movimientos de " + plata.meses + " meses. Gastás " +
-      ars(plata.gastoTotalMes) + " por mes" + (plata.ingresoMes > 0 ? " y cobrás en promedio " + ars(plata.ingresoMes) : "") + ".";
-    usar.hidden = !(plata.ingresoMes > 0);
-    quitar.hidden = false;
-  }
-
-  function initPerfil() {
-    pintarPerfil();
-    renderExposicion();
-    renderPlataEstado();
-    $("form-perfil").addEventListener("submit", function (ev) { ev.preventDefault(); });
-    $("form-perfil").addEventListener("input", function (ev) {
-      var id = ev.target.id;
-      Object.keys(CAMPOS).forEach(function (k) {
-        if (CAMPOS[k] === id) perfil[k] = Math.max(0, num(ev.target.value));
-      });
-      save(KEY_PERFIL, perfil);
-      marcarPropio(true);
-      $("perfil-estado").textContent = "Guardado en este dispositivo. Desde ahora Tu plata usa tus datos.";
-      refrescarTodoSegunPerfil();
-    });
-    $("perfil-reset").addEventListener("click", function () {
-      perfil = clone(window.ECONO_PERFIL_DEFAULT);
-      save(KEY_PERFIL, perfil);
-      marcarPropio(false);
-      pintarPerfil();
-      refrescarTodoSegunPerfil();
-      $("perfil-estado").textContent = "Volviste al ejemplo. Tus datos se borraron de este dispositivo.";
-    });
-
-    $("plata-file").addEventListener("change", function (ev) {
-      var f = ev.target.files && ev.target.files[0];
-      if (!f) return;
-      var st = $("plata-estado");
-      if (f.size > 20 * 1024 * 1024) { st.textContent = "El archivo es demasiado grande para ser un backup de Plata."; return; }
-      var rd = new FileReader();
-      rd.onload = function () {
-        try {
-          plata = resumirPlata(JSON.parse(String(rd.result)));
-          save(KEY_PLATA, plata);
-          renderPlataEstado();
-          refrescarTodoSegunPerfil();
-        } catch (e) {
-          st.textContent = "No pude leer el archivo: " + (e && e.message ? e.message : "formato inválido") + ".";
-        }
-        ev.target.value = "";
-      };
-      rd.onerror = function () { st.textContent = "No pude abrir el archivo."; };
-      rd.readAsText(f);
-    });
-    $("plata-usar-sueldo").addEventListener("click", function () {
-      if (!plata || !(plata.ingresoMes > 0)) return;
-      perfil.ingreso = plata.ingresoMes;
-      save(KEY_PERFIL, perfil);
-      marcarPropio(true);
-      pintarPerfil();
-      refrescarTodoSegunPerfil();
-      $("perfil-estado").textContent = "Sueldo actualizado con el promedio de Plata.";
-    });
-    $("plata-quitar").addEventListener("click", function () {
-      plata = null;
-      try { localStorage.removeItem(KEY_PLATA); } catch (e) { /* ignorar */ }
-      renderPlataEstado();
-      refrescarTodoSegunPerfil();
-    });
-  }
-
-  /* ---------- Alertas ---------- */
-
-  function initAlertas() {
-    var ul = $("alertas-config");
-    ul.textContent = "";
-    Object.keys(NOMBRES_ALERTA).forEach(function (k) {
-      var li = el("li");
-      var head = el("div", "alert-config__head");
-      var left = el("div");
-      left.appendChild(el("p", "alert-config__name", "Brecha " + NOMBRES_ALERTA[k]));
-      var now = el("p", "alert-config__now", brechaDe(k) === null ? "Hoy: sin dato" : "Hoy: " + pctPlain(brechaDe(k), 1) + " sobre el oficial");
-      now.id = "al-" + k + "-now";
-      left.appendChild(now);
-      head.appendChild(left);
-
-      var sw = el("label", "switch");
-      var chk = document.createElement("input");
-      chk.type = "checkbox";
-      chk.checked = !!alertas[k].activa;
-      chk.id = "al-" + k + "-on";
-      sw.appendChild(chk);
-      sw.appendChild(el("span", "", "Activa"));
-      head.appendChild(sw);
-      li.appendChild(head);
-
-      var field = el("div", "field");
-      field.style.marginTop = "12px";
-      var lab = el("label", "", "Avisarme si la brecha llega a (%)");
-      lab.setAttribute("for", "al-" + k + "-u");
-      var inp = document.createElement("input");
-      inp.type = "number"; inp.id = "al-" + k + "-u"; inp.min = "0"; inp.step = "0.5";
-      inp.inputMode = "decimal";
-      inp.value = String(alertas[k].umbral);
-      field.appendChild(lab);
-      field.appendChild(inp);
-      li.appendChild(field);
-
-      chk.addEventListener("change", function () {
-        alertas[k].activa = chk.checked;
-        save(KEY_ALERTAS, alertas);
-        renderAlertasHoy();
-      });
-      inp.addEventListener("input", function () {
-        alertas[k].umbral = Math.max(0, num(inp.value));
-        save(KEY_ALERTAS, alertas);
-        renderAlertasHoy();
-      });
-      ul.appendChild(li);
-    });
-  }
-
-  /* ---------- calculadoras ---------- */
-
-  function fila(dt, dd) {
-    var d = el("div");
-    d.appendChild(el("dt", "", dt));
-    d.appendChild(el("dd", "", dd));
-    return d;
-  }
-
-  function calcPlazoFijo() {
-    var monto = Math.max(0, num($("pf-monto").value));
-    var tna = Math.max(0, num($("pf-tna").value));
-    var dias = Math.max(1, num($("pf-dias").value));
-    var sube = num($("pf-dolar").value);
-    var box = $("pf-resultado");
-    box.textContent = "";
-    if (monto <= 0) {
-      box.appendChild(el("p", "hint", "Ingresá un monto para ver la comparación."));
-      return;
-    }
-    var faltaPF = faltantes(["mep", "infM"]);
-    var vaciosPF = [];
-    if ($("pf-tna").value === "") vaciosPF.push("la tasa del plazo fijo");
-    if ($("pf-dolar").value === "") vaciosPF.push("cuánto suponés que sube el dólar");
-    if (faltaPF.length || vaciosPF.length) {
-      box.appendChild(el("p", "result__falta", "Todavía no hay resultado."));
-      if (vaciosPF.length) box.appendChild(el("p", "hint", "Completá " + listaY(vaciosPF) + "."));
-      if (faltaPF.length) box.appendChild(el("p", "hint", "Falta " + listaY(faltaPF) + ", que no pudimos traer. Sin ese dato la comparación no sería confiable, así que no la mostramos."));
-      return;
-    }
-    var ganPF = monto * tna / 100 * dias / 365;
-    var finalPF = monto + ganPF;
-    var mepFinal = M.dolar.mep * (1 + sube / 100 * dias / 30);
-    var finalUSD = monto / M.dolar.mep * mepFinal;
-    var rendPF = ganPF / monto * 100;
-    var rendUSD = (finalUSD / monto - 1) * 100;
-    var inf = M.inflacionMensual * dias / 30;
-    var realPF = ((1 + rendPF / 100) / (1 + inf / 100) - 1) * 100;
-    var realUSD = ((1 + rendUSD / 100) / (1 + inf / 100) - 1) * 100;
-    var dif = Math.abs(rendPF - rendUSD);
-
-    var verdict = rendPF >= rendUSD
-      ? "Con tu supuesto, el plazo fijo rinde " + dif.toFixed(1).replace(".", ",") + " puntos más que el dólar."
-      : "Con tu supuesto, el dólar rinde " + dif.toFixed(1).replace(".", ",") + " puntos más que el plazo fijo.";
-    box.appendChild(el("p", "result__verdict", verdict));
-
-    var dl = el("dl", "result__rows");
-    dl.appendChild(fila("Plazo fijo, al final", ars(finalPF)));
-    dl.appendChild(fila("Dólar MEP, al final (en pesos)", ars(finalUSD)));
-    dl.appendChild(fila("Inflación del período", pct(inf, 1)));
-    dl.appendChild(fila("Plazo fijo contra precios", pct(realPF, 1)));
-    dl.appendChild(fila("Dólar contra precios", pct(realUSD, 1)));
-    box.appendChild(dl);
-    box.appendChild(el("p", "hint", "No incluye comisiones, impuestos ni la diferencia entre comprar y vender."));
-  }
-
-  // monto escrito con puntos de miles: "1.300.000" -> 1300000
-  function monto(id) { var n = parseInt(String($(id).value).replace(/\D/g, ""), 10); return isFinite(n) ? n : 0; }
-  function conPuntos(inp) {
-    var dig = String(inp.value).replace(/\D/g, "").slice(0, 13);
-    inp.value = dig ? f0.format(Number(dig)) : "";
-  }
-  function nivelCalor(v, cortes) {
-    var a = Math.abs(v);
-    return (v >= 0 ? "h-u" : "h-d") + (a < cortes[0] ? 1 : a < cortes[1] ? 2 : a < cortes[2] ? 3 : 4);
-  }
-  var salProm = null; // sueldos registrados del INDEC, variacion en 12 meses (para comparar)
-
-  function barraCalc(nombre, valor, ancho, color) {
-    var f = el("div", "cs__barra");
-    f.appendChild(el("span", "cs__bn", nombre));
-    var pista = el("span", "db__pista"); pista.setAttribute("aria-hidden", "true");
-    var b = el("span", "db__barra"); b.style.width = Math.max(0, ancho).toFixed(1) + "%"; b.style.background = color;
-    pista.appendChild(b); f.appendChild(pista);
-    f.appendChild(el("span", "db__v", valor));
-    return f;
-  }
-
-  function calcSueldo() {
-    var antes = monto("s-antes"), hoy = monto("s-hoy");
-    var txtInf = $("s-inflacion").value, infl = num(txtInf);
-    var box = $("s-resultado");
-    box.textContent = "";
-    var vacios = [];
-    if (antes <= 0) vacios.push("lo que cobrabas hace un año");
-    if (hoy <= 0) vacios.push("lo que cobrás hoy");
-    if (txtInf === "") vacios.push("la inflación de esos 12 meses");
-    var caja = el("div", "cs__caja");
-    if (vacios.length) {
-      caja.classList.add("h-0");
-      caja.appendChild(el("p", "cs__ct", vacios.length === 1 && txtInf === "" ? "Falta la inflación" : "Completá los dos sueldos"));
-      caja.appendChild(el("p", "cs__pct", "—"));
-      caja.appendChild(el("p", "cs__frase", "Para ver el resultado, falta " + listaY(vacios) + "." + (txtInf === "" ? ($("s-inflacion").dataset.tocado ? " Escribila en “Usar otra inflación” o volvé a la del INDEC." : " No pudimos traer la inflación del INDEC: escribila en “Usar otra inflación”.") : "")));
-      box.appendChild(caja);
-      if (txtInf === "") $("s-inf-det").open = true;
-      return;
-    }
-    var nom = (hoy / antes - 1) * 100;
-    var real = ((hoy / antes) / (1 + infl / 100) - 1) * 100;
-    var necesario = antes * (1 + infl / 100);
-    var dif = hoy - necesario;
-    caja.classList.add(nivelCalor(real, [1, 5, 15]));
-    caja.appendChild(el("p", "cs__ct", real >= 0 ? "Tu sueldo le ganó a los precios" : "Tu sueldo perdió contra los precios"));
-    caja.appendChild(el("p", "cs__pct", (real >= 0 ? "▲ +" : "▼ −") + Math.abs(real).toLocaleString("es-AR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%"));
-    caja.appendChild(el("p", "cs__frase", "Hoy podés comprar un " + pctPlain(Math.abs(real), 1) + (real >= 0 ? " más" : " menos") + " que hace un año con tu sueldo."));
-    box.appendChild(caja);
-
-    var tope = Math.max(nom, infl, salProm ? salProm.v : 0, 1);
-    var barras = el("div", "cs__barras");
-    barras.appendChild(barraCalc("Tu sueldo", pct(nom, 1), nom / tope * 100, nom >= infl ? "var(--u4)" : "var(--d3)"));
-    barras.appendChild(barraCalc("Precios", pct(infl, 1), infl / tope * 100, "var(--sun)"));
-    if (salProm) barras.appendChild(barraCalc("Sueldo promedio", pct(salProm.v, 1), salProm.v / tope * 100, "var(--text-2)"));
-    box.appendChild(barras);
-    if (salProm) box.appendChild(el("p", "hint", "Sueldo promedio: índice de salarios registrados del INDEC, " + salProm.mes + " contra el mismo mes del año anterior. Sirve de referencia: no es tu sueldo."));
-
-    var dl = el("dl", "cs__dl");
-    dl.appendChild(fila("Para empatarle a los precios", ars(necesario)));
-    dl.appendChild(fila(dif >= 0 ? "Te sobran por mes" : "Te faltan por mes", ars(Math.abs(dif))));
-    box.appendChild(dl);
-  }
-
-  function defaultsCalculadoras() {
-    var tna = $("pf-tna"), dol = $("pf-dolar"), inf = $("s-inflacion"), sr = serie();
-    if (!tna.dataset.tocado) tna.value = hay(M.tnaPlazoFijo) ? String(M.tnaPlazoFijo) : "";
-    if (!dol.dataset.tocado) dol.value = sr ? sr.var30.toFixed(1) : "";
-    if (!inf.dataset.tocado) inf.value = hay(M.inflacionInteranual) ? String(M.inflacionInteranual) : "";
-    var ep = estadoPieza("plazoFijo"), eh = estadoPieza("historia"), ei = estadoPieza("inflacion");
-    $("pf-tna-fuente").textContent = ep.estado === "falta" ? "No pudimos traer la tasa de los bancos: escribí la que te ofrecen." : "Precargada: " + ep.txt.charAt(0).toLowerCase() + ep.txt.slice(1) + " Podés cambiarla.";
-    $("pf-dolar-fuente").textContent = sr ? "Por defecto, lo que subió el MEP en los últimos 30 días (" + eh.txt.charAt(0).toLowerCase() + eh.txt.slice(1).replace(/.$/, "") + "). Es un supuesto: nadie sabe el futuro." : "No pudimos traer el histórico del dólar: escribí tu supuesto.";
-    var fi = M.inflacionMensualFecha ? new Date(M.inflacionMensualFecha + "T12:00:00").toLocaleDateString("es-AR", { month: "long", year: "numeric" }) : null;
-    $("s-inflacion-fuente").textContent = ei.estado === "falta"
-      ? "No pudimos traer la inflación del INDEC. Escribila en “Usar otra inflación”."
-      : inf.dataset.tocado ? "Usás la inflación que escribiste: " + (inf.value === "" ? "sin dato" : inf.value.replace(".", ",") + "%") + "."
-      : hay(M.inflacionInteranual) ? "Usamos la inflación del INDEC de los 12 meses a " + (fi || "su último dato") + ": " + pctPlain(M.inflacionInteranual, 1) + ". " + ei.txt
-      : "Cargando la inflación del INDEC…";
-    calcPlazoFijo();
-    calcSueldo();
-  }
-
-  function initCalculadoras() {
-    $("s-hoy").value = perfilPropio && perfil.ingreso > 0 ? f0.format(perfil.ingreso) : "";
-    ["pf-monto", "pf-tna", "pf-dias", "pf-dolar"].forEach(function (id) {
-      $(id).addEventListener("input", function () { $(id).dataset.tocado = "1"; calcPlazoFijo(); });
-    });
-    ["s-antes", "s-hoy"].forEach(function (id) {
-      $(id).addEventListener("input", function () { $(id).dataset.tocado = "1"; conPuntos($(id)); calcSueldo(); });
-    });
-    $("s-inflacion").addEventListener("input", function () { $("s-inflacion").dataset.tocado = "1"; defaultsCalculadoras(); });
-    $("s-inf-indec").addEventListener("click", function () {
-      delete $("s-inflacion").dataset.tocado;
-      defaultsCalculadoras();
-      $("s-inf-det").open = false;
-      $("s-inf-det").querySelector("summary").focus();
-    });
-    if (window.EconoSeries) window.EconoSeries.cargar("salarios", 30).then(function (sr) {
-      var u = sr.points[sr.points.length - 1], d = new Date(u[0] + "T12:00:00"), obj = (d.getFullYear() - 1) + "-" + ("0" + (d.getMonth() + 1)).slice(-2), h = null;
-      sr.points.forEach(function (p) { if (p[0].slice(0, 7) === obj) h = p; });
-      if (h && h[1]) { salProm = { v: (u[1] / h[1] - 1) * 100, mes: d.toLocaleDateString("es-AR", { month: "long", year: "numeric" }) }; calcSueldo(); }
-    }, function () { /* sin la referencia: la barra no se muestra */ });
-    defaultsCalculadoras();
-
-    var tabs = [$("tab-sueldo"), $("tab-pf")];
-    var panels = [$("panel-sueldo"), $("panel-pf")];
-    function activar(i) {
-      tabs.forEach(function (t, j) {
-        t.setAttribute("aria-selected", j === i ? "true" : "false");
-        t.tabIndex = j === i ? 0 : -1;
-        panels[j].hidden = j !== i;
-      });
-    }
-    tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () { activar(i); });
-      t.addEventListener("keydown", function (ev) {
-        if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") {
-          var n = (i + (ev.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
-          activar(n);
-          tabs[n].focus();
-        }
-      });
-    });
-  }
+  setState(o) { Object.assign(this.state, o); if (!this._cola) { this._cola = true; Promise.resolve().then(() => { this._cola = false; this.render(); }); } }
+  render() { if (this._i) this.pintar(this.renderVals()); }
 
   /* ---------- navegación ---------- */
 
-  var VISTAS = ["inicio", "argentina", "dolares", "inflacion", "tasas", "estado", "actividad", "bcra", "mercados",
-    "mas", "noticias", "miplata", "calcular", "alertas", "perfil", "glosario", "tabla", "metodologia", "analisis", "recientes", "mandatos"];
-  var TITULOS = {
-    inicio: "Inicio", argentina: "Argentina", dolares: "Dólares", inflacion: "Inflación y reservas", tasas: "Tasas y pesos",
-    estado: "Cuentas del Estado", actividad: "Actividad y empleo", bcra: "Banco Central", mercados: "Acciones y bonos",
-    mas: "Más", noticias: "Noticias", miplata: "Tu plata", calcular: "Calculadoras", alertas: "Alertas", perfil: "Perfil", glosario: "Glosario", tabla: "Tabla de indicadores", metodologia: "Cómo se calcula", analisis: "Análisis", recientes: "Datos recientes", mandatos: "Por mandato"
-  };
-  // las secciones de Argentina dejan marcada esa pestaña y muestran su propio submenu; alertas y perfil cuelgan de "Más"
-  var ARGENTINA = ["argentina", "dolares", "inflacion", "tasas", "estado", "actividad", "bcra", "mercados", "tabla", "recientes", "mandatos"];
-  var PESTANA = { alertas: "mas", perfil: "mas", glosario: "mas", metodologia: "mas" };
-
-  var vistaAnterior = null;
-
-  function marcar(selector, activa) {
-    Array.prototype.forEach.call(document.querySelectorAll(selector), function (a) {
-      if (a.dataset.vista === activa) a.setAttribute("aria-current", "page");
-      else a.removeAttribute("aria-current");
-    });
-  }
-
-  function route() {
-    var partes = (location.hash || "#inicio").slice(1).split(":");
-    var h = partes[0];
-    // los links viejos #tablero:id pasan a la seccion que corresponde
-    if (h === "tablero" && window.EconoTablero) { location.replace("#" + window.EconoTablero.migrar(partes[1])); return; }
-    if (VISTAS.indexOf(h) === -1) h = "inicio";
-    // avisa a lectores de pantalla cuando cambia la seccion (no la primera vez)
-    if (vistaAnterior !== null && vistaAnterior !== h) {
-      var anuncio = $("anuncio");
-      anuncio.textContent = "";
-      setTimeout(function () { anuncio.textContent = TITULOS[h]; }, 30);
+  leerRuta() {
+    let h = ""; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { /* dirección mal escrita: va al inicio */ }
+    let [a, b] = h.split(/[:/]/); a = PAGINAS_VIEJAS[a] || a;
+    if (a in TEMAS_VIEJOS) { b = b || TEMAS_VIEJOS[a]; a = "indicadores"; }
+    if (a === "indicadores") {
+      if (VISTAS[b]) return { pantalla: a, ver: VISTAS[b] };
+      const id = this._x[b] ? b : ID_NUEVO[b]; return id && this._x[id] ? { pantalla: a, ver: "tema", ind: id } : { pantalla: a, ver: "todos" };
     }
-    vistaAnterior = h;
-    VISTAS.forEach(function (v) { $("vista-" + v).hidden = v !== h; });
-    var enArgentina = ARGENTINA.indexOf(h) !== -1;
-    $("subnav").hidden = !enArgentina;
-    marcar(".nav a", enArgentina ? "argentina" : PESTANA[h] || h);
-    marcar(".tabbar a", enArgentina ? "argentina" : PESTANA[h] || h);
-    marcar(".top__btns a", PESTANA[h] || h);
-    marcar(".subnav a", h);
-    document.title = (h === "inicio" ? "" : TITULOS[h] + " | ") + "Econochanta";
-    if (window.EconoTablero) window.EconoTablero.mostrar(h, partes[1]);
-    if (!partes[1] || h === "analisis") window.scrollTo(0, 0);
+    if (a === "analisis") return { pantalla: a, nota: b || null };
+    if (a === "noticias" || a === "fuentes") return { pantalla: a };
+    return { pantalla: "inicio", ancla: a === "region" ? "region" : null };
   }
-
-  /* ---------- tema ---------- */
-
-  function temaEfectivo() {
-    return document.documentElement.dataset.theme === "light" ? "light" : "dark";
-  }
-
-  // el botón muestra un ícono (sol o luna) y el texto; en pantallas chicas queda solo el ícono, con el texto para lectores de pantalla
-  function pintarBotonTema() {
-    var b = $("tema"), oscuro = temaEfectivo() === "dark", txt = oscuro ? "Modo claro" : "Modo oscuro";
-    b.textContent = "";
-    b.setAttribute("aria-label", txt);
-    var NS = "http://www.w3.org/2000/svg", sv = document.createElementNS(NS, "svg");
-    sv.setAttribute("class", "icono"); sv.setAttribute("viewBox", "0 0 24 24"); sv.setAttribute("aria-hidden", "true");
-    var pa = document.createElementNS(NS, "path");
-    pa.setAttribute("d", oscuro ? "M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6 4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" : "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z");
-    sv.appendChild(pa); b.appendChild(sv);
-    b.appendChild(el("span", "tema__txt", txt));
-  }
-
-  function initTema() {
-    var guardado = null;
-    try {
-      var t = localStorage.getItem(KEY_TEMA);
-      if (t === "light" || t === "dark") guardado = t;
-    } catch (e) { /* ignorar */ }
-    // sin preferencia guardada, el tema sigue al del sistema (y cambia si el sistema cambia)
-    var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
-    document.documentElement.dataset.theme = guardado || (mq && mq.matches ? "light" : "dark");
-    if (mq && !guardado) {
-      var alCambiar = function (e) {
-        try { if (localStorage.getItem(KEY_TEMA)) return; } catch (x) { /* ignorar */ }
-        document.documentElement.dataset.theme = e.matches ? "light" : "dark"; pintarBotonTema();
-      };
-      if (mq.addEventListener) mq.addEventListener("change", alCambiar); else if (mq.addListener) mq.addListener(alCambiar);
-    }
-    pintarBotonTema();
-    $("tema").addEventListener("click", function () {
-      var next = temaEfectivo() === "dark" ? "light" : "dark";
-      document.documentElement.dataset.theme = next;
-      try { localStorage.setItem(KEY_TEMA, next); } catch (e) { /* ignorar */ }
-      pintarBotonTema();
-    });
-  }
-
-  /* ---------- datos en vivo ---------- */
-
-  function renderTodo() {
-    renderEstado();
-    renderInicio();
-    renderMiPlata();
-    renderExposicion();
-    defaultsCalculadoras();
-  }
-
-  function actualizar() {
-    if (cargando || !window.EconoAPI) return;
-    cargando = true;
-    var b = $("refrescar");
-    b.disabled = true; b.textContent = "Actualizando";
-    window.EconoAPI.cargar(M).then(function (datos) {
-      M = datos;
-      renderTodo();
-    }).catch(function () {
-      $("banner").hidden = false;
-      $("banner").textContent = "No se pudo actualizar. Se muestran los últimos datos que había.";
-    }).then(function () {
-      cargando = false;
-      b.disabled = false; b.textContent = "Actualizar";
-    });
-  }
-
-  /* ---------- arranque ---------- */
-
-  function init() {
-    $("fecha").textContent = new Date().toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long" });
-
-    var cache = window.EconoAPI ? window.EconoAPI.desdeCache() : null;
-    if (cache) M = cache.datos;
-
-    initTema();
-    initPerfil();
-    initAlertas();
-    initCalculadoras();
-    $("refrescar").addEventListener("click", actualizar);
-    window.EconoApp = {
-      noticias: function () { return M.noticias; },
-      hace: hace,
-      actualizar: actualizar,
-      resumenPlata: function () {
-        if (faltantes(NECESARIOS_PLATA).length) return null;
-        var r = factores(perfil), v = variaciones(r), m = mood(r.score);
-        return { mes: v.mes, score: r.score, mood: m.texto };
-      }
+  ruta(p, e, ancla) { return "#" + (ancla || p) + (p !== "indicadores" || !e || e.ver === "todos" ? "" : "/" + (e.ind || Object.keys(VISTAS).find((k) => VISTAS[k] === e.ver))); }
+  ir(p, extra, ancla) {
+    return (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      const { ver, ind, ...resto } = extra || {}; const h = this.ruta(p, extra, ancla);
+      Object.assign(this.state, { busca: false }, resto); this._nuevo = true;
+      if (location.hash === h) this.alNavegar(); else location.hash = h;
     };
-    renderTodo();
-    var salto = document.querySelector(".skip");
-    if (salto) salto.addEventListener("click", function (ev) {
-      ev.preventDefault();
-      var principal = $("main");
-      principal.focus();
-      principal.scrollIntoView();
-    });
-    route();
-    window.addEventListener("hashchange", route);
+  }
+  alNavegar() {
+    if (this._hash !== undefined) this.scrolls[this._hash] = window.scrollY; // para que «atrás» vuelva a la misma altura
+    const antes = this.state.pantalla, r = this.leerRuta(), nuevo = this._nuevo; this._nuevo = false;
+    if (r.ind !== this.state.ind || r.pantalla !== antes) Object.assign(this.state, { i: null, rg: null, fmt: "g" });
+    Object.assign(this.state, r); this.render(); this.titulo();
+    if (r.pantalla === "noticias") this.traerNoticias();
+    if (r.ind && this._x[r.ind].tema === "mercados") this.traerBonos();
+    const a = r.ancla && document.getElementById(r.ancla);
+    if (a) a.scrollIntoView(); else window.scrollTo(0, nuevo ? 0 : this.scrolls[location.hash] || 0);
+    if (antes && (antes !== r.pantalla || r.nota || document.activeElement === document.body)) { const m = document.getElementById("main"); if (m) m.focus({ preventScroll: true }); }
+    // en el celular la fila de secciones se desliza: la elegida queda a la vista
+    const t = document.querySelector(".secs [aria-pressed=true]"); if (t) { const c = t.parentNode; c.scrollLeft += t.getBoundingClientRect().left - c.getBoundingClientRect().left - (c.clientWidth - t.offsetWidth) / 2; }
+    this._hash = location.hash;
+  }
+  titulo() {
+    const s = this.state; const n = s.nota && this.notas().find((x) => x.id === s.nota);
+    const t = { indicadores: s.ver === "tema" ? this._x[s.ind].nom : { mov: "Qué se movió", man: "Mandatos", tab: "Tabla" }[s.ver] || "Indicadores", analisis: n ? n.titulo : "Análisis", noticias: "Noticias", fuentes: "Fuentes y criterio" }[s.pantalla];
+    document.title = (t ? t + " · " : "") + "Econochanta";
+  }
+  foco(id) { setTimeout(() => { const e = document.getElementById(id); if (e) e.focus(); }, 30); }
+  abre(id) { return this.ir("indicadores", { ver: "tema", ind: id }); }
 
-    if (!cache || !cache.vigente) actualizar();
-    document.addEventListener("visibilitychange", function () {
-      if (document.visibilityState !== "visible") return;
-      var c = window.EconoAPI.desdeCache();
-      if (!c || !c.vigente) actualizar();
-    });
+  /* ---------- datos ---------- */
 
-    if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
-      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(function () { /* sin offline, sigue andando */ });
+  async traer() {
+    const [base, dol, acc] = await Promise.allSettled([pedir("data/indicadores.json"), pedir("https://dolarapi.com/v1/dolares"), pedir("https://data912.com/live/arg_stocks")]);
+    if (base.status === "rejected" && !this._txt) throw base.reason;
+    if (base.status === "fulfilled") { JSON.parse(base.value); this._txt = base.value; }
+    const I = JSON.parse(nb(this._txt)); const X = {}; I.inds.forEach((x) => { X[x.id] = x; });
+    const ahora = Date.now(), hoy = bsas(ahora).slice(0, 10);
+    // el archivo dice «hoy» por el día en que se armó: si es de otro día, va la fecha
+    if (I.hoy !== hoy) I.inds.forEach((x) => { if (x.pc === "hoy") { x.pc = diaMes(I.hoy); x.per = x.per === "hoy" ? x.datoDe : x.per.replace("hoy", diaMes(I.hoy)); } });
+    this._i = I; this._x = X; this._t = ahora;
+    const lista = dol.status === "fulfilled" ? this.intenta(() => JSON.parse(dol.value)) : null;
+    if (Array.isArray(lista)) this.intenta(() => this.dolaresEnVivo(lista, hoy, ahora));
+    const ac = acc.status === "fulfilled" ? this.intenta(() => this.especies(acc.value)) : null;
+    if (ac && ac.length) { I.acc = ac; I.accH = bsas(ahora).slice(11, 16); }
+  }
+  intenta(f) { try { return f(); } catch (e) { return null; } }
+  especies(txt) { return JSON.parse(txt).filter((x) => x.c > 0 && x.v > 0 && isFinite(x.pct_change)).map((x) => [x.symbol, x.c, x.pct_change, x.v * x.c]); }
+  refrescar() {
+    return this.traer().then(() => { this.render(); if (this.state.pantalla === "noticias") this.traerNoticias(); if (this._bonos) { this._bonos = null; if (this.state.ver === "tema" && this._x[this.state.ind].tema === "mercados") this.traerBonos(); } });
+  }
+  dolaresEnVivo(lista, hoy, ahora) {
+    const C = {}; lista.forEach((d) => { if (d.venta > 0 && d.fechaActualizacion) C[d.casa] = d; });
+    const cons = diaMes(hoy) + " " + hoy.slice(0, 4) + ", " + bsas(ahora).slice(11, 16); const of = C.oficial;
+    this._i.inds.forEach((x) => {
+      const V = x.vivo, c = V && C[V.casa]; if (!c) return;
+      const bre = x.k === "pct"; if (bre && !of) return;
+      const v = bre ? (c.venta / of.venta - 1) * 100 : c.venta; const f = bsas(new Date(c.fechaActualizacion).getTime()); const dia = f.slice(0, 10);
+      if (!isFinite(v) || dia < V.f) return; // más viejo que lo que ya hay
+      this.poner(x, v, dia, of && !bre ? (c.venta / of.venta - 1) * 100 : v);
+      x.pc = dia === hoy ? "hoy" : diaMes(dia); x.per = bre ? (dia === hoy ? "hoy" : diaMes(dia) + " " + dia.slice(0, 4)) : x.pc + ", " + f.slice(11, 16); x.cons = cons;
+    });
+  }
+  // reemplaza el último valor de un dato y rehace todo lo que depende de él: comparaciones, texto, gráfico y rango del año
+  poner(x, v, dia, dif) {
+    const V = x.vivo, refs = { ...V.refs }; if (dia > V.f) refs.hoy = [V.f, V.v];
+    const claves = ["hoy", "mes", "anio"].filter((k) => V.refs[k]);
+    Object.keys(x.mov).forEach((k) => {
+      const r = refs[k]; if (!r) return; const c = this.cambio(v, r[1], x); const igual = c.t.startsWith("="); const tono = igual || !x.dirr ? "neutro" : (c.c > 0) === (x.dirr > 0) ? "bien" : "mal"; const pal = igual ? "" : { bien: "mejor", mal: "peor", neutro: "neutral" }[tono]; const a = Math.abs(c.c), sd = V.sd[k];
+      x.mov[k] = { txt: c.t, tono, pal, n: igual || a < sd * 0.75 ? 1 : a < sd * 1.75 ? 2 : 3, c: c.c };
+      const p = x.comps[claves.indexOf(k)]; if (claves.includes(k) && p) { Object.assign(p, { val: this.fv(r[1], x.k), txt: c.t, tono, pal }); if (k === "hoy") p.etq = "Dato anterior (" + diaMes(r[0]) + ")"; }
+    });
+    const viejo = x.val; x.val = this.fv(v, x.k); const an = refs.anio && this.cambio(v, refs.anio[1], x);
+    const contra = (w) => (/^[^1-9]*$/.test(this.num(w, 1)) ? "lo mismo" : this.num(w, 1) + "% " + (w > 0 ? "más" : "menos"));
+    x.resp = V.t ? V.t.replace("{v}", x.val).replace("{dif}", contra(dif)).replace("{b}", contra(v)).replace("{an}", !an || !an.c ? "casi no cambió" : (an.c > 0 ? "subió " : "bajó ") + this.num(an.c, 1) + "%") : x.resp.replace(viejo, x.val);
+    const D = x.ser.d, W = x.ser.w; if (dia > V.f) { D.v.push(v); D.v.shift(); D.fin = dia; W.fin = dia; } else D.v[D.v.length - 1] = v; W.v[W.v.length - 1] = v;
+    const lo = Math.min(V.mm[0], v), hi = Math.max(V.mm[1], v); x.mn = this.fv(lo, x.k); x.mx = this.fv(hi, x.k); x.pos = Math.round(((v - lo) / ((hi - lo) || 1)) * 100);
+    x.datoDe = diaMes(dia) + " " + dia.slice(0, 4);
+  }
+  traerBonos() {
+    if (this._bonos) return; this._bonos = { xs: null };
+    pedir("https://data912.com/live/arg_bonds").then((t) => { this._bonos = { xs: this.especies(t), h: bsas(Date.now()).slice(11, 16) }; }, () => { this._bonos = { xs: [], falla: true }; }).then(() => this.setState({}));
+  }
+  traerNoticias() {
+    if (this._notiT && Date.now() - this._notiT < CADA_MS) return; this._notiT = Date.now();
+    pedir("news.json").then((t) => { const n = JSON.parse(t); if (!Array.isArray(n.items)) throw new Error("news.json inválido"); this._noti = n; }).catch(() => { this._notiT = 0; this._noti = this._noti || { items: [], falla: true }; }).then(() => this.setState({}));
+  }
+  bajarCSV(x, filas) {
+    const txt = "\ufefffecha;" + x.nom + "\n" + filas.map(([f, v]) => f + ";" + String(v).replace(".", ",")).join("\n") + "\n\nFuente: " + x.fuente + "\n";
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/csv;charset=utf-8" })); a.download = "econochanta-" + x.id + ".csv"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+
+  /* ---------- formato ---------- */
+
+  num(v, d) { const p = Math.abs(v).toFixed(d).split('.'); return p[0].replace(/\B(?=(\d{3})+$)/g, '.') + (p[1] ? ',' + p[1] : ''); }
+  fv(v, k) { const [p, s, d, q] = this._i.F[k]; const w = v / q; return (w < 0 && Number(Math.abs(w).toFixed(d)) > 0 ? '−' : '') + p + this.num(w, d) + s; }
+  fecha(fin, u, atras) {
+    const M = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    const [y, m, d] = fin.split('-').map(Number);
+    if (u === 'd' || u === 'w') { const t = new Date(Date.UTC(y, m - 1, d - atras * (u === 'w' ? 7 : 1))); return t.getUTCDate() + ' ' + M[t.getUTCMonth()] + ' ' + t.getUTCFullYear(); }
+    const t = y * 12 + m - 1 - atras * { m: 1, q: 3, s: 6 }[u]; const yy = Math.floor(t / 12), mm = t % 12;
+    if (u === 'm') return M[mm] + ' ' + yy;
+    if (u === 'q') return (Math.floor(mm / 3) + 1) + '.º trim ' + yy;
+    return (mm < 6 ? '1' : '2') + '.º sem ' + yy;
+  }
+  cambio(a, b, x) {
+    const c = x.tipo === 'pct' ? (a / b - 1) * 100 : a - b;
+    const t = x.tipo === 'pct' ? this.num(c, 1) + '%' : x.tipo === 'pp' ? this.num(c, 1) + ' pp' : x.tipo === 'pb' ? this.num(c, 0) + ' pb' : this.fv(Math.abs(c), x.k);
+    if (/^[^1-9]*$/.test(t)) return { t: '= sin cambios', c: 0 };
+    return { t: (c > 0 ? '▲ ' : '▼ ') + t, c };
+  }
+  norm(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  grafico(x, s) {
+    const rg = s.rg === undefined || s.rg === null ? x.rIni : Math.min(s.rg, x.rangos.length - 1);
+    const [, clave, cuantos] = x.rangos[rg]; const S = x.ser[clave]; const v = S.v.slice(-cuantos); const n = v.length;
+    const i = s.i === undefined || s.i === null || s.i >= n ? n - 1 : s.i;
+    const F = (j) => this.fecha(S.fin, S.u, n - 1 - j); const q = this._i.F[x.k][3];
+    let lo = Math.min(...v) / q, hi = Math.max(...v) / q; if (x.barras) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
+    const bruto = ((hi - lo) || Math.abs(hi) || 1) / 3; const p10 = Math.pow(10, Math.floor(Math.log10(bruto))); const paso = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= bruto * 0.98);
+    const a = Math.floor(lo / paso + 1e-9) * paso, b = Math.ceil(hi / paso - 1e-9) * paso; const dec = paso >= 1 && paso % 1 === 0 ? 0 : paso * 10 % 1 < 1e-9 ? 1 : 2;
+    const Y = (w) => 200 - ((w - a) / (b - a)) * 200; const X = (j) => (j / (n - 1)) * 600;
+    const ticks = []; for (let w = a; w <= b + paso / 2; w += paso) { const z = Math.abs(w) < paso / 1000 ? 0 : w; ticks.push({ y: (Y(z) / 2).toFixed(2) + '%', t: (z < 0 ? '−' : '') + this.num(z, dec) + (x.k === 'pct' ? '%' : ''), c: z === 0 && x.barras ? 'var(--suave)' : 'var(--linea)' }); }
+    const an = 600 / n; const barra = (j) => { const y0 = Y(0), y1 = Y(v[j] / q); const h = Math.max(1.5, Math.abs(y1 - y0)); return 'M' + (j * an + an * 0.12).toFixed(1) + ' ' + Math.min(y0, y0 === y1 ? y0 - 1.5 : y1).toFixed(1) + 'h' + (an * 0.76).toFixed(1) + 'v' + h.toFixed(1) + 'h-' + (an * 0.76).toFixed(1) + 'Z'; };
+    const pts = v.map((w, j) => X(j).toFixed(1) + ',' + Y(w / q).toFixed(1));
+    const fija = (j) => this.setState({ i: Math.max(0, Math.min(n - 1, j)) });
+    const UN = { ars: 'En pesos.', ars2: 'En pesos.', pct: '', pb: 'En puntos básicos: 100 equivalen a 1 punto porcentual.', idx: 'Índice: 2004 = 100.', usd: 'En millones de dólares.', bill: 'En billones de pesos.', bill2: 'En billones de pesos.' }[x.k];
+    const ult = i === n - 1; const dif = this.cambio(v[n - 1], v[i], x);
+    const vista = s.fmt || 'g';
+    const kk = x.id + rg; if (kk !== this._gk) { this._gk = kk; this._gn = (this._gn || 0) + 1; }
+    return {
+      an: this._gn % 2 ? 'anA' : 'anB', tramo: x.barras || ult ? '' : 'M' + X(i).toFixed(1) + ',200L' + pts.slice(i).join('L') + 'L600,200Z',
+      rangos: x.rangos.map((r, j) => ({ t: r[0], pr: j === rg ? 'true' : 'false', ir: () => this.setState({ rg: j, i: null }) })),
+      verG: vista === 'g', verT: vista === 't', esLinea: !x.barras, ticks,
+      linea: x.barras ? '' : pts.join(' '), area: x.barras ? '' : 'M0,200L' + pts.join('L') + 'L600,200Z',
+      barras: x.barras ? v.map((_, j) => (j === i ? '' : barra(j))).join('') : '', barraSel: x.barras ? barra(i) : '',
+      px: (X(i) / 6).toFixed(2) + '%', py: (Y(v[i] / q) / 2).toFixed(2) + '%',
+      sv: this.fv(v[i], x.k), sf: F(i), desde: ult ? 'Último dato' + (S.u === 'w' ? ' · un punto por semana' : '') : 'Desde entonces: ' + dif.t,
+      x1: F(0), xm: F(Math.floor((n - 1) / 2)), x2: F(n - 1), n: n - 1, i, vt: F(i) + ': ' + this.fv(v[i], x.k),
+      menos: () => fija(i - 1), mas: () => fija(i + 1), desliza: (e) => fija(Number(e.target.value)),
+      mover: (e) => { const r = e.currentTarget.getBoundingClientRect(); const f = (e.clientX - r.left) / r.width; const j = Math.max(0, Math.min(n - 1, x.barras ? Math.floor(f * n) : Math.round(f * (n - 1)))); if (j !== i) this.setState({ i: j }); },
+      alt: x.nom + ', de ' + F(0) + ' a ' + F(n - 1) + '. Mínimo: ' + this.fv(Math.min(...v), x.k) + '. Máximo: ' + this.fv(Math.max(...v), x.k) + '. Último: ' + this.fv(v[n - 1], x.k) + '.',
+      pie: ('Pasá por el gráfico o mové la barra para ver otra fecha. ' + UN + (x.barras ? '' : ' El eje no empieza en cero.')).replace('  ', ' '),
+      csv: () => this.bajarCSV(x, v.map((w, j) => [F(j), w])),
+      tabla: v.map((w, j) => ({ f: F(j), v: this.fv(w, x.k), c: j ? this.cambio(w, v[j - 1], x).t : '—' })).reverse(),
+    };
+  }
+  chico(x) {
+    const S = x.ser.w || x.ser.b; const v = S.v.slice(x.ser.w ? -53 : -25); const n = v.length; let lo = Math.min(...v), hi = Math.max(...v); if (x.barras) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
+    const Y = (w) => 44 - ((w - lo) / ((hi - lo) || 1)) * 42;
+    if (x.barras) { const a = 200 / n; const B = (w, j) => { const y0 = Y(0), y1 = Y(w), h = Math.max(1.2, Math.abs(y1 - y0)); return 'M' + (j * a + a * 0.12).toFixed(1) + ' ' + Math.min(y0, y1).toFixed(1) + 'h' + (a * 0.76).toFixed(1) + 'v' + h.toFixed(1) + 'h-' + (a * 0.76).toFixed(1) + 'Z'; }; const p = v.map(B); return { b: p.slice(0, -1).join(''), u: p[n - 1], a: '', l: '' }; }
+    const p = v.map((w, j) => ((j / (n - 1)) * 200).toFixed(1) + ',' + Y(w).toFixed(1)); return { b: '', u: '', a: 'M0,46L' + p.join('L') + 'L200,46Z', l: p.join(' ') };
+  }
+  anual(x) { const c = x.comps[x.comps.length - 1]; return { t: c.txt, col: 'var(--' + c.tono + ')' }; }
+  ficha(x) {
+    const e = (c) => c.etq.split(' ('); const G = window.EconoGlosario || {}; const gk = Object.keys(ID_NUEVO).find((k) => ID_NUEVO[k] === x.id && G[k] && !GLOSA_NO.includes(k)) || (GLOSA_NO.includes(x.id) ? '' : x.id); const g = G[gk];
+    return { ...x, cons: x.cons || this._i.consultado, hayComo: !!g, como: g ? g.c : '', ojo: g && g.o ? g.o : '', gc: x.val.length > 8 ? 'cif gran lar' : 'cif gran', uniT: x.uni ? ', ' + x.uni : '', tit: x.resp.split(/(?<=\.) /)[0].replace(/\.$/, ''), hayLect: !!x.lect, pos: x.pos + '%', dona: x.pos >= 97 ? 'Está en el máximo del año.' : x.pos <= 3 ? 'Está en el mínimo del año.' : 'El punto blanco marca dónde está hoy entre esos dos valores.',
+      cs: x.comps.map((c) => ({ e1: e(c)[0], e2: (e(c)[1] || '').replace(')', ''), val: c.val, col: 'var(--' + c.tono + ')', t: c.txt.replace('= ', '') + (c.pal && c.pal !== 'neutral' ? ', ' + c.pal : '') })) };
+  }
+  renderVals() {
+    const s = this.state || {}; const I = this._i, XX = this._x;
+    const pant = s.pantalla || 'inicio';
+    const oscuro = document.documentElement.className === 'oscuro';
+    const q = this.norm(s.q || '').trim(); const nomT = {}; I.temas.forEach((t) => { nomT[t.id] = t.nom; });
+    const casa = (x, z) => this.norm(x.nom + ' ' + x.corto + ' ' + nomT[x.tema] + ' ' + x.que).includes(z);
+    const hall = q ? I.inds.filter((x) => casa(x, q)).sort((a, b) => (this.norm(b.nom).includes(q) ? 1 : 0) - (this.norm(a.nom).includes(q) ? 1 : 0)) : ['oficial', 'infM', 'desoc', 'sueldo', 'reservas', 'deuda'].map((k) => XX[k]);
+    const cur = (p) => (pant === p ? 'page' : 'false'); const col = (t) => 'var(--' + t + ')';
+    const base = {
+      etqTema: oscuro ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro', otroTema: oscuro ? 'Claro' : 'Oscuro', alternarTema: () => { const t = oscuro ? 'light' : 'dark'; try { localStorage.setItem(KEY_TEMA, t); } catch (e) { /* sin storage */ } document.documentElement.className = oscuro ? 'claro' : 'oscuro'; this.setState({}); },
+      consultado: I.consultado, viejo: this._t - Date.parse(I.generado) > 26 * 3600000 ? 'Hace más de un día que no se actualizan los datos: puede haber más nuevos.' : '', total: I.inds.length, esIni: pant === 'inicio', esInd: pant === 'indicadores', esFue: pant === 'fuentes', esAna: pant === 'analisis', esNot: pant === 'noticias', nA: cur('analisis'), nO: cur('noticias'), nI: cur('inicio'), nN: cur('indicadores'), nF: cur('fuentes'),
+      irIni: this.ir('inicio', { i: null, rg: null }), irInd: this.ir('indicadores', { ver: 'todos', i: null, rg: null }), irFue: this.ir('fuentes'), irAna: this.ir('analisis'), irNot: this.ir('noticias'), irReg: this.ir('inicio', { i: null, rg: null }, 'region'),
+      cin: { cls: s.quieta ? 'cin par' : 'cin', pr: s.quieta ? 'true' : 'false', bot: s.quieta ? 'Seguir' : 'Pausar', alt: () => this.setState({ quieta: !s.quieta }),
+        xs: CINTA.filter(([id]) => XX[id]).map(([id, n]) => { const m = XX[id].mov.hoy || { txt: '', tono: 'neutro' }; return { n, v: XX[id].val, t: m.txt.replace('= sin cambios', '='), col: col(m.tono), ir: this.abre(id) }; }), ac: I.acc.filter((a) => EMPRESA[a[0]]).sort((a, b) => b[3] - a[3]).slice(0, 10).map((a) => ({ n: EMPRESA[a[0]], v: '$\u00a0' + this.num(a[1], a[1] < 1000 ? 2 : 0), ...this.dia(a[2]), ir: this.abre('riesgo') })) },
+      busca: !!s.busca, abrirBusca: () => { this.setState({ busca: true, q: '' }); this.foco('q'); }, cerrarBusca: () => { this.setState({ busca: false }); this.foco('b-abrir'); },
+      teclaBusca: (e) => { if (e.key === 'Escape') { this.setState({ busca: false }); this.foco('b-abrir'); } }, q: s.q || '', escribeQ: (e) => this.setState({ q: e.target.value }),
+      hallados: hall.slice(0, 7).map((x) => ({ nom: x.nom, det: nomT[x.tema], val: x.val, per: x.pc, ir: this.abre(x.id) })),
+      qTit: !q ? 'Para empezar' : hall.length ? (hall.length === 1 ? '1 resultado' : hall.length + ' resultados') + (hall.length > 7 ? ', se muestran 7' : '') : 'Ningún dato coincide. Probá con «sueldo», «dólar» o «deuda».',
+      aIG: () => this.setState({ fmt: 'g' }), aIT: () => this.setState({ fmt: 't' }),
+    };
+    return { ...base, ...(pant === 'inicio' ? this.inicio(s, I, XX) : pant === 'fuentes' ? this.fuentes(I) : pant === 'analisis' ? this.analisis(s) : pant === 'noticias' ? this.noticias(s) : this.indicadores(s, I, XX)) };
+  }
+  dia(c) { const z = this.num(c, 1); const cero = /^[^1-9]*$/.test(z); return { t: cero ? '=' : (c > 0 ? '▲ ' : '▼ ') + z + '%', col: cero ? 'var(--neutro)' : c > 0 ? 'var(--bien)' : 'var(--mal)' }; }
+  flujo(s, I) {
+    const F = I.flujo, M = F.meses, n = M.length; const k = s.fm === undefined || s.fm === null ? n - 1 : s.fm; const [mes, v, tot] = M[k];
+    let ac = 0; const ps = v.map((w) => { const a = ac; ac += w; return [a, ac]; }); const ex = ps.flat().concat([0, tot]); const lo = Math.min(...ex), hi = Math.max(...ex); const P = (w) => ((w - lo) / (hi - lo)) * 100;
+    const g = Math.max(...M.map((m) => Math.max(0, m[2]))), b = Math.min(...M.map((m) => Math.min(0, m[2]))); const H = (w) => (w / (g - b)) * 100; const cero = H(g);
+    const sg = (w) => (w > 0 ? '+' : w < 0 ? '−' : '') + this.num(w, 0); const fija = (j) => this.setState({ fm: Math.max(0, Math.min(n - 1, j)) });
+    const fila = (nom, d, a, c, w, col) => ({ n: nom, d, l: Math.min(P(a), P(c)).toFixed(2) + '%', w: Math.max(0.4, Math.abs(P(c) - P(a))).toFixed(2) + '%', v: sg(w), col });
+    const m1 = mes.split(' ')[0];
+    return { mes, tit: tot < 0 ? 'En ' + m1 + ' se fueron US$\u00a0' + this.num(tot, 0) + ' millones más de los que entraron' : 'En ' + m1 + ' entraron US$\u00a0' + this.num(tot, 0) + ' millones más de los que se fueron',
+      txt: 'El comercio ' + (v[0] > 0 ? 'dejó' : 'se llevó') + ' ' + this.num(v[0], 0) + ' millones, y la compra de dólares para ahorrar ' + (v[3] < 0 ? 'se llevó' : 'dejó') + ' ' + this.num(v[3], 0) + '. El resultado es lo que suman o pierden las reservas por estas operaciones.',
+      cero: P(0).toFixed(2) + '%', fs: ps.map(([a, c], j) => fila(F.pasos[j][0], F.pasos[j][1], a, c, v[j], v[j] >= 0 ? 'var(--serie)' : 'var(--propio)')).concat([fila('Efecto en las reservas', 'La suma de todo lo anterior', 0, tot, tot, tot >= 0 ? 'var(--bien)' : 'var(--mal)')]),
+      meses: M.map((m, j) => ({ lab: m[0] + ': ' + sg(m[2]) + ' millones de dólares', pr: j === k ? 'true' : 'false', ir: () => fija(j), t: (m[2] >= 0 ? cero - H(m[2]) : cero).toFixed(1) + '%', h: Math.max(1.5, Math.abs(H(m[2]))).toFixed(1) + '%', col: m[2] >= 0 ? 'var(--bien)' : 'var(--mal)' })),
+      m0: M[0][0], m1: M[n - 1][0], menos: () => fija(k - 1), mas: () => fija(k + 1) };
+  }
+  inicio(s, I, XX) {
+    const R = I.region, C = I.preguntas;
+    const x = XX[s.hi || 'infM']; const f = this.ficha(x); const rk = s.reg || 'ia'; const mx = Math.max(...R.paises.map((p) => p[rk]));
+    const L = ['infM', 'infIA', 'oficial', 'emae', 'desoc', 'reservas', 'badlar', 'riesgo', 'camRes', 'deuda']; const FU = { oficial: 'DolarAPI', reservas: 'BCRA', badlar: 'BCRA', riesgo: 'ArgentinaDatos', camRes: 'BCRA', deuda: 'Finanzas y BCRA' };
+    const k = s.clave || 0;
+    return { x: f, gr: this.grafico(x, s), fl: this.flujo(s, I),
+      foco: { nom: x.nom.charAt(0).toLowerCase() + x.nom.slice(1), ir: this.abre(x.id), tit: x.titIni || f.tit, sub: x.subIni || x.que },
+      lista: L.map((id) => { const y = XX[id]; const c = y.comps[y.comps.length - 1]; return { nom: { emae: 'Actividad económica', reservas: 'Reservas brutas', oficial: 'Dólar oficial', camRes: 'Dólares: entran menos salen' }[id] || y.nom, val: y.valIni || y.val, per: y.perIni || y.pc, fu: FU[id] || 'INDEC', t: c.txt + (c.pal && c.pal !== 'neutral' ? ', ' + c.pal : ''), col: 'var(--' + c.tono + ')', pr: id === x.id ? 'true' : 'false', ir: () => this.setState({ hi: id, i: null, rg: null, fmt: 'g' }) }; }),
+      reg: { tit: rk === 'ia' ? R.titIa : R.titM, fu: R.fuente, pA: rk === 'ia' ? 'true' : 'false', pM: rk === 'm' ? 'true' : 'false', aA: () => this.setState({ reg: 'ia' }), aM: () => this.setState({ reg: 'm' }), base: rk === 'ia' ? R.baseIa : R.baseM,
+        fs: R.paises.map((p, j) => ({ n: p.n, t: rk === 'ia' ? p.tIa : p.tM, w: Math.max(1, (p[rk] / mx) * 100).toFixed(1) + '%', col: j ? 'var(--barra)' : 'var(--serie)', fw: j ? '500' : '700' })) },
+      claves: C.map(([p], j) => ({ p, pr: j === k ? 'true' : 'false', ir: () => this.setState({ clave: j }) })), resp: C[k][1] };
+  }
+  indicadores(s, I, XX) {
+    const ver = s.ver || 'todos'; const x = XX[s.ind] || XX.oficial; const tm = I.temas.find((t) => t.id === x.tema); const de = (id) => I.inds.filter((k) => k.tema === id); const si = (b) => (b ? 'true' : 'false');
+    const CT = { trabajo: 'Trabajo y sueldos', mercados: 'Riesgo y bolsa', comercio: 'Sector externo', estado: 'Estado y deuda' };
+    const DE = { dolar: 'Seis cotizaciones, el mayorista y las brechas', precios: 'Inflación, los 12 rubros, canastas y UVA', actividad: 'EMAE, industria, construcción y PBI', trabajo: 'Empleo, informalidad, sueldos y pobreza', tasas: 'Lo que pagan y lo que cobran los bancos', bcra: 'Reservas, pesos, depósitos y préstamos', estado: 'Resultado, ingresos, gastos y deuda', comercio: 'Comercio, dólares que entran y salen, balance de pagos', mercados: 'Riesgo país, acciones y bonos' };
+    const out = {
+      secs1: [{ t: 'Todos', pr: si(ver === 'todos'), ir: this.ir('indicadores', { ver: 'todos' }) }].concat(I.temas.map((t) => ({ t: CT[t.id] || t.nom, pr: si(ver === 'tema' && t.id === tm.id), ir: this.abre(de(t.id)[0].id) }))),
+      secs2: [['mov', 'Qué se movió'], ['man', 'Mandatos'], ['tab', 'Tabla']].map(([k, t]) => ({ t, pr: si(ver === k), ir: this.ir('indicadores', { ver: k }) })),
+      vTodos: ver === 'todos', vTema: ver === 'tema', vMov: ver === 'mov', vMan: ver === 'man', vTab: ver === 'tab',
+    };
+    if (ver === 'todos') out.todos = I.temas.map((t) => ({ nom: t.nom, d: DE[t.id], ir: this.abre(de(t.id)[0].id), xs: de(t.id).map((k) => { const a = this.anual(k); return { n: k.cl, v: k.val, col: a.col, t: a.t.replace('= sin cambios', '=').replace(/(US)?\$\s/, '').replace(' M', ''), ir: this.abre(k.id) }; }) }));
+    else if (ver === 'tema') {
+      const gs = []; de(tm.id).forEach((k) => { let g = gs.find((z) => z.n === k.g); if (!g) gs.push(g = { n: k.g, xs: [] }); g.xs.push({ n: k.corto, v: k.val, p: k.pc, ...this.anual(k), ...this.chico(k), pr: si(k.id === x.id), ir: this.abre(k.id) }); });
+      Object.assign(out, { x: this.ficha(x), gr: this.grafico(x, s), esEstado: tm.id === 'estado', esSector: tm.id === 'comercio', esPrecios: tm.id === 'precios', esBolsa: tm.id === 'mercados',
+        t: { tit: 'Todo sobre ' + { dolar: 'el dólar', precios: 'los precios', actividad: 'la actividad', trabajo: 'trabajo y sueldos', tasas: 'las tasas', bcra: 'el Banco Central', estado: 'el Estado y su deuda', comercio: 'el sector externo', mercados: 'riesgo y bolsa' }[tm.id], grs: gs, hayGr: de(tm.id).length > 1, ...(() => { const g = gs.find((z) => z.n === x.g).xs; const j = g.findIndex((z) => z.pr === 'true'); const a = Math.max(0, Math.min(j - 3, g.length - 7)); return { cor: g.slice(a, a + 7), hayCor: g.length > 1, corT: x.g }; })(), hayMas: tm.mas.length > 0, mas: tm.mas.map((m) => ({ t: m.t, nota: m.nota, fu: m.fu, fs: m.filas.map((f) => ({ n: f.n, t: f.t, w: f.w + '%', col: f.c === 'c' ? 'var(--serie)' : 'var(--' + f.c + ')' })) })) } });
+      if (tm.id === 'comercio') out.fl = this.flujo(s, I);
+      if (tm.id === 'estado') out.de = this.deuda(s, I);
+      if (tm.id === 'precios') out.pr = this.precios(s, I.precios);
+      if (tm.id === 'mercados') out.bo = this.bolsa(s, I);
+    } else if (ver === 'mov') {
+      const p = s.per || 'mes', fi = s.mf || 'todo'; const xs = I.inds.filter((k) => k.mov[p]); const cu = (t) => xs.filter((k) => k.mov[p].tono === t).length; const L = { bien: 'b', mal: 'm', neutro: 'n' }; const falta = I.inds.length - xs.length;
+      const NP = { hoy: 'contra el dato anterior', sem: 'contra una semana antes', mes: 'contra un mes antes', anio: 'contra un año antes' }[p];
+      out.mov = { titulo: { hoy: 'Qué se movió desde el dato anterior', sem: 'Qué se movió en la última semana', mes: 'Qué se movió en el último mes', anio: 'Qué se movió en el último año' }[p],
+        resumen: cu('bien') + ' mejoraron, ' + cu('mal') + ' empeoraron y ' + cu('neutro') + ' no cambiaron o dependen de quién seas.' + (falta ? ' Faltan ' + falta + ' que no se publican con esa frecuencia.' : ''),
+        pers: [['hoy', 'Último dato'], ['sem', 'Semana'], ['mes', 'Mes'], ['anio', 'Año']].map(([k, t]) => ({ t, pr: si(p === k), ir: () => this.setState({ per: k }) })),
+        fil: [['todo', 'Todo'], ['bien', 'Mejoró'], ['mal', 'Empeoró'], ['neutro', 'Depende']].map(([k, t]) => ({ t, pr: si(fi === k), ir: () => this.setState({ mf: k }) })),
+        grupos: I.temas.map((t) => ({ nom: t.nom, xs: xs.filter((k) => k.tema === t.id && (fi === 'todo' || k.mov[p].tono === fi)).map((k) => { const m = k.mov[p]; return { corto: k.cl, txt: m.txt.replace('= ', ''), bg: 'var(--' + L[m.tono] + m.n + ')', lab: k.nom + ': ' + m.txt.replace('▲', 'subió').replace('▼', 'bajó').replace('= ', '') + ' ' + NP + (m.pal ? ', ' + m.pal : '') + '. Ver detalle', ir: this.abre(k.id) }; }) })).filter((g) => g.xs.length) };
+    } else if (ver === 'man') {
+      const M = I.mandatos; const m = M.inds.find((k) => k.id === s.man) || M.inds[0]; const vs = m.v.filter((v) => v !== null); const lo = Math.min(0, ...vs), hi = Math.max(0, ...vs); const P = (v) => ((v - lo) / (hi - lo)) * 100;
+      out.man = { t: m.t, nota: m.nota, fu: m.fu, cero: P(0).toFixed(2) + '%', ops: M.inds.map((k) => ({ t: k.c, pr: si(k.id === m.id), ir: () => this.setState({ man: k.id }) })),
+        fs: M.gob.map(([n, a], j) => { const v = m.v[j]; return v === null ? { n, a, l: '0%', w: '0%', v: 'Sin dato', d: m.d[j] } : { n, a, l: Math.min(P(0), P(v)).toFixed(2) + '%', w: Math.max(0.4, Math.abs(P(v) - P(0))).toFixed(2) + '%', v: m.s[j], d: m.d[j] }; }) };
+    } else {
+      const f = this.norm(s.f || '').trim(), te = s.ft || 'todos'; const nom = {}; I.temas.forEach((t) => { nom[t.id] = t.nom; });
+      const fs = I.inds.filter((k) => (te === 'todos' || k.tema === te) && (!f || this.norm(k.nom + ' ' + k.corto + ' ' + nom[k.tema]).includes(f)));
+      out.tab = { q: s.f || '', escribe: (e) => this.setState({ f: e.target.value }), limpia: () => this.setState({ f: '', ft: 'todos' }), hay: fs.length > 0, nada: fs.length === 0, cuenta: fs.length === I.inds.length ? I.inds.length + ' datos de ' + I.temas.length + ' temas. Tocá uno para ver su gráfico, su fuente y qué mide.' : 'Se muestran ' + fs.length + ' de ' + I.inds.length + '.',
+        ops: [['todos', 'Todos']].concat(I.temas.map((t) => [t.id, t.nom])).map(([k, t]) => ({ t, pr: si(te === k), ir: () => this.setState({ ft: k }) })),
+        fs: fs.map((k) => { const a = k.comps[0], b = k.comps[k.comps.length - 1]; return { nom: k.nom, pc: k.pc, val: k.val, t1: a.txt, c1: 'var(--' + a.tono + ')', t2: b.txt, c2: 'var(--' + b.tono + ')', mn: k.mn, mx: k.mx, ir: this.abre(k.id) }; }) };
     }
-    iniciarInstalar();
+    return out;
+  }
+  deuda(s, I) {
+    const X = I.deudaX, so = s.deu === 't'; const BG = ['var(--propio)', 'var(--serie)', 'var(--linea2)', 'var(--tinta)'], CO = ['#0A0F20', 'var(--fondo)', 'var(--tinta)', 'var(--fondo)']; const mil = (v) => this.num(v / 1000, 1) + ' mil M'; const k = s.dp === undefined || s.dp === null || (so && s.dp === 0) ? -1 : s.dp;
+    const ps = X.partes.map(([n, v, d], j) => ({ n, v, d, j })).filter((p) => !so || p.j); const T = so ? X.ter : X.tot; const H = X.hist, hk = s.dh === undefined || s.dh === null ? H.length - 1 : s.dh; const mx = Math.max(...H.map((h) => (so ? h[2] : h[1]))); const h = H[hk]; const pc = (v) => this.num(v, 1) + '%';
+    const sel = X.partes[k];
+    return { intro: X.intro, fecha: X.fecha, h0: H[0][0], h1: H[H.length - 1][0].toLowerCase(), pT: so ? 'false' : 'true', pS: so ? 'true' : 'false', aT: () => this.setState({ deu: 'a', dp: null }), aS: () => this.setState({ deu: 't', dp: null }), val: this.num(T / 1000, 0) + ' mil', uni: 'millones de dólares, el ' + pc(X.pbi[so ? 1 : 0]) + ' de lo que produce el país en un año',
+      txt: sel ? sel[0] + ': US$ ' + this.num(sel[1], 0) + ' millones, ' + this.num((sel[1] / T) * 100, 0) + ' de cada 100. ' + sel[2] : so ? 'Es lo que el Tesoro y el Banco Central les deben a personas, empresas, bancos, fondos y organismos internacionales. Es la que hay que pagar o renovar con alguien de afuera del Estado.' : 'Suma todo lo que emitieron el Tesoro y el Banco Central, incluido lo que está en manos de otros organismos públicos.',
+      ps: ps.map((p) => ({ c: p.v / T > 0.25 ? ['Estado', 'Privados', 'Organismos'][p.j] : '', lab: p.n + ': US$ ' + this.num(p.v, 0) + ' millones', pr: k === p.j ? 'true' : 'false', ir: () => this.setState({ dp: k === p.j ? null : p.j }), w: ((p.v / T) * 100).toFixed(2) + '%', bg: BG[p.j], co: CO[p.j] })),
+      ls: X.partes.map(([n, v, d], j) => ({ n, v: so && !j ? 'no se cuenta' : 'US$ ' + mil(v), d, bg: BG[j], op: so && !j ? '0.6' : '1' })),
+      ha: h[0], ht: so ? pc(h[2]) + ' del PBI con terceros.' : pc(h[1]) + ' del PBI en total; ' + pc(h[2]) + ' con terceros y ' + pc(h[1] - h[2]) + ' dentro del Estado.',
+      hs: H.map((a, j) => ({ lab: a[0] + ': ' + pc(a[1]) + ' en total, ' + pc(a[2]) + ' con terceros', pr: j === hk ? 'true' : 'false', ir: () => this.setState({ dh: j }), h1: so ? '0%' : (((a[1] - a[2]) / mx) * 100).toFixed(1) + '%', h2: ((a[2] / mx) * 100).toFixed(1) + '%' })) };
+  }
+  precios(s, P) {
+    const me = s.medida !== 'ia', k = me ? 1 : 2, pr = P.prom[me ? 0 : 1]; const F = (v) => (v < 0 && /[1-9]/.test(this.num(v, 1)) ? '−' : '') + this.num(v, 1) + '%';
+    const L = (xs) => { const m = Math.max(pr, ...xs.map((r) => Math.abs(r[k]))); return { pr: ((Math.max(0, pr) / m) * 100).toFixed(1) + '%', fs: xs.slice().sort((a, b) => b[k] - a[k]).map((r) => ({ n: r[0], t: F(r[k]), w: Math.max(1, (Math.abs(r[k]) / m) * 100).toFixed(1) + '%', col: r[k] > pr + 0.05 ? 'var(--mal)' : r[k] < pr - 0.05 ? 'var(--bien)' : 'var(--neutro)' })) }; };
+    const ru = L(P.rubros);
+    return { ru, re: L(P.regiones), mes: P.mes + ' ' + P.anio, prom: F(pr), tit: (me ? 'En el mes, lo que más subió fue ' : 'En 12 meses, lo que más subió fue ') + ru.fs[0].n.charAt(0).toLowerCase() + ru.fs[0].n.slice(1), pM: me ? 'true' : 'false', pA: me ? 'false' : 'true', aM: () => this.setState({ medida: 'mes' }), aA: () => this.setState({ medida: 'ia' }) };
+  }
+  bolsa(s, I) {
+    const bon = s.bq === 'b', o = s.bo || 'v', B = this._bonos; const si = (b) => (b ? 'true' : 'false'); const xs = bon ? (B && B.xs) || [] : I.acc; const h = bon ? B && B.h : I.accH;
+    const op = xs.slice().sort((a, b) => b[3] - a[3]); const base = o === 'v' ? op : op.slice(0, 60).sort((a, b) => (o === 's' ? b[2] - a[2] : a[2] - b[2])); const n = s.bt ? base.length : 12;
+    const pide = (k) => () => this.setState(k);
+    return { tit: bon ? 'Bonos y letras, hoy' : 'Acciones argentinas, hoy', pA: si(!bon), pB: si(bon), aA: pide({ bq: 'a', bt: false }), aB: () => { this.traerBonos(); this.setState({ bq: 'b', bt: false }); }, oV: si(o === 'v'), oS: si(o === 's'), oB: si(o === 'b'), aV: pide({ bo: 'v' }), aSu: pide({ bo: 's' }), aBa: pide({ bo: 'b' }),
+      hay: xs.length > 0, mas: base.length > 12, ver: pide({ bt: !s.bt }), verT: s.bt ? 'Ver menos' : 'Ver las ' + base.length,
+      nota: xs.length ? (bon ? 'Precio cada 100 de valor nominal, en la moneda de cada especie. ' : 'Precio en pesos. ') + (o === 'v' ? '' : 'Entre las 60 más operadas. ') + 'Verde subió, rojo bajó en el día. data912, con demora' + (h ? '; consultado ' + h : '') + '. No es una recomendación de inversión.' : bon && !(B && B.falla) ? 'Cargando los precios…' : 'No pudimos traer los precios ahora. Probá de nuevo en unos minutos.',
+      fs: base.slice(0, n).map((a) => { const d = this.dia(a[2]); return { n: (!bon && EMPRESA[a[0]]) || a[0], s: !bon && EMPRESA[a[0]] ? a[0] : '', p: (bon ? '' : '$\u00a0') + this.num(a[1], a[1] < 1000 ? 2 : 0), c: d.t, col: d.col, o: this.num(a[3] / 1e6, 0) }; }) };
   }
 
-  /* ---------- instalar como app ---------- */
+  /* ---------- análisis y noticias ---------- */
 
-  // En Android, Chrome avisa que se puede instalar (beforeinstallprompt) y mostramos un botón propio.
-  // En iPhone no hay aviso: se explica el camino de Safari. Si ya está instalada o se cerró, no aparece.
-  var INSTALAR_KEY = "econochanta:v1:instalar-cerrado";
-  function iniciarInstalar() {
-    var caja = $("instalar"); if (!caja) return;
-    var instalada = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
-    var cerrado = false;
-    try { cerrado = !!localStorage.getItem(INSTALAR_KEY); } catch (e) { /* sin storage */ }
-    if (instalada || cerrado) return;
-    var evento = null, si = $("instalar-si"), como = $("instalar-como");
-    function cerrar() { caja.hidden = true; try { localStorage.setItem(INSTALAR_KEY, "1"); } catch (e) { /* sin storage */ } }
-    $("instalar-no").addEventListener("click", cerrar);
-    window.addEventListener("beforeinstallprompt", function (ev) {
-      ev.preventDefault(); evento = ev;
-      si.hidden = false; caja.hidden = false;
+  // los borradores y las notas programadas solo se ven en la computadora local o con ?borradores
+  notas() {
+    const ver = (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /borradores/.test(location.search)) && !/publico/.test(location.search); const hoy = bsas(Date.now()).slice(0, 10);
+    return (window.EconoAnalisis || []).filter((a) => ver || (a.publicado && (!a.desde || a.desde <= hoy))).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+  }
+  analisis(s) {
+    const hoy = bsas(Date.now()).slice(0, 10); const F = (f) => Number(f.slice(8)) + ' de ' + MESL[Number(f.slice(5, 7)) - 1] + ' de ' + f.slice(0, 4);
+    const cab = (a) => ({ tema: a.tema + (!a.publicado ? ' · borrador' : a.desde > hoy ? ' · se publica el ' + F(a.desde) : ''), fecha: F(a.fecha), min: a.minutos, tit: a.titulo, baj: a.bajada });
+    const N = this.notas(), n = s.nota && N.find((a) => a.id === s.nota); if (!n) return { an: { lista: true, xs: N.map((a) => ({ ...cab(a), h: '#analisis/' + a.id })) } };
+    const bs = n.bloques.map((b) => {
+      if (b.t === 'h') return { h: b.x }; if (b.t === 'p') return { p: b.x.split('**').map((z, i) => (i % 2 ? { f: z } : { t: z })) }; if (b.t === 'aviso') return { av: b.x };
+      if (b.t === 'datos') { const ids = [...new Set(b.ids.map((i) => ID_NUEVO[i] || i))].filter((i) => this._x[i]); return { h: b.titulo, nota: b.nota || '', ds: ids.map((i) => { const x = this._x[i], c = x.comps[x.comps.length - 1]; return { n: x.nom, p: x.pc, v: x.val, t: c.txt, col: 'var(--' + c.tono + ')', ir: this.abre(i) }; }) }; }
+      if (b.t === 'quien') return { h: b.titulo, gs: b.grupos, matiz: b.matiz || '' }; if (b.t === 'mirar') return { h: 'Qué mirar', l: b.l }; if (b.t === 'fuentes') return { h: 'Fuentes', fs: b.l.filter((f) => /^https?:/.test(f.u)) }; return {};
     });
-    si.addEventListener("click", function () {
-      if (!evento) return;
-      evento.prompt();
-      evento.userChoice.then(function (r) { if (r.outcome === "accepted") cerrar(); evento = null; si.hidden = true; });
-    });
-    window.addEventListener("appinstalled", cerrar);
-    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    if (ios) {
-      como.textContent = "En Safari, tocá Compartir (el cuadrado con la flecha) y elegí “Agregar a inicio”. Se abre a pantalla completa, como una app.";
-      caja.hidden = false;
-    }
+    return { an: { nota: true, n: { ...cab(n), bs } } };
+  }
+  noticias(s) {
+    const n = this._noti, te = s.nt || 'todos', me = s.nm || 'todos'; const si = (b) => (b ? 'true' : 'false');
+    if (!n || !n.items.length) return { no: { sub: n ? 'No pudimos traer los titulares. Probá de nuevo en unos minutos.' : 'Cargando los titulares…', temas: [], medios: [], xs: [], nota: '' } };
+    const nom = {}; n.temas.forEach((t) => { nom[t.id] = t.label; }); const V = n.items.filter((x) => /^https?:/i.test(x.url || '')); const xs = V.filter((x) => (te === 'todos' || x.tema === te) && (me === 'todos' || x.medio === me)); const top = s.nn || 25;
+    const hace = (f) => { const m = Math.max(0, Math.round((Date.now() - Date.parse(f)) / 60000)); return m < 60 ? 'hace ' + m + ' min' : m < 1440 ? 'hace ' + Math.round(m / 60) + ' h' : m < 2880 ? 'hace 1 día' : 'hace ' + Math.floor(m / 1440) + ' días'; };
+    const op = (k, act, l) => l.map(([id, t]) => ({ t, pr: si(act === id), ir: () => this.setState({ [k]: id, nn: 25 }) }));
+    return { no: { sub: xs.length === 1 ? '1 titular.' : xs.length + ' titulares de economía de los últimos días. Se abren en el sitio de cada medio.', temas: op('nt', te, [['todos', 'Todos los temas']].concat(n.temas.filter((t) => V.some((x) => x.tema === t.id)).map((t) => [t.id, t.label]))), medios: op('nm', me, [['todos', 'Todos los medios']].concat([...new Set(V.map((x) => x.medio))].map((m) => [m, m]))),
+      xs: xs.slice(0, top).map((x) => ({ u: x.url, m: x.medio, h: hace(x.fecha), t: x.titulo, tema: nom[x.tema] || '' })), mas: xs.length > top, ver: () => this.setState({ nn: top + 25 }), nota: 'El tema se asigna por palabras del título. Actualizado ' + hace(n.actualizado) + '.' } };
   }
 
-  // Si el arranque falla, casi siempre es porque el navegador mezcló archivos de dos versiones
-  // (la página nueva con un script viejo guardado, o al revés). Se baja de nuevo la página sin
-  // caché, se borran las copias del service worker y se recarga una sola vez por sesión.
-  function recuperar(err) {
-    var KEY = "econochanta:recuperado";
-    try { if (sessionStorage.getItem(KEY)) throw err; sessionStorage.setItem(KEY, "1"); } catch (e) { throw err; }
-    var limpiar = window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }) : Promise.resolve();
-    Promise.all([limpiar, fetch("index.html", { cache: "reload" }).catch(function () {})]).then(function () { location.reload(); });
+  /* ---------- fuentes ---------- */
+
+  fuentes(I) {
+    const L = (d) => I.inds.filter((x) => x.dirr === d).map((x) => x.nom).join(', ') + '.';
+    return { crit: [['Mejor si sube', L(1), 'var(--bien)'], ['Mejor si baja', L(-1), 'var(--bien)'], ['Depende de quién seas', L(0), 'var(--neutro)']].map(([t, xs, col]) => ({ t, xs, col })),
+      fues: [
+        ['INDEC', 'https://www.indec.gob.ar', 'Precios, canastas, actividad, industria, trabajo, sueldos, pobreza y comercio exterior.'],
+        ['Banco Central (BCRA)', 'https://www.bcra.gob.ar', 'Reservas, base monetaria, depósitos, préstamos, tasas, dólar mayorista y deuda propia del Central.'],
+        ['BCRA, Indicadores cambiarios', 'https://www.bcra.gob.ar', 'Dólares que entran y salen por el mercado de cambios, mes a mes. Datos provisorios: el último mes cargado es ' + I.flujo.meses[I.flujo.meses.length - 1][0].replace(' ', ' de ') + '.'],
+        ['Secretaría de Finanzas', 'https://www.argentina.gob.ar/economia/finanzas', 'Deuda del Tesoro: a quién le debe, cuándo vence y cuánto pesa sobre el PBI.'],
+        ['datos.gob.ar', 'https://datos.gob.ar', 'Series de la Secretaría de Hacienda, ARCA, ANSES y el Consejo del Salario.'],
+        ['DolarAPI', 'https://dolarapi.com', 'Cotizaciones del dólar durante el día. No es una fuente oficial.'],
+        ['ArgentinaDatos', 'https://argentinadatos.com', 'Historia del dólar y riesgo país. No es una fuente oficial; el riesgo país lo calcula J.P. Morgan.'],
+        ['data912', 'https://data912.com', 'Acciones y bonos, con demora. No es una fuente oficial.'],
+        ['INE Uruguay', 'https://www.gub.uy/instituto-nacional-estadistica', 'Inflación de Uruguay. Se carga a mano: el último mes es el que dice la comparación.'],
+        ['IBGE', 'https://www.ibge.gov.br', 'Inflación de Brasil (IPCA). Se carga a mano.'],
+        ['INE Chile', 'https://www.ine.gob.cl', 'Inflación de Chile. Se carga a mano.'],
+      ].map(([n, u, d]) => ({ n, u, d })) };
   }
-  try { init(); } catch (err) { recuperar(err); }
+}
+
+/* ---------- arranque ---------- */
+
+const app = new App();
+history.scrollRestoration = "manual";
+
+function falla() {
+  const c = document.getElementById("carga"); if (!c) return;
+  c.textContent = "No pudimos cargar los datos. Revisá tu conexión. ";
+  const b = document.createElement("button"); b.type = "button"; b.className = "enl"; b.textContent = "Probar de nuevo"; b.onclick = () => { c.textContent = "Cargando los datos…"; arrancar(); }; c.appendChild(b);
+}
+// Si la página y los scripts quedaron de versiones distintas (caché del navegador), se limpia y se recarga una sola vez.
+function recuperar(err) {
+  console.error(err);
+  try { if (sessionStorage.getItem("econochanta:recuperado")) return falla(); sessionStorage.setItem("econochanta:recuperado", "1"); } catch (e) { return falla(); }
+  const limpiar = window.caches ? caches.keys().then((ks) => Promise.all(ks.map((k) => caches.delete(k)))) : Promise.resolve();
+  Promise.all([limpiar, fetch("index.html", { cache: "reload" }).catch(() => {})]).then(() => location.reload());
+}
+function arrancar() {
+  app.traer().then(() => {
+    try { app.alNavegar(); } catch (e) { return recuperar(e); }
+    window.addEventListener("hashchange", () => app.alNavegar());
+    const toca = () => { if (!document.hidden && Date.now() - app._t >= CADA_MS) app.refrescar().catch(() => {}); };
+    setInterval(toca, 30000); document.addEventListener("visibilitychange", toca);
+    document.addEventListener("keydown", (e) => { if ((e.key === "k" && (e.ctrlKey || e.metaKey)) || (e.key === "/" && !/INPUT|TEXTAREA/.test(e.target.tagName))) { e.preventDefault(); app.setState({ busca: true, q: "" }); app.foco("q"); } });
+  }, falla);
+}
+if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => { try { if (localStorage.getItem(KEY_TEMA)) return; } catch (x) { /* sin storage */ } document.documentElement.className = e.matches ? "oscuro" : "claro"; app.render(); });
+document.querySelector(".salto").addEventListener("click", (e) => { e.preventDefault(); const m = document.getElementById("main"); if (m) { m.focus(); m.scrollIntoView(); } });
+arrancar();
+if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {}));
 })();

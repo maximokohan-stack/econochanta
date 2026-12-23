@@ -2,13 +2,13 @@
   "id": "./",
   "name": "Econochanta",
   "short_name": "Econochanta",
-  "description": "La economía argentina filtrada por lo que vos tenés. Sin chamuyo.",
+  "description": "Los datos de la economía argentina, explicados, con su fecha y su fuente.",
   "lang": "es-AR",
   "start_url": "./index.html#inicio",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#090d1a",
-  "theme_color": "#090d1a",
+  "background_color": "#0D1B45",
+  "theme_color": "#081231",
   "icons": [
     {
       "src": "assets/icon-192.png",

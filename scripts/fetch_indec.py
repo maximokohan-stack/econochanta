@@ -3,7 +3,7 @@
 Necesita el token en la variable de entorno INDEC_TOKEN (en GitHub: secreto del repositorio).
 El token nunca se escribe en el archivo de salida: la web solo lee data/indec.json.
 
-Cada serie queda con el mismo nombre que usa la web (series.js), asi la web puede completar
+Cada serie queda con el mismo nombre que en scripts/catalogo.json, asi la web puede completar
 con estos puntos los meses que datos.gob.ar todavia no publico.
 """
 import calendar

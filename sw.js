@@ -4,10 +4,10 @@
  * (CSS y scripts). Así el HTML nuevo siempre pide los archivos nuevos, aunque el
  * navegador tenga guardados los viejos (GitHub Pages los deja 10 minutos en caché).
  */
-var V = "35";
+var V = "36";
 var VERSION = "econochanta-v" + V;
-var ARCHIVOS = ["styles.css", "data.js", "api.js", "series.js", "charts.js", "glosario.js", "analisis.js", "lectura.js", "mandatos.js", "tablero.js", "secciones.js", "cinta.js", "tarjetas.js", "deuda.js", "app.js"];
-var SHELL = ["./", "index.html", "manifest.webmanifest", "assets/icon.svg", "assets/icon-192.png", "assets/icon-512.png"]
+var ARCHIVOS = ["styles.css", "motor.js", "glosario.js", "analisis.js", "app.js"];
+var SHELL = ["./", "index.html", "manifest.webmanifest", "assets/icon.svg", "assets/icon-192.png", "assets/icon-512.png", "data/indicadores.json"]
   .concat(ARCHIVOS.map(function (f) { return f + "?v=" + V; }));
 
 self.addEventListener("install", function (e) {

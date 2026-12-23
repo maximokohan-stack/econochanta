@@ -1,8 +1,8 @@
 name: Armar resumen de datos
 
-# Arma data/resumen.json con todas las series ya recortadas, para que la web abra con un solo
-# pedido. Cada hora, de 8 a 23 hs de Buenos Aires (UTC-3). No necesita claves.
-# Si el archivo tiene mas de 3 horas (12 para las series mensuales), la web pide cada serie a su fuente.
+# Baja las series (data/resumen.json) y arma con ellas data/indicadores.json, que es lo que lee la web.
+# Cada hora, de 8 a 23 hs de Buenos Aires (UTC-3). No necesita claves.
+# Si una fuente falla, se conserva el ultimo dato real con su fecha.
 on:
   schedule:
     - cron: "40 11-23 * * *"
@@ -25,11 +25,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/build_resumen.py
+      - run: python scripts/build_indicadores.py
       - name: Guardar cambios
         run: |
           git config user.name "econochanta-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/resumen.json
+          git add data/resumen.json data/indicadores.json data/cambios.json
           git diff --staged --quiet && exit 0
           git commit -m "Actualizar resumen de datos"
           git pull --rebase origin main
