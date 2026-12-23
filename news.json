@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:50:52.454194Z",
+ "actualizado": "2026-12-23T05:29:15.264717Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,10 +60,24 @@
  ],
  "items": [
   {
+   "titulo": "El modelo no se toca: Milei rechaza aflojar el ajuste y confía en su blindaje anti corrida",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/politica/473127-milei-rechaza-aflojar-el-ajuste-y-confia-en-su-blindaje-de-dolares-anti-corrida",
+   "fecha": "2026-12-23T02:52:00Z",
+   "tema": "politica"
+  },
+  {
    "titulo": "El Gobierno concretó la venta de AySA por u$s340 millones",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895",
    "fecha": "2026-12-23T01:10:55Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
+   "fecha": "2026-12-23T00:56:00Z",
    "tema": "politica"
   },
   {
@@ -814,20 +828,6 @@
    "url": "https://www.iprofesional.com/finanzas/472823-prestamos-para-jubilados-banco-nacion-provincia-y-bbva-ofrecen-hasta-70-millones",
    "fecha": "2026-12-22T12:47:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Cierra el reempadronamiento para los subsidios energéticos a clubes de barrio",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/473000-cierra-el-reempadronamiento-para-los-subsidios-energeticos-a-clubes-de-barrio",
-   "fecha": "2026-12-22T12:22:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Deuda: el Gobierno aprobó un crédito de hasta u$s250 millones con la CAF",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-gobierno-aprobo-un-prestamo-la-caf-us250-millones-n6358427",
-   "fecha": "2026-12-22T12:04:00Z",
-   "tema": "politica"
   }
  ]
 }
