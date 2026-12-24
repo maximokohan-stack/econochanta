@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:41:07.567745Z",
+ "actualizado": "2026-12-24T02:01:25.820289Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,11 +60,165 @@
  ],
  "items": [
   {
+   "titulo": "RDEco: por qué crece la brecha entre los sectores más ricos y los más pobres",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-crece-la-brecha-entre-los-sectores-mas-ricos-y-los-mas-pobres-a8ajh9x951H5",
+   "fecha": "2026-12-23T23:37:47Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "RDEco: qué cambió con los programas sociales de Milei y cuáles son las dudas sobre sus resultados",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-que-cambio-con-los-programas-sociales-de-milei-y-cuales-son-las-dudas-sobre-sus-resultados-aXVSb8n73N2x",
+   "fecha": "2026-12-23T23:23:13Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Navidad en la fábrica: los trabajadores de Pauny recibirán $263.000 cada uno y siguen con una ocupación pacífica",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/navidad-en-la-fabrica-los-trabajadores-de-pauny-recibiran-263000-cada-uno-y-siguen-con-una-ocupacion-nid23122026/",
+   "fecha": "2026-12-23T23:22:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "RDEco: Sergio Chouza cuestionó la medición de la inflación y advirtió sobre su impacto en los salarios",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-sergio-chouza-cuestiono-la-medicion-de-la-inflacion-y-advirtio-sobre-su-impacto-en-los-salarios-awxRm7s5kgng",
+   "fecha": "2026-12-23T23:20:31Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "RDEco: la inflación se desacelera, pero las condiciones de vida de los hogares siguen deteriorándose",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-la-inflacion-se-desacelera-pero-las-condiciones-de-vida-de-los-hogares-siguen-deteriorandose-aTI9b9c4Ezqs",
+   "fecha": "2026-12-23T23:18:19Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "RDEco: advierten que uno de cada dos hogares argentinos recurre a préstamos, ahorros o venta de pertenencias para llegar a fin de mes",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-advierten-que-uno-de-cada-dos-hogares-argentinos-recurre-a-prestamos-ahorros-o-venta-de-pertenencias-para-llegar-a-fin-de-mes-aLJtg4i98k06",
+   "fecha": "2026-12-23T23:15:59Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "RDEco: economistas debatieron el costo del atraso cambiario sobre la producción y la competitividad",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-economistas-debatieron-el-costo-del-atraso-cambiario-sobre-la-produccion-y-la-competitividad-axgRj2J6uyfn",
+   "fecha": "2026-12-23T23:11:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los periodistas Gorodisch y Mavilian lanzaron un libro sobre educación financiera y planificación para la jubilación",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/los-periodistas-gorodisch-y-mavilian-lanzaron-un-libro-sobre-educacion-financiera-y-planificacion-para-la-jubilacion-aD7ha1M5DY51",
+   "fecha": "2026-12-23T22:56:37Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La provincia de Buenos Aires le reclamó a Nación avales para tomar créditos internacionales por US$1530 millones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-provincia-de-buenos-aires-le-reclamo-a-nacion-avales-para-tomar-creditos-internacionales-por-nid23122026/",
+   "fecha": "2026-12-23T22:52:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“Es muy grotesco”: denuncian el ingreso de 150 millones de huevos de contrabando desde Bolivia",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/es-muy-grotesco-denuncian-el-ingreso-de-150-millones-de-huevos-de-contrabando-desde-bolivia-nid23122026/",
+   "fecha": "2026-12-23T22:52:14Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las importaciones de carne vacuna crecieron 72% en lo que va del año y alcanzaron un máximo en la era Milei",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/las-importaciones-de-carne-vacuna-crecieron-72-en-lo-que-va-del-ano-y-alcanzaron-el-maximo-en-la-era-milei-aQvNF6d5IYcc",
+   "fecha": "2026-12-23T22:51:37Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Recompra con Estados Unidos y swap con China: las aclaraciones del Gobierno sobre los pagos de la deuda en 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/recompra-con-estados-unidos-y-swap-con-china-las-aclaraciones-del-gobierno-sobre-los-pagos-de-la-nid23122026/",
+   "fecha": "2026-12-23T22:45:34Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Qué pasó con el poder de compra de las jubilaciones de la Anses desde que asumió Javier Milei",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-paso-con-el-poder-de-compra-de-las-jubilaciones-de-la-anses-desde-que-asumio-javier-milei-nid23122026/",
+   "fecha": "2026-12-23T22:45:17Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Sergio Chouza cuestionó en RDEco la política cambiaria de Milei: \"Me parece uno de los puntos más flojos”",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/sergio-chouza-cuestiono-en-rdeco-la-politica-cambiaria-de-milei-me-parece-uno-de-los-puntos-mas-flojos-aDghi2d7y5HX",
+   "fecha": "2026-12-23T22:22:04Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "RDEco: cómo podrían afectar a la industria argentina los acuerdos comerciales entre Brasil y México",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-como-podrian-afectar-a-la-industria-argentina-los-acuerdos-comerciales-entre-brasil-y-mexico-apwOu0B7ygwc",
+   "fecha": "2026-12-23T22:14:29Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La desigualdad volvió a crecer en la era Milei: el sector rico gana 15 veces más que el pobre",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS",
+   "fecha": "2026-12-23T22:00:10Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas cortaron la racha alcista",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-cortaron-la-racha-alcista/",
+   "fecha": "2026-12-23T21:49:47Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Nuevo RIGI para minería de cobre: solicitaron el ingreso al régimen del proyecto Taca Taca con una inversión de USD 5.600 millones",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/nuevo-rigi-para-mineria-de-cobre-solicitaron-el-ingreso-al-regimen-del-proyecto-taca-taca-con-una-inversion-de-usd-5600-millones/",
+   "fecha": "2026-12-23T21:49:11Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Usar la tarjeta de Mercado Pago afuera sale muy caro: aplica un dólar de $1.800",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/470660-si-usas-la-tarjeta-de-mercado-pago-afuera-te-aplican-un-dolar-de-1800-pesos",
+   "fecha": "2026-12-23T21:46:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El consumo cayó 0,3% en noviembre y se contrajo casi 2% en doce meses, según la entidad que agrupa a los comerciantes",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/23/el-consumo-cayo-03-en-noviembre-y-se-contrajo-casi-2-en-doce-meses-segun-la-entidad-que-agrupa-a-los-comerciantes/",
+   "fecha": "2026-12-23T21:40:12Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Qué dice la City sobre el muro de u$s120.000 M que Milei dice tener para frenar corrida",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
+   "fecha": "2026-12-23T21:38:00Z",
+   "tema": "politica"
+  },
+  {
    "titulo": "Miles de hectáreas: designaron al funcionario que manejará una de las estancias más lujosas que tenía Lázaro Báez",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/designaron-al-funcionario-que-manejara-una-de-las-estancias-mas-lujosas-que-tenia-lazaro-baez-nid23122026/",
    "fecha": "2026-12-23T21:35:12Z",
    "tema": "otros"
+  },
+  {
+   "titulo": "Salta tendrá una Inversión récord en cobre por u$s5.600 millones bajo el RIGI",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/energia/473231-salta-tendra-una-inversion-record-en-cobre-por-us5-600-millones-bajo-el-rigi",
+   "fecha": "2026-12-23T21:33:00Z",
+   "tema": "empresas"
   },
   {
    "titulo": "Más presión sobre las pymes: ARCA fiscaliza retenciones a las exportaciones de servicios entre 2019 y 2021",
@@ -431,46 +585,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "RIGI: aprobaron un proyecto por US$1068 millones para el desarrollo de dos áreas de Vaca Muerta",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/rigi-aprobaron-un-proyecto-por-us1068-millones-para-el-desarrollo-de-dos-areas-de-vaca-muerta-nid23122026/",
-   "fecha": "2026-12-23T16:02:23Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "El índice de inflación preferido por la Reserva Federal alcanzó el 3,8% en noviembre, su nivel más alto en tres años",
    "medio": "Infobae",
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-indice-de-inflacion-preferido-por-la-reserva-federal-alcanzo-el-38-en-noviembre-su-nivel-mas-alto-en-tres-anos/",
    "fecha": "2026-12-23T15:44:13Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "La Universidad Di Tella estimó que la pobreza subió al 33,1% y se aceleró hacia fin de año",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-universidad-di-tella-estimo-que-la-pobreza-subio-al-331-y-se-acelero-hacia-fin-de-ano-abY881g5T6iy",
-   "fecha": "2026-12-23T15:24:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "A dos años de su creación, derogaron por ley un sistema especial de jubilaciones para profesionales",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/a-solo-dos-anos-de-su-creacion-derogaron-por-ley-en-salta-un-sistema-especial-de-jubilaciones-para-nid23122026/",
-   "fecha": "2026-12-23T15:20:53Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El impacto de la IA agéntica en el trabajo: por qué decimos que este fue el año de la soledad acompañada",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/el-impacto-de-la-ia-agentica-en-el-trabajo-por-que-decimos-que-este-fue-el-ano-de-la-soledad-nid23122026/",
-   "fecha": "2026-12-23T15:18:36Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Encuesta: retrocedió un 17% la confianza del campo y para la mitad de los productores las políticas de Milei para el sector no cumplieron sus expectativas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/encuesta-retrocedio-un-17-la-confianza-del-campo-y-para-la-mitad-de-los-productores-las-politicas-de-nid23122026/",
-   "fecha": "2026-12-23T15:15:08Z",
-   "tema": "politica"
   },
   {
    "titulo": "Cae la confianza del campo y crece el desencanto con Javier Milei: las expectativas de inversión retroceden un 30%",
@@ -492,27 +611,6 @@
    "url": "https://www.ambito.com/economia/papas-fritas-ataudes-autos-un-segundo-shock-chino-alarma-europa-n6359063",
    "fecha": "2026-12-23T15:06:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Mercado inmobiliario: las claves de la recuperación y qué puede pasar en 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/mercado-inmobiliario-las-claves-de-la-recuperacion-y-que-puede-pasar-en-2027-aeese4J7hqEX",
-   "fecha": "2026-12-23T15:01:25Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Vienen unos años de salvaje Oeste”. La oleada de ciberataques provoca peligros aún desconocidos",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/vienen-unos-anos-de-salvaje-oeste-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-nid23122026/",
-   "fecha": "2026-12-23T15:01:24Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Salario de los carniceros en diciembre 2026: cuánto cobran por hora, por mes y con presentismo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/salario-de-los-carniceros-en-diciembre-2026-escalas-y-presentismo-a50-jsm-a7gnm7b7tNV2",
-   "fecha": "2026-12-23T14:58:43Z",
-   "tema": "actividad"
   },
   {
    "titulo": "¿Habrá bancos el 24 y el 31 de diciembre? Las dudas y definiciones sobre la atención al público en las fiestas",
@@ -578,13 +676,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "\"La tarea de un jardinero”: la analogía de Sturzenegger para explicar la \"poda\" de 127 cargos en Economía",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-tarea-de-un-jardinero-la-analogia-de-sturzenegger-para-explicar-la-poda-de-127-cargos-en-economia-a6B4K8T2fS9V",
-   "fecha": "2026-12-23T14:19:41Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La pobreza volvió a subir y alcanzó el 36,2%, según la Universidad Di Tella",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/la-pobreza-volvio-subir-y-alcanzo-el-362-octubre-y-noviembre-segun-la-universidad-di-tella-n6359037",
@@ -634,13 +725,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Tras dos postergaciones, el Gobierno cerró la privatización de AySA por US$ 340 millones y la empresa tiene nuevo CEO",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/tras-dos-postergaciones-el-gobierno-cerro-la-privatizacion-de-aysa-por-us-340-millones-aHFck8k50HUb",
-   "fecha": "2026-12-23T13:18:57Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "La pobreza repuntó y afecta a uno de cada tres argentinos, según la Universidad Di Tella",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/473168-pobreza-argentina-subio-36-por-ciento-octubre-y-noviembre-2026",
@@ -683,13 +767,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "El Gobierno aprobó otro RIGI en Vaca Muerta por USD 1.068 millones",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-gobierno-aprobo-otro-rigi-en-vaca-muerta-por-usd-1.068-millones-aea8Y3l6191o",
-   "fecha": "2026-12-23T12:47:11Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "El Gobierno aplazó hasta febrero de 2027 los aumentos impositivos a la nafta y el gasoil",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/energia/473162-el-gobierno-posterga-hasta-febrero-de-2027-impuestos-a-nafta-y-gasoil",
@@ -702,13 +779,6 @@
    "url": "https://www.iprofesional.com/actualidad/473158-grimoldi-lanzo-rebajas-con-descuentos-que-llegan-hasta-el-40-por-ciento-en-calzado",
    "fecha": "2026-12-23T12:13:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Se duplicó la cantidad de productores agropecuarios que consideran que el Gobierno no cumplió sus expectativas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/se-duplico-la-cantidad-de-productores-agropecuarios-que-consideran-que-el-gobierno-no-cumplio-sus-expectativas-aMash2y8M6Qj",
-   "fecha": "2026-12-23T12:03:53Z",
-   "tema": "politica"
   },
   {
    "titulo": "Cuánto debe ganar una familia para formar parte del 10% más rico de la Ciudad de Buenos Aires",
@@ -732,13 +802,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Cuál es el último día para pagar a las empleadas domésticas el aguinaldo en diciembre de 2026",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/cual-es-el-ultimo-dia-para-pagar-a-las-empleadas-domesticas-el-aguinaldo-en-diciembre-de-2026/",
-   "fecha": "2026-12-23T11:34:32Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Brasil: el nuevo ministro de Hacienda presentará su equipo y el mercado busca señales sobre el rumbo fiscal",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/brasil-el-nuevo-ministro-hacienda-presentara-su-equipo-y-el-mercado-busca-senales-el-rumbo-fiscal-n6358944",
@@ -753,20 +816,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Martín Varsavsky y su receta para el campo mendocino: cinco cambios para recuperar la rentabilidad",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/martin-varsavsky-y-su-receta-para-el-campo-mendocino-cinco-cambios-para-recuperar-la-rentabilidad-aiRoQ0F1SJDQ",
-   "fecha": "2026-12-23T10:57:56Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Antes de Navidad, ANSES termina de pagar las jubilaciones, pensiones y el aguinaldo",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/antes-de-navidad-anses-termina-de-pagar-las-jubilaciones-pensiones-y-el-aguinaldo-aESxS1o1kTww",
-   "fecha": "2026-12-23T10:26:58Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Diálogos de Wall Street: ¿peligra el rally de Navidad por la ofensiva contra los chips y una Fed más agresiva?",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/dialogos-wall-street-peligra-el-rally-navidad-la-ofensiva-contra-los-chips-y-una-fed-mas-agresiva-n6358840",
@@ -779,55 +828,6 @@
    "url": "https://www.ambito.com/economia/la-inversion-privada-se-hundio-168-inicios-2025-su-mayor-caida-dos-decadas-que-esperar-2027-n6358766",
    "fecha": "2026-12-23T10:00:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "El modelo no se toca: Milei rechaza aflojar el ajuste y confía en su blindaje anti corrida",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/politica/473127-milei-rechaza-aflojar-el-ajuste-y-confia-en-su-blindaje-de-dolares-anti-corrida",
-   "fecha": "2026-12-23T10:00:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Tras el dato de actividad económica de octubre, las consultoras recortaron sus estimaciones para 2026",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/tras-el-dato-de-actividad-economica-de-octubre-las-consultoras-recortaron-sus-estimaciones-para-2026-asUFa2C7upXe",
-   "fecha": "2026-12-23T10:00:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Inteligencia artificial y principalidad: ¿el fin de las aplicaciones financieras en nuestros celulares?",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/23/inteligencia-artificial-y-principalidad-el-fin-de-las-aplicaciones-financieras-en-nuestros-celulares/",
-   "fecha": "2026-12-23T09:38:42Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "ANSES: quiénes cobran hoy, miércoles 23 de diciembre de 2026",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/anses-quienes-cobran-hoy-miercoles-23-de-diciembre-de-2026/",
-   "fecha": "2026-12-23T09:00:01Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El puente chino de Caputo: el swap salva enero, pero el mercado teme que Beijing cobre primero",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-puente-chino-de-caputo-el-swap-salva-enero-pero-el-mercado-teme-que-beijing-cobre-primero-amlhc4k5lMjE",
-   "fecha": "2026-12-23T08:25:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
-   "fecha": "2026-12-23T03:06:10Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El Gobierno concretó la venta de AySA por u$s340 millones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895",
-   "fecha": "2026-12-23T01:22:43Z",
-   "tema": "politica"
   }
  ]
 }
