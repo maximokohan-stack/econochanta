@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:01:25.820289Z",
+ "actualizado": "2026-12-24T05:33:00.521437Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,55 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El Banco Central cierra 2026 con compra récord de dólares, pero una gran incógnita se cierne sobre el año electoral",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/el-banco-central-cierra-2026-con-compra-record-de-dolares-pero-una-gran-incognita-se-cierne-sobre-el-ano-electoral/",
+   "fecha": "2026-12-24T04:59:13Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "A días del inicio del año electoral, cómo está compuesto el “muro” del Gobierno para calmar el mercado en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/a-dias-del-inicio-del-ano-electoral-como-esta-compuesto-el-muro-del-gobierno-para-calmar-el-mercado-en-2027/",
+   "fecha": "2026-12-24T04:58:53Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Este año llegaron 81 modelos al mercado local: cuáles fueron los 10 nuevos autos más vendidos en la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/este-ano-llegaron-81-modelos-al-mercado-local-cuales-fueron-los-10-nuevos-autos-mas-vendidos-en-la-argentina/",
+   "fecha": "2026-12-24T04:58:36Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El BCRA lanzó una moneda conmemorativa de uno de los destinos más populares del país: cómo es y dónde conseguirla",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/el-bcra-lanzo-una-moneda-conmemorativa-de-uno-de-los-destinos-mas-populares-del-pais-como-es-y-donde-conseguirla/",
+   "fecha": "2026-12-24T04:58:09Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cuánto cobrarán los jubilados de la mínima con bono incluido en enero de 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/cuanto-cobraran-los-jubilados-de-la-minima-con-bono-incluido-en-enero-de-2027/",
+   "fecha": "2026-12-24T04:57:52Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "¿Pasó la volatilidad del riesgo país?: las señales del mercado entre la cautela y la recuperación de los bonos",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/24/paso-la-volatilidad-del-riesgo-pais-las-senales-del-mercado-entre-la-cautela-y-la-recuperacion-de-los-bonos/",
+   "fecha": "2026-12-24T04:57:30Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
+   "fecha": "2026-12-24T03:00:00Z",
+   "tema": "politica"
+  },
   {
    "titulo": "RDEco: por qué crece la brecha entre los sectores más ricos y los más pobres",
    "medio": "Perfil",
@@ -641,13 +690,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Encuesta: qué harán con su dinero los usuarios financieros cuando Mercado Pago se convierta en banco",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/encuesta-que-haran-con-su-dinero-los-usuarios-financieros-cuando-mercado-pago-se-convierta-en-banco/",
-   "fecha": "2026-12-23T14:26:59Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Nuevos sueldos 2027 para gastronómicos y trabajadores de comedores negociados en paritarias",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/management/473184-paritarias-nuevos-sueldos-2027-para-gastronomicos-y-trabajadores-de-comedores",
@@ -660,13 +702,6 @@
    "url": "https://www.iprofesional.com/management/473027-paritarias-los-tres-gremios-que-cerraron-mayor-aumento-de-sueldo-para-enero-2027",
    "fecha": "2026-12-23T14:23:00Z",
    "tema": "inflacion"
-  },
-  {
-   "titulo": "El Bitcoin rebotó un 4% después de una investigación que minimiza la amenaza de la computación cuántica",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/el-bitcoin-reboto-un-4-despues-de-una-investigacion-que-minimiza-la-amenaza-de-la-computacion-cuantica/",
-   "fecha": "2026-12-23T14:21:25Z",
-   "tema": "mercados"
   },
   {
    "titulo": "Desigualdad en CABA: el 20% de los hogares más ricos concentra casi la mitad de los ingresos",
@@ -702,13 +737,6 @@
    "url": "https://www.iprofesional.com/economia/473172-cuanto-hay-que-ganar-para-estar-entre-10-por-ciento-mas-rico-caba",
    "fecha": "2026-12-23T13:39:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "Cómo se cargarán los autos eléctricos e híbridos en los edificios con cocheras: qué dice una nueva ley porteña",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/22/como-se-cargaran-los-autos-electricos-e-hibridos-en-los-edificios-con-cocheras-que-dice-una-nueva-ley-portena/",
-   "fecha": "2026-12-23T13:35:08Z",
-   "tema": "politica"
   },
   {
    "titulo": "Créditos UVA: por qué financiar una vivienda hoy es más conveniente que hace un año",
@@ -781,27 +809,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Cuánto debe ganar una familia para formar parte del 10% más rico de la Ciudad de Buenos Aires",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/cuanto-debe-ganar-una-familia-para-formar-parte-del-10-mas-rico-de-la-ciudad-de-buenos-aires/",
-   "fecha": "2026-12-23T11:52:28Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La industria automotriz caerá un 12% en 2026 y las fábricas vendieron casi 95.000 unidades menos: ganadores y perdedores",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/la-industria-automotriz-caera-un-12-en-2026-y-las-fabricas-vendieron-casi-95000-unidades-menos-ganadores-y-perdedores/",
-   "fecha": "2026-12-23T11:51:50Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Cambios en los seguros de autos: cómo son los nuevos criterios para la destrucción total, las reparaciones y las indemnizaciones",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/23/cambios-en-los-seguros-de-autos-como-son-los-nuevos-criterios-para-la-destruccion-total-las-reparaciones-y-las-indemnizaciones/",
-   "fecha": "2026-12-23T11:36:09Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Brasil: el nuevo ministro de Hacienda presentará su equipo y el mercado busca señales sobre el rumbo fiscal",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/brasil-el-nuevo-ministro-hacienda-presentara-su-equipo-y-el-mercado-busca-senales-el-rumbo-fiscal-n6358944",
@@ -821,13 +828,6 @@
    "url": "https://www.ambito.com/economia/dialogos-wall-street-peligra-el-rally-navidad-la-ofensiva-contra-los-chips-y-una-fed-mas-agresiva-n6358840",
    "fecha": "2026-12-23T10:00:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "La inversión privada se hundió 16,8% desde inicios de 2025, su mayor caída en dos décadas: qué esperar en 2027",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-inversion-privada-se-hundio-168-inicios-2025-su-mayor-caida-dos-decadas-que-esperar-2027-n6358766",
-   "fecha": "2026-12-23T10:00:00Z",
-   "tema": "empresas"
   }
  ]
 }
