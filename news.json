@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:03:24.249408Z",
+ "actualizado": "2026-12-25T21:44:09.559477Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 15
+   "n": 16
   },
   {
    "medio": "Infobae",
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 19
+   "n": 16
   },
   {
    "medio": "Perfil",
@@ -59,6 +59,153 @@
   }
  ],
  "items": [
+  {
+   "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
+   "fecha": "2026-12-25T21:11:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Crédito caro en EEUU: la hipoteca a 30 años trepó a 7,21% y profundiza el estancamiento inmobiliario",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/credito-caro-eeuu-la-hipoteca-30-anos-trepo-721-y-profundiza-el-estancamiento-inmobiliario-n6359724",
+   "fecha": "2026-12-25T21:06:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "De agujero negro de dólares a motor de la economía: Milei apuesta a la energía para 2027",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473316-de-agujero-negro-de-dolares-a-motor-de-la-economia-la-carta-que-tiene-milei-para-2027",
+   "fecha": "2026-12-25T20:51:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El BCRA dispuso asueto para empleados bancarios el 31 de diciembre, tras presión gremial",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre",
+   "fecha": "2026-12-25T20:50:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Nación giró $19.500 millones para cinco provincias para reforzar las respuestas por las inundaciones",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
+   "fecha": "2026-12-25T20:33:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso de liquidación",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
+   "fecha": "2026-12-25T20:32:30Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "IA en las empresas: los cinco desafíos que marcarán el rumbo de 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/IA/ia-en-las-empresas-los-cinco-desafios-que-marcaran-el-rumbo-de-2027-nid25122026/",
+   "fecha": "2026-12-25T19:53:12Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/",
+   "fecha": "2026-12-25T18:46:36Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Qué se sabe sobre el asueto bancario del 31 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-se-sabe-sobre-el-asueto-bancario-del-31-de-diciembre-nid24122026/",
+   "fecha": "2026-12-25T18:42:43Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Donald Trump confirmó que firmará proyecto de ley para restringir chips a China y Beijing amenazó con represalias",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/donald-trump-confirmo-que-firmara-proyecto-ley-restringir-chips-china-y-beijing-amenazo-represalias-n6359711",
+   "fecha": "2026-12-25T18:27:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Compras de Navidad 2026: subieron 0,1% interanual, impulsadas por las promociones y medios de financiamiento",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/compras-de-navidad-2026-subieron-01-interanual-impulsadas-por-las-promociones-y-medios-de-nid25122026/",
+   "fecha": "2026-12-25T18:25:37Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Pulseada por SanCor: la Justicia rechazó un pedido para recusar al juez y sigue una millonaria venta de activos de la láctea",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/pulseada-por-sancor-la-justicia-rechazo-un-pedido-para-recusar-al-juez-y-sigue-una-millonaria-venta-nid25122026/",
+   "fecha": "2026-12-25T18:19:07Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Una fábrica de maquinaria agrícola vendió 2 tractores que fabricaron sus trabajadores para pagarles parte de los sueldos atrasados",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
+   "fecha": "2026-12-25T18:12:29Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus precios más altos en dos meses",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "fecha": "2026-12-25T17:18:51Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
+   "fecha": "2026-12-25T17:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "De Tesla a Fred Perry: las marcas extranjeras que desembarcaron en la Argentina en 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/de-tesla-a-fred-perry-las-marcas-extranjeras-que-desembarcaron-en-la-argentina-en-2026-nid25122026/",
+   "fecha": "2026-12-25T16:50:10Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
+   "fecha": "2026-12-25T16:34:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad subieron solo 0,1%: cuál fue el ticket promedio",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/",
+   "fecha": "2026-12-25T16:23:22Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
+   "fecha": "2026-12-25T16:21:36Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Cómo funcionará el RIIR, el régimen que busca impulsar inversiones desde US$12 millones",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/como-funcionara-el-riir-el-regimen-que-busca-impulsar-inversiones-desde-us12-millones-atwDf1v4v2Vg",
+   "fecha": "2026-12-25T16:20:01Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evitar para gastar menos",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/vacaciones-de-verano-2027-como-conviene-pagar-en-el-exterior-y-que-errores-evitar-para-gastar-menos-nid25122026/",
+   "fecha": "2026-12-25T16:17:42Z",
+   "tema": "otros"
+  },
   {
    "titulo": "China acelera el estímulo para 2027: promete más gasto fiscal, liquidez y vigilancia de bonos",
    "medio": "Ámbito",
@@ -72,13 +219,6 @@
    "url": "https://www.perfil.com/economia/las-ventas-pymes-en-navidad-crecieron-apenas-01-interanual-pese-a-las-promociones-segun-came-azhI81s961IA",
    "fecha": "2026-12-25T15:30:36Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/",
-   "fecha": "2026-12-25T15:16:31Z",
-   "tema": "dolar"
   },
   {
    "titulo": "Justicia falló contra grandes bodegas y deberán volver a aportar fondos a la COVIAR",
@@ -158,13 +298,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Qué se sabe sobre el asueto bancario del 31 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/que-se-sabe-sobre-el-asueto-bancario-del-31-de-diciembre-nid24122026/",
-   "fecha": "2026-12-25T13:08:50Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Qué sueldo cobran un director, un gerente y un jefe en diciembre 2026",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/management/472843-sueldos-de-directores-gerentes-y-jefes-en-diciembre-2026",
@@ -191,13 +324,6 @@
    "url": "https://www.ambito.com/economia/50-frases-historicas-la-argentina-que-marcaron-epoca-el-que-apuesta-al-dolar-pierde-no-hay-plata-n6356132",
    "fecha": "2026-12-25T11:00:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
-   "fecha": "2026-12-25T10:00:00Z",
-   "tema": "otros"
   },
   {
    "titulo": "El Gobierno llega a 2027 con más aire y las mismas dudas",
@@ -266,7 +392,7 @@
    "titulo": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
-   "fecha": "2026-12-24T21:16:35Z",
+   "fecha": "2026-12-24T21:06:00Z",
    "tema": "actividad"
   },
   {
@@ -550,13 +676,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "El consumo cayó por cuarto mes consecutivo en noviembre y volvió a niveles similares a los de agosto",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-consumo-cayo-por-cuarto-mes-consecutivo-en-noviembre-y-volvio-a-niveles-similares-a-los-de-agosto-nid24122026/",
-   "fecha": "2026-12-24T14:22:19Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Tras el reclamo de La Bancaria, el BCRA otorgó asueto para el 31 de diciembre",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/tras-el-reclamo-de-la-bancaria-el-bcra-otorgo-asueto-para-el-31-de-diciembre-aiBDV1i6tIVO",
@@ -571,25 +690,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Asado o vitel toné: cuánto cuesta por persona la comida de Navidad",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/asado-o-vitel-tone-cuanto-cuesta-por-persona-la-comida-de-navidad-nid24122026/",
-   "fecha": "2026-12-24T13:58:05Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Los aceiteros cerraron su paritaria 2027 con una suba del 10%: los salarios básicos parten de $2,8 millones",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/los-aceiteros-cerraron-su-paritaria-2027-con-una-suba-del-10-los-salarios-basicos-parten-de-28-millones-aZV616D3lSKw",
    "fecha": "2026-12-24T13:32:03Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Cobraron de más y el Estado las descubrió: 24 empresas de colectivos deberán devolver $6096 millones en subsidios",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/cobraron-de-mas-y-el-estado-las-descubrio-24-empresas-de-colectivos-deberan-devolver-6096-millones-nid24122026/",
-   "fecha": "2026-12-24T13:17:16Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Caffaro Hnos. y su estrategia detrás del boom kidult, los impuestos al juguete y su expansión con New Era",
@@ -618,27 +723,6 @@
    "url": "https://www.perfil.com/economia/el-mapa-de-los-salarios-en-la-argentina-en-que-provincias-se-gana-casi-45-millones-y-en-cuales-apenas-15-millones-auONh8d9KE3G",
    "fecha": "2026-12-24T12:20:08Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Un ex participante de Bake Off mostró su vida trabajando en un hotel en Dinamarca y se viralizó: cuánto ganaba por mes",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/un-ex-participante-de-bake-off-mostro-su-vida-trabajando-en-un-hotel-en-dinamarca-cuanto-ganaba-y-por-que-se-viralizo/",
-   "fecha": "2026-12-24T11:36:10Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "¿Más cara o más barata?: cuánto cuesta la mesa navideña en 2026 y cómo se movió el precio de cada producto en el último año",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/mas-cara-o-mas-barata-cuanto-cuesta-la-mesa-navidena-en-2026-y-como-se-movio-el-precio-de-cada-producto-en-el-ultimo-ano/",
-   "fecha": "2026-12-24T11:20:49Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Se podrá solicitar la devolución del 30% de impuestos por gastos en el exterior: quiénes están habilitados y cómo hacer el trámite",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/24/se-podra-solicitar-la-devolucion-del-30-de-impuestos-por-gastos-en-el-exterior-quienes-estan-habilitados-y-como-hacer-el-tramite/",
-   "fecha": "2026-12-24T11:15:06Z",
-   "tema": "politica"
   },
   {
    "titulo": "Tarjetas de crédito: qué bancos cobran más interés por financiar el saldo",
@@ -697,13 +781,6 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Navidad en la fábrica: los trabajadores de Pauny recibirán $263.000 cada uno y siguen con una ocupación pacífica",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/navidad-en-la-fabrica-los-trabajadores-de-pauny-recibiran-263000-cada-uno-y-siguen-con-una-ocupacion-nid23122026/",
-   "fecha": "2026-12-23T23:22:38Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "RDEco: Sergio Chouza cuestionó la medición de la inflación y advirtió sobre su impacto en los salarios",
    "medio": "Perfil",
    "url": "https://www.perfil.com/mas-perfil/rdeco-sergio-chouza-cuestiono-la-medicion-de-la-inflacion-y-advirtio-sobre-su-impacto-en-los-salarios-awxRm7s5kgng",
@@ -725,102 +802,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "RDEco: economistas debatieron el costo del atraso cambiario sobre la producción y la competitividad",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-economistas-debatieron-el-costo-del-atraso-cambiario-sobre-la-produccion-y-la-competitividad-axgRj2J6uyfn",
-   "fecha": "2026-12-23T23:11:38Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Los periodistas Gorodisch y Mavilian lanzaron un libro sobre educación financiera y planificación para la jubilación",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/los-periodistas-gorodisch-y-mavilian-lanzaron-un-libro-sobre-educacion-financiera-y-planificacion-para-la-jubilacion-aD7ha1M5DY51",
-   "fecha": "2026-12-23T22:56:37Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "La provincia de Buenos Aires le reclamó a Nación avales para tomar créditos internacionales por US$1530 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-provincia-de-buenos-aires-le-reclamo-a-nacion-avales-para-tomar-creditos-internacionales-por-nid23122026/",
-   "fecha": "2026-12-23T22:52:41Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Usar la tarjeta de Mercado Pago afuera sale muy caro: aplica un dólar de $1.800",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/470660-si-usas-la-tarjeta-de-mercado-pago-afuera-te-aplican-un-dolar-de-1800-pesos",
    "fecha": "2026-12-23T21:46:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "Qué dice la City sobre el muro de u$s120.000 M que Milei dice tener para frenar corrida",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
-   "fecha": "2026-12-23T21:38:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Salta tendrá una Inversión récord en cobre por u$s5.600 millones bajo el RIGI",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/473231-salta-tendra-una-inversion-record-en-cobre-por-us5-600-millones-bajo-el-rigi",
-   "fecha": "2026-12-23T21:33:00Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Más presión sobre las pymes: ARCA fiscaliza retenciones a las exportaciones de servicios entre 2019 y 2021",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/mas-presion-las-pymes-arca-fiscaliza-retenciones-las-exportaciones-servicios-2019-y-2021-n6359206",
-   "fecha": "2026-12-23T21:27:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Plazo fijo: cuánto ganás al invertir $1.000.000 tras el aumento de las tasas",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/plazo-fijo-cuanto-ganas-al-invertir-1000000-el-aumento-las-tasas-n6358982",
-   "fecha": "2026-12-23T21:00:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Viajaron al exterior casi 10 millones de argentinos pero se redujo el déficit turístico",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473223-viajaron-al-exterior-casi-10-millones-de-argentinos-pero-se-achico-deficit-turistico",
-   "fecha": "2026-12-23T20:55:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El turismo receptivo cayó por primera vez en 2026, mientras los viajes al exterior tocaron mínimos en cinco meses",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-turismo-receptivo-cayo-primera-vez-2026-mientras-los-viajes-al-exterior-tocaron-minimos-cinco-meses-n6359286",
-   "fecha": "2026-12-23T20:47:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La desigualdad creció en el tercer trimestre y el salario medio de los trabajadores es de $1,2 millones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-desigualdad-crecio-el-tercer-trimestre-y-el-salario-medio-los-trabajadores-es-12-millones-n6359278",
-   "fecha": "2026-12-23T20:28:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Dudas de las calificadoras sobre el superávit fiscal de 2027: ponen el foco en la proyección del PBI",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/dudas-las-calificadoras-el-superavit-fiscal-2027-ponen-el-foco-la-proyeccion-del-pbi-n6359174",
-   "fecha": "2026-12-23T18:25:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Economía GTA: qué pasó con el delito y el bolsillo de los argentinos entre 2013 y 2026",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473197-economia-gta-que-paso-con-el-delito-y-el-bolsillo-de-los-argentinos-entre-2013-y-2026",
-   "fecha": "2026-12-23T18:20:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "¿Primer SúperRIGI? El Gobierno acelera la licitación de un nuevo reactor en Atucha",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/473200-primer-superrigi-el-gobierno-acelera-la-licitacion-de-un-nuevo-reactor-en-atucha",
-   "fecha": "2026-12-23T17:05:00Z",
-   "tema": "politica"
   }
  ]
 }
