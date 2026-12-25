@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:02:40.020160Z",
+ "actualizado": "2026-12-25T01:57:56.407454Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,34 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL",
+   "fecha": "2026-12-24T22:33:05Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Ramiro Marra prepara una candidatura para disputar la conducción de la Bolsa de Comercio de Buenos Aires",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/ramiro-marra-prepara-una-candidatura-para-disputar-la-conduccion-de-la-bolsa-de-comercio-de-buenos-aires-aEQ9n7g9IGMp",
+   "fecha": "2026-12-24T22:29:30Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
+   "fecha": "2026-12-24T21:06:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Con el atraso del dólar, el carry trade de Javier Milei sumó su tercer año de ganancias",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/con-el-atraso-del-dolar-el-carry-trade-de-javier-milei-sumo-su-tercer-ano-de-ganancias-aHGiD0U2oNck",
+   "fecha": "2026-12-24T20:58:52Z",
+   "tema": "dolar"
+  },
   {
    "titulo": "Cerró textil que abastecía a Cheeky, Mimo y otras marcas: despidió a casi 40 trabajadores",
    "medio": "iProfesional",
@@ -627,27 +655,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "Sergio Chouza cuestionó en RDEco la política cambiaria de Milei: \"Me parece uno de los puntos más flojos”",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/sergio-chouza-cuestiono-en-rdeco-la-politica-cambiaria-de-milei-me-parece-uno-de-los-puntos-mas-flojos-aDghi2d7y5HX",
-   "fecha": "2026-12-23T22:22:04Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: cómo podrían afectar a la industria argentina los acuerdos comerciales entre Brasil y México",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-como-podrian-afectar-a-la-industria-argentina-los-acuerdos-comerciales-entre-brasil-y-mexico-apwOu0B7ygwc",
-   "fecha": "2026-12-23T22:14:29Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Crece la desigualdad en la era Milei: el sector rico gana 15 veces más que el pobre",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS",
-   "fecha": "2026-12-23T22:00:10Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas cortaron la racha alcista",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/23/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-cortaron-la-racha-alcista/",
@@ -820,13 +827,6 @@
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/negocios/473176-lactea-clave-que-cerro-ex-planta-de-sancor-debe-millones-en-luz",
    "fecha": "2026-12-23T13:59:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "TGS conectó la ampliación del Gasoducto Perito Moreno para el invierno",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/energia/473179-tgs-conecto-la-ampliacion-del-gasoducto-perito-moreno-para-el-invierno",
-   "fecha": "2026-12-23T13:49:00Z",
    "tema": "otros"
   }
  ]
