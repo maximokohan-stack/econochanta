@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:54:08.287769Z",
+ "actualizado": "2026-12-26T05:16:53.583130Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 16
+   "n": 15
   },
   {
    "medio": "Infobae",
@@ -55,10 +55,38 @@
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 21
+   "n": 25
   }
  ],
  "items": [
+  {
+   "titulo": "El mercado inmobiliario cierra 2026 en una meseta y apuesta al crédito hipotecario para reactivar las ventas en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-mercado-inmobiliario-cerro-2026-en-una-meseta-y-apuesta-al-credito-hipotecario-para-reactivar-las-ventas-en-2027-ajwGv9K7V74S",
+   "fecha": "2026-12-26T05:09:23Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Quiénes fueron los ganadores y perdedores del modelo de Javier Milei en 2026",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/quienes-fueron-los-ganadores-y-perdedores-del-modelo-de-javier-milei-en-2026-aJCby8a40Ehw",
+   "fecha": "2026-12-26T04:26:47Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La inversión, la peligrosa variable económica que todavía no repunta",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/columnistas/la-inversion-la-peligrosa-variable-economica-que-todavia-no-repunta-a1v5v6U57QnO",
+   "fecha": "2026-12-26T04:09:19Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Río de Janeiro cobrará una tasa de hasta 20 reales por día a los turistas extranjeros desde marzo de 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
+   "fecha": "2026-12-26T03:12:13Z",
+   "tema": "mercados"
+  },
   {
    "titulo": "Con tres meses de sueldos atrasados, los trabajadores de Pauny fabricaron dos tractores y su venta sirvió para pagarles parte de la deuda",
    "medio": "Perfil",
@@ -772,13 +800,6 @@
    "url": "https://www.perfil.com/economia/ser-y-parecer-ard8B9y6ApNR",
    "fecha": "2026-12-24T08:25:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
-   "fecha": "2026-12-24T03:00:00Z",
-   "tema": "politica"
   }
  ]
 }
