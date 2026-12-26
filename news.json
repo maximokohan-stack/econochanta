@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:24:03.707560Z",
+ "actualizado": "2026-12-26T19:47:34.313102Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 16
+   "n": 12
   },
   {
    "medio": "Infobae",
@@ -55,16 +55,107 @@
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 16
+   "n": 14
   }
  ],
  "items": [
   {
+   "titulo": "Ganadores y perdedores de la apertura comercial: qué industrias están mutando de fabricantes a importadores",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/26/ganadores-y-perdedores-de-la-apertura-comercial-que-industrias-estan-mutando-de-fabricantes-a-importadores/",
+   "fecha": "2026-12-26T19:40:52Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El dólar terminaría por debajo de la inflación, pero la mirada del mercado se posa en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-dolar-terminaria-por-debajo-de-la-inflacion-pero-la-mirada-del-mercado-se-posa-en-2027-asKjy7d87t8t",
+   "fecha": "2026-12-26T19:10:22Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El salario pretendido superó los $2 millones en noviembre, pero perdió frente a la inflación",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-salario-pretendido-supero-los-2-millones-en-noviembre-pero-perdio-frente-a-la-inflacion-nid26122026/",
+   "fecha": "2026-12-26T19:08:18Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/confirmado-este-es-el-precio-con-el-que-abre-el-dolar-el-lunes-28-de-diciembre-nid26122026/",
+   "fecha": "2026-12-26T19:02:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "La Justicia frenó al Gobierno y las bodegas locales deberán seguir pagando un aporte obligatorio que querían eliminar",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
+   "fecha": "2026-12-26T18:17:56Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
+   "fecha": "2026-12-26T18:04:55Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Hito mundial: por primera vez, cosecharon y cocinaron arroz editado genéticamente",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/hito-mundial-por-primera-vez-cosecharon-y-cocinaron-arroz-editado-geneticamente-nid26122026/",
+   "fecha": "2026-12-26T17:16:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Ingresos formales y poder adquisitivo: quiénes ganaron y quiénes perdieron en tres años de gobierno de Milei",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/",
+   "fecha": "2026-12-26T17:02:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Inundaciones por El Niño: el peronismo exige que el Gobierno reparta $1,2 billones de los ATN entre las provincias",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-peronismo-exige-que-el-gobierno-reparta-12-billones-de-los-atn-entre-las-provincias-azbGA6w5AIGu",
+   "fecha": "2026-12-26T16:55:42Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
+   "fecha": "2026-12-26T16:20:28Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cómo se gestó la mayor inversión de la historia de la minería en la Argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/como-se-gesto-la-mayor-inversion-de-la-historia-de-la-mineria-en-la-argentina-nid26122026/",
+   "fecha": "2026-12-26T16:03:29Z",
+   "tema": "empresas"
+  },
+  {
    "titulo": "Cambio de modelo: en 2026, Estados Unidos superó a China como destino de las exportaciones argentinas",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
-   "fecha": "2026-12-26T15:19:25Z",
+   "fecha": "2026-12-26T15:55:14Z",
    "tema": "dolar"
+  },
+  {
+   "titulo": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
+   "fecha": "2026-12-26T15:23:18Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Prepagas, luz, gas y transporte: todos los aumentos que llegan en enero",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473374-enero-2027-aumentos-en-prepagas-luz-gas-colectivos-y-otros-servicios",
+   "fecha": "2026-12-26T15:09:00Z",
+   "tema": "otros"
   },
   {
    "titulo": "RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones",
@@ -72,13 +163,6 @@
    "url": "https://www.lanacion.com.ar/economia/rigi-en-2026-se-aprobaron-32-proyectos-por-una-inversion-total-de-us131467-millones-nid26122026/",
    "fecha": "2026-12-26T15:06:26Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
-   "fecha": "2026-12-26T15:02:51Z",
-   "tema": "otros"
   },
   {
    "titulo": "Un medio especializado de Wall Street eligió 12 acciones que podrían dar buenos resultados en 2027",
@@ -113,20 +197,6 @@
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/el-atraso-de-la-cosecha-del-trigo-retrasa-la-implantacion-de-soja-de-segunda-nid26122026/",
    "fecha": "2026-12-26T14:07:04Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cómo se gestó la mayor inversión de la historia de la minería en la Argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/como-se-gesto-la-mayor-inversion-de-la-historia-de-la-mineria-en-la-argentina-nid26122026/",
-   "fecha": "2026-12-26T13:44:40Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
-   "fecha": "2026-12-26T13:42:25Z",
    "tema": "otros"
   },
   {
@@ -459,13 +529,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "De Tesla a Fred Perry: las marcas extranjeras que desembarcaron en la Argentina en 2026",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/de-tesla-a-fred-perry-las-marcas-extranjeras-que-desembarcaron-en-la-argentina-en-2026-nid25122026/",
-   "fecha": "2026-12-25T16:50:10Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad subieron solo 0,1%: cuál fue el ticket promedio",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/",
@@ -485,13 +548,6 @@
    "url": "https://www.perfil.com/economia/como-funcionara-el-riir-el-regimen-que-busca-impulsar-inversiones-desde-us12-millones-atwDf1v4v2Vg",
    "fecha": "2026-12-25T16:20:01Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evitar para gastar menos",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/vacaciones-de-verano-2027-como-conviene-pagar-en-el-exterior-y-que-errores-evitar-para-gastar-menos-nid25122026/",
-   "fecha": "2026-12-25T16:17:42Z",
-   "tema": "otros"
   },
   {
    "titulo": "China acelera el estímulo para 2027: promete más gasto fiscal, liquidez y vigilancia de bonos",
@@ -520,13 +576,6 @@
    "url": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
    "fecha": "2026-12-25T14:45:22Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Por qué los consumidores están perdiendo la confianza en las plataformas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/por-que-los-consumidores-estan-perdiendo-la-confianza-en-las-plataformas-nid26122026/",
-   "fecha": "2026-12-25T14:19:39Z",
-   "tema": "otros"
   },
   {
    "titulo": "Las 4 decisiones de negocios más despiadadas de Warren Buffett de las que nadie habla y que ayudaron a forjar su leyenda",
@@ -613,39 +662,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "El Gobierno llega a 2027 con más aire y las mismas dudas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-gobierno-llega-a-2027-con-mas-aire-y-mismas-dudas-nid25122026/",
-   "fecha": "2026-12-25T09:00:00Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Acciones y bonos cierran un año para el olvido: ¿cuáles son las chances de recuperación en 2027?",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/25/acciones-y-bonos-cierran-un-ano-para-el-olvido-cuales-son-las-chances-de-recuperacion-en-2027/",
    "fecha": "2026-12-25T03:37:02Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "La economía cerrará 2026 estancada y según especialistas afronta un 2027 de crecimiento acotado",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/la-economia-cerrara-2026-estancada-y-segun-especialistas-afronta-un-2027-de-crecimiento-acotado/",
-   "fecha": "2026-12-25T03:35:34Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Produce casi el doble en tres años: la Argentina volvió a romper un récord mensual de producción de petróleo en noviembre",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/produce-casi-el-doble-en-tres-anos-la-argentina-volvio-a-romper-un-record-mensual-de-produccion-de-petroleo-en-noviembre/",
-   "fecha": "2026-12-25T03:35:27Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El buffer de YPF: cómo sigue el amortiguador que mantiene fijo el precio de la nafta",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/el-buffer-de-ypf-como-sigue-el-amortiguador-que-mantiene-fijo-el-precio-de-la-nafta/",
-   "fecha": "2026-12-25T03:34:50Z",
-   "tema": "empresas"
   },
   {
    "titulo": "El Gobierno pagó USD 332 millones al FMI en Navidad y enfrenta vencimientos por más de USD 28.000 millones en 2027",
@@ -695,69 +716,6 @@
    "url": "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
    "fecha": "2026-12-24T20:00:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "La economía argentina termina 2026 con estancamiento, más desempleo y peores expectativas para el próximo año",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-economia-argentina-termina-2026-con-estancamiento-mas-desempleo-y-peores-expectativas-para-el-proximo-ano-apZ052m47AUa",
-   "fecha": "2026-12-24T19:15:23Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Devolución del 30% del dólar tarjeta: cómo deducirla del Impuesto a las Ganancias y pedirla a través de ARCA",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/devolucion-del-30-del-dolar-tarjeta-como-deducirla-del-impuesto-las-ganancias-y-pedirla-traves-arca-n6359555",
-   "fecha": "2026-12-24T18:37:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Alertan que medida de la Corte puede afectar la oferta de nuevos créditos hipotecarios UVA",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/legales/473185-por-que-medida-de-la-corte-puede-afectar-al-mercado-de-creditos-hipotecarios-uva",
-   "fecha": "2026-12-24T18:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Canasta navideña 2026: subió 21%, cuánto cuesta y qué productos bajaron de precio",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/canasta-navidena-2026-subio-21-cuanto-cuesta-y-que-productos-bajaron-precio-n6354152",
-   "fecha": "2026-12-24T17:25:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Salarios: Aceiteros acordó en paritaria un sueldo mínimo de $2,9 millones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/salarios-aceiteros-acordo-paritaria-un-sueldo-minimo-29-millones-n6359522",
-   "fecha": "2026-12-24T17:07:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Canasta navideña: cuánto cuesta armar la mesa dulce y qué productos no pueden faltar",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/canasta-navidena-cuanto-cuesta-armar-la-mesa-dulce-y-que-productos-no-pueden-faltar-n6354382",
-   "fecha": "2026-12-24T17:02:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "El mapa de la búsqueda inmobiliaria en 2026: cuáles fueron los barrios y las propiedades más demandadas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mapa-de-la-busqueda-inmobiliaria-en-2026-cuales-fueron-los-barrios-y-las-propiedades-mas-demandadas-atsda0t5DgIR",
-   "fecha": "2026-12-24T16:35:53Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Reforma tributaria 2027: los cambios en Ganancias, IVA y Sellos que buscan mejorar la competitividad empresarial",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/reforma-tributaria-2027-los-cambios-en-ganancias-iva-y-sellos-que-buscan-mejorar-la-competitividad-empresarial-a0RmE5V9r0gU",
-   "fecha": "2026-12-24T16:23:15Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Estiman que un aumento en el Salario mínimo podría sacar de la pobreza a 2,5 millones de personas",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/estiman-que-un-aumento-en-el-salario-minimo-podria-sacar-de-la-pobreza-a-25-millones-de-personas-aX1ko5o68SGc",
-   "fecha": "2026-12-24T16:22:37Z",
-   "tema": "inflacion"
   }
  ]
 }
