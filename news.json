@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:44:09.559477Z",
+ "actualizado": "2026-12-26T01:54:08.287769Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -55,10 +55,24 @@
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 25
+   "n": 21
   }
  ],
  "items": [
+  {
+   "titulo": "Con tres meses de sueldos atrasados, los trabajadores de Pauny fabricaron dos tractores y su venta sirvió para pagarles parte de la deuda",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/sociedad/con-tres-meses-de-sueldos-atrasados-los-trabajadores-de-pauny-fabricaron-dos-tractores-y-su-venta-sirvio-para-pagarles-parte-de-la-deuda-ayTAe1t1OjMd",
+   "fecha": "2026-12-26T01:13:30Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El gasto promedio para Navidad por regalo fue de $65.000: rubros ganadores y perdedores",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473351-cuales-fueron-los-rubros-mas-elegidos-por-argentinos-para-regalar-en-navidad",
+   "fecha": "2026-12-25T22:00:00Z",
+   "tema": "otros"
+  },
   {
    "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
    "medio": "La Nación",
@@ -95,7 +109,7 @@
    "tema": "otros"
   },
   {
-   "titulo": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso de liquidación",
+   "titulo": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso para la venta",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
    "fecha": "2026-12-25T20:32:30Z",
@@ -765,48 +779,6 @@
    "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
    "fecha": "2026-12-24T03:00:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "RDEco: por qué crece la brecha entre los sectores más ricos y los más pobres",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-por-que-crece-la-brecha-entre-los-sectores-mas-ricos-y-los-mas-pobres-a8ajh9x951H5",
-   "fecha": "2026-12-23T23:37:47Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "RDEco: qué cambió con los programas sociales de Milei y cuáles son las dudas sobre sus resultados",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-que-cambio-con-los-programas-sociales-de-milei-y-cuales-son-las-dudas-sobre-sus-resultados-aXVSb8n73N2x",
-   "fecha": "2026-12-23T23:23:13Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "RDEco: Sergio Chouza cuestionó la medición de la inflación y advirtió sobre su impacto en los salarios",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-sergio-chouza-cuestiono-la-medicion-de-la-inflacion-y-advirtio-sobre-su-impacto-en-los-salarios-awxRm7s5kgng",
-   "fecha": "2026-12-23T23:20:31Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "RDEco: la inflación se desacelera, pero las condiciones de vida de los hogares siguen deteriorándose",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-la-inflacion-se-desacelera-pero-las-condiciones-de-vida-de-los-hogares-siguen-deteriorandose-aTI9b9c4Ezqs",
-   "fecha": "2026-12-23T23:18:19Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "RDEco: advierten que uno de cada dos hogares argentinos recurre a préstamos, ahorros o venta de pertenencias para llegar a fin de mes",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-advierten-que-uno-de-cada-dos-hogares-argentinos-recurre-a-prestamos-ahorros-o-venta-de-pertenencias-para-llegar-a-fin-de-mes-aLJtg4i98k06",
-   "fecha": "2026-12-23T23:15:59Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Usar la tarjeta de Mercado Pago afuera sale muy caro: aplica un dólar de $1.800",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/470660-si-usas-la-tarjeta-de-mercado-pago-afuera-te-aplican-un-dolar-de-1800-pesos",
-   "fecha": "2026-12-23T21:46:00Z",
-   "tema": "dolar"
   }
  ]
 }
