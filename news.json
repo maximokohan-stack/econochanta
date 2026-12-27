@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T05:03:02.120799Z",
+ "actualizado": "2026-12-27T15:46:27.709664Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 12
+   "n": 11
   },
   {
    "medio": "Infobae",
@@ -50,15 +50,190 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 18
+   "n": 16
   },
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 19
+   "n": 20
   }
  ],
  "items": [
+  {
+   "titulo": "Radiografía del cuentapropismo: cómo se trabaja y cuánto se gana en una de las modalidades laborales que más creció en la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/radiografia-del-cuentapropismo-como-se-trabaja-y-cuanto-se-gana-en-una-de-las-modalidades-laborales-que-mas-crecio-en-la-argentina/",
+   "fecha": "2026-12-27T15:41:14Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Empleados de una fábrica cordobesa de tractores pasaron Navidad en la empresa y enviados chinos visitaron un parque industrial cercano",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/empleados-de-una-fabrica-cordobesa-de-tractores-pasaron-navidad-en-la-empresa-y-enviados-chinos-visitaron-un-parque-industrial-cercano/",
+   "fecha": "2026-12-27T15:38:23Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "CEDEARs: por qué su principal argumento a favor se convirtió en un salvavidas de plomo",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/473400-cedears-por-que-su-principal-argumento-a-favor-se-convirtio-en-un-salvavidas-de-plomo",
+   "fecha": "2026-12-27T14:28:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La acción invisible que subió más del 180% en el año y pocos inversores tienen en el radar",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/473398-la-accion-invisible-que-subio-mas-del-180-en-el-ano-y-pocos-inversores-tienen-en-el-radar",
+   "fecha": "2026-12-27T14:02:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
+   "fecha": "2026-12-27T13:59:35Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
+   "fecha": "2026-12-27T13:58:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Buffettología: el credo del legendario inversor que prefería comprar para siempre empresas protegidas como un castillo medieval",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/buffettologia-el-credo-del-legendario-inversor-que-preferia-comprar-para-siempre-empresas-protegidas-como-un-castillo-medieval/",
+   "fecha": "2026-12-27T13:48:41Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "La paradoja del consumo argentino: crece el de los productos más caros en un mercado estancado y con bajas expectativas para 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/",
+   "fecha": "2026-12-27T13:31:36Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "¿Autos 2025 sin vender? Cuántos son y qué podría pasar con vehículos que en pocos días dejarán de ser 0 km",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
+   "fecha": "2026-12-27T12:38:23Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
+   "fecha": "2026-12-27T12:22:12Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "A cuánto llega la jubilación mínima en enero de 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-enero-de-2027-nid23122026/",
+   "fecha": "2026-12-27T12:22:08Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
+   "fecha": "2026-12-27T12:22:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
+   "fecha": "2026-12-27T12:22:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
+   "fecha": "2026-12-27T12:21:57Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Cuáles son las nuevas escalas del monotributo 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/cuales-son-las-nuevas-escalas-del-monotributo-2027-nid22122026/",
+   "fecha": "2026-12-27T12:18:38Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Cuánto gana el personal de la Gendarmería Nacional Argentina en enero de 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/cuanto-gana-el-personal-de-la-gendarmeria-nacional-argentina-en-enero-de-2027-nid24122026/",
+   "fecha": "2026-12-27T12:02:59Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Giro comercial: EEUU desplazó a China como principal destino de las exportaciones y dejó un superávit de u$s3.310 millones",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/giro-comercial-eeuu-desplazo-china-como-destino-las-exportaciones-y-dejo-un-superavit-us3310-millones-n6359951",
+   "fecha": "2026-12-27T12:02:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/confirmado-este-es-el-precio-con-el-que-abre-el-dolar-el-lunes-28-de-diciembre-nid26122026/",
+   "fecha": "2026-12-27T11:56:18Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Qué bonos corporativos eligen ChatGPT, Gemini y Claude para invertir $1 millón en 2027",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/472092-en-que-bonos-corporativos-invertir-1-millon-de-pesos-segun-chatgpt-gemini-y-claude",
+   "fecha": "2026-12-27T10:12:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Acuicultura argentina 2026: un ciclo que finaliza entre el avance productivo y un retroceso institucional",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/acuicultura-argentina-2026-un-ciclo-que-finaliza-entre-el-avance-productivo-y-un-retroceso-nid27122026/",
+   "fecha": "2026-12-27T10:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 27 de diciembre",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-nid27122026/",
+   "fecha": "2026-12-27T09:04:00Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Dilema: ¿el trigo argentino seguirá los pasos del cereal alemán?",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/dilema-el-trigo-argentino-seguira-los-pasos-del-cereal-aleman-nid27122026/",
+   "fecha": "2026-12-27T09:00:01Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El consumo de los argentinos llega a fin de año en caída",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-consumo-de-los-argentinos-llega-a-fin-de-ano-en-caida-a8sTq9Y7P3yi",
+   "fecha": "2026-12-27T06:12:21Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "El consumo de carne vacuna no encuentra piso a pesar de la baja del precio",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-consumo-de-carne-vacuna-no-encuentra-piso-con-ingresos-cada-vez-mas-acotados-aaypb0F3GHf7",
+   "fecha": "2026-12-27T05:20:04Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La recesión técnica llegó a su fin en el cuarto trimestre y el desafío del Gobierno es consolidar el envión",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/la-recesion-tecnica-llego-a-su-fin-en-el-cuarto-trimestre-y-el-desafio-del-gobierno-es-consolidar-el-envion/",
+   "fecha": "2026-12-27T05:11:39Z",
+   "tema": "politica"
+  },
   {
    "titulo": "Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010",
    "medio": "Infobae",
@@ -85,20 +260,6 @@
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/los-empresarios-detras-de-la-compra-de-328.400-hectareas-en-mendoza-y-sus-planes-para-el-megaterreno-ayxTO2I2YWBQ",
    "fecha": "2026-12-27T04:31:34Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
-   "fecha": "2026-12-27T04:19:25Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiene-25-anos-no-heredo-un-campo-pero-se-hizo-productor-y-lidera-a-1200-jovenes-nid26122026/",
-   "fecha": "2026-12-27T04:17:55Z",
    "tema": "otros"
   },
   {
@@ -319,13 +480,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Confirmado: este es el precio con el que abre el dólar el lunes 28 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/confirmado-este-es-el-precio-con-el-que-abre-el-dolar-el-lunes-28-de-diciembre-nid26122026/",
-   "fecha": "2026-12-26T19:02:00Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "La Justicia frenó al Gobierno y las bodegas locales deberán seguir pagando un aporte obligatorio que querían eliminar",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
@@ -354,13 +508,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Cómo se gestó la mayor inversión de la historia de la minería en la Argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/como-se-gesto-la-mayor-inversion-de-la-historia-de-la-mineria-en-la-argentina-nid26122026/",
-   "fecha": "2026-12-26T16:03:29Z",
-   "tema": "empresas"
-  },
-  {
    "titulo": "Cambio de modelo: en 2026, Estados Unidos superó a China como destino de las exportaciones argentinas",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
@@ -368,25 +515,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
-   "fecha": "2026-12-26T15:23:18Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Prepagas, luz, gas y transporte: todos los aumentos que llegan en enero",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/473374-enero-2027-aumentos-en-prepagas-luz-gas-colectivos-y-otros-servicios",
    "fecha": "2026-12-26T15:09:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/rigi-en-2026-se-aprobaron-32-proyectos-por-una-inversion-total-de-us131467-millones-nid26122026/",
-   "fecha": "2026-12-26T15:06:26Z",
-   "tema": "empresas"
   },
   {
    "titulo": "Un medio especializado de Wall Street eligió 12 acciones que podrían dar buenos resultados en 2027",
@@ -401,20 +534,6 @@
    "url": "https://www.iprofesional.com/economia/473369-anses-enero-2027-montos-de-jubilaciones-bono-y-calendario-de-pagos",
    "fecha": "2026-12-26T14:18:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "Tiempo de contrastes en el agro: más producción, rentabilidad ajustada y actividades que no viven un boom",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tiempo-de-contrastes-en-el-agro-mas-produccion-rentabilidad-ajustada-y-actividades-que-no-viven-un-nid26122026/",
-   "fecha": "2026-12-26T14:09:49Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El atraso de la cosecha del trigo demora la implantación de soja de segunda",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/el-atraso-de-la-cosecha-del-trigo-retrasa-la-implantacion-de-soja-de-segunda-nid26122026/",
-   "fecha": "2026-12-26T14:07:04Z",
-   "tema": "otros"
   },
   {
    "titulo": "SATSAID acordó una suba del 3,7% para trabajadores de televisión, cable e internet",
@@ -438,13 +557,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Subieron los depósitos en dólares y superaron la barrera de los US$45.000 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/",
-   "fecha": "2026-12-26T11:31:51Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El BCRA busca 100 profesionales y abrió la inscripción para trabajar en el organismo",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/management/473139-bcra-busca-profesionales-requisitos-y-como-anotarse",
@@ -466,13 +578,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Compras de Navidad 2026: subieron 0,1% interanual, impulsadas por las promociones y medios de financiamiento",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/compras-de-navidad-2026-subieron-01-interanual-impulsadas-por-las-promociones-y-medios-de-nid25122026/",
-   "fecha": "2026-12-26T11:00:01Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Financiera de Costantini proyecta cuándo el dólar superará $2.000 y qué pasará post elección",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/472607-financiera-de-costantini-proyecto-cuando-el-dolar-superara-2000-pesos",
@@ -480,31 +585,10 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-26-de-diciembre-nid26122026/",
-   "fecha": "2026-12-26T10:03:00Z",
-   "tema": "dolar"
-  },
-  {
    "titulo": "Estos serán los trabajos más buscados en 2027: cuáles pagan $14 millones al mes y cómo acceder a ellos",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/estos-seran-los-trabajos-mas-buscados-2027-cuales-pagan-14-millones-al-mes-y-como-acceder-ellos-n6359314",
    "fecha": "2026-12-26T10:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El negocio que crece mientras cae la industria del juguete",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/negocios/el-negocio-que-crece-mientras-se-derrumba-la-industria-del-juguete-nid26122026/",
-   "fecha": "2026-12-26T09:10:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Opinión. La genética vegetal impulsa la productividad agrícola",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/opinion-la-genetica-vegetal-impulsa-la-productividad-agricola-nid26122026/",
-   "fecha": "2026-12-26T09:00:00Z",
    "tema": "otros"
   },
   {
@@ -536,39 +620,11 @@
    "tema": "politica"
   },
   {
-   "titulo": "Semana financiera: los activos argentinos consolidaron una recuperación de fin de año",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/",
-   "fecha": "2026-12-26T05:12:32Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "The Alaska Dividend: ¿Qué debería hacer la Argentina con los dólares del petróleo y la minería?",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/26/the-alaska-dividend-que-deberia-hacer-la-argentina-con-los-dolares-del-petroleo-y-la-mineria/",
-   "fecha": "2026-12-26T05:12:14Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Cumplieron 60 años, pero no pueden jubilarse: cayó 27% la cantidad de mujeres que accedieron al beneficio previsional",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/cumplieron-60-pero-no-pueden-jubilarse-cayo-27-la-cantidad-de-mujeres-que-accedieron-al-beneficio-previsional-en-2026-ayFUq6h9IfSG",
    "fecha": "2026-12-26T05:12:12Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Los cinco disparadores del rebote navideño de los activos argentinos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/26/los-cinco-disparadores-del-rebote-navideno-de-los-activos-argentinos/",
-   "fecha": "2026-12-26T05:11:57Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Proyectos de Inversión: tenemos todo para que vengan, menos lo único que el capital no perdona",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/26/proyectos-de-inversion-tenemos-todo-para-que-vengan-menos-lo-unico-que-el-capital-no-perdona/",
-   "fecha": "2026-12-26T05:11:41Z",
-   "tema": "empresas"
   },
   {
    "titulo": "El mercado inmobiliario cierra 2026 en una meseta y apuesta al crédito hipotecario para reactivar las ventas en 2027",
@@ -655,32 +711,18 @@
    "tema": "politica"
   },
   {
-   "titulo": "Una fábrica de maquinaria agrícola vendió 2 tractores que fabricaron sus trabajadores para pagarles parte de los sueldos atrasados",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
-   "fecha": "2026-12-25T18:12:29Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus precios más altos en dos meses",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
-   "fecha": "2026-12-25T17:18:51Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
-   "fecha": "2026-12-25T17:15:29Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
    "fecha": "2026-12-25T17:00:00Z",
    "tema": "mercados"
+  },
+  {
+   "titulo": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
+   "fecha": "2026-12-25T16:34:00Z",
+   "tema": "actividad"
   },
   {
    "titulo": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre",
@@ -695,62 +737,6 @@
    "url": "https://www.perfil.com/economia/como-funcionara-el-riir-el-regimen-que-busca-impulsar-inversiones-desde-us12-millones-atwDf1v4v2Vg",
    "fecha": "2026-12-25T16:20:01Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "China acelera el estímulo para 2027: promete más gasto fiscal, liquidez y vigilancia de bonos",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/china-acelera-el-estimulo-2027-promete-mas-gasto-fiscal-liquidez-y-vigilancia-bonos-n6359656",
-   "fecha": "2026-12-25T15:41:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Las ventas pymes en Navidad crecieron apenas 0,1% interanual pese a las promociones, según CAME",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/las-ventas-pymes-en-navidad-crecieron-apenas-01-interanual-pese-a-las-promociones-segun-came-azhI81s961IA",
-   "fecha": "2026-12-25T15:30:36Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Justicia falló contra grandes bodegas y deberán volver a aportar fondos a la COVIAR",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/vinos/473337-justicia-fallo-contra-bodegas-y-deberan-volver-a-aportar-fondos-a-la-coviar",
-   "fecha": "2026-12-25T14:50:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Gobierno pagó u$s332 millones al FMI: llegan vencimientos por u$s28.000 millones en 2027",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473331-gobierno-pago-332-millones-de-dolares-al-fmi-y-venceran-28000-millones-de-dolares-en-2027",
-   "fecha": "2026-12-25T13:29:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Qué sueldo cobran un director, un gerente y un jefe en diciembre 2026",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/management/472843-sueldos-de-directores-gerentes-y-jefes-en-diciembre-2026",
-   "fecha": "2026-12-25T11:41:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Qué acciones argentinas recomiendan ChatGPT, Gemini y Claude para invertir $1 millón",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/471946-que-acciones-argentinas-que-eligen-chatgpt-gemini-y-claude-para-2027",
-   "fecha": "2026-12-25T11:30:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Los dos bonos que pueden dejar fuertes ganancias por jugada de Caputo con la deuda",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473094-los-dos-bonos-que-pueden-dejar-fuertes-ganancias-por-jugada-de-caputo",
-   "fecha": "2026-12-25T11:30:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "50 frases históricas de la economía argentina que marcaron época: de \"el que apuesta al dólar pierde\" a \"no hay plata\"",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/50-frases-historicas-la-argentina-que-marcaron-epoca-el-que-apuesta-al-dolar-pierde-no-hay-plata-n6356132",
-   "fecha": "2026-12-25T11:00:00Z",
-   "tema": "dolar"
   }
  ]
 }
