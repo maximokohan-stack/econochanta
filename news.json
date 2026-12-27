@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:46:27.709664Z",
+ "actualizado": "2026-12-27T20:15:01.415420Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 11
+   "n": 10
   },
   {
    "medio": "Infobae",
@@ -55,23 +55,93 @@
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 20
+   "n": 23
   }
  ],
  "items": [
   {
-   "titulo": "Radiografía del cuentapropismo: cómo se trabaja y cuánto se gana en una de las modalidades laborales que más creció en la Argentina",
+   "titulo": "El crédito al agro marca un récord de $8,3 billones, aunque caen las expectativas de inversión",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-credito-al-agro-marca-un-record-de-83-billones-aunque-caen-las-expectativas-de-inversion-abQ142Z025pN",
+   "fecha": "2026-12-27T19:46:43Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Dólar vs actividad: ¿la estabilidad cambiaria le pondrá límites al crecimiento económico en el año electoral?",
    "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/27/radiografia-del-cuentapropismo-como-se-trabaja-y-cuanto-se-gana-en-una-de-las-modalidades-laborales-que-mas-crecio-en-la-argentina/",
-   "fecha": "2026-12-27T15:41:14Z",
+   "url": "https://www.infobae.com/economia/2026/12/27/dolar-vs-actividad-la-estabilidad-cambiaria-le-pondra-limites-al-crecimiento-economico-en-el-ano-electoral/",
+   "fecha": "2026-12-27T19:34:30Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "El crédito al campo alcanzó un récord de $8,3 billones y la dolarización del financiamiento es la más alta en 25 años",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026",
+   "fecha": "2026-12-27T18:59:51Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El INDEC publicará tres informes clave para medir la evolución del consumo en Argentina",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/el-indec-publicara-tres-informes-clave-medir-la-evolucion-del-consumo-argentina-n6360025",
+   "fecha": "2026-12-27T18:51:23Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "ARCA devolverá una cuota del monotributo: quiénes la cobran y cuánto es",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/arca-devolvera-una-cuota-del-monotributo-quienes-la-cobran-y-cuanto-es-aRn942o92OMZ",
+   "fecha": "2026-12-27T18:28:05Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Elon Musk vs Jeff Bezos, carrera de satélites en la nueva economía espacial",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/elon-musk-vs-jeff-bezos-carrera-de-satelites-en-la-nueva-economia-espacial/",
+   "fecha": "2026-12-27T17:50:47Z",
    "tema": "otros"
   },
   {
    "titulo": "Empleados de una fábrica cordobesa de tractores pasaron Navidad en la empresa y enviados chinos visitaron un parque industrial cercano",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/27/empleados-de-una-fabrica-cordobesa-de-tractores-pasaron-navidad-en-la-empresa-y-enviados-chinos-visitaron-un-parque-industrial-cercano/",
-   "fecha": "2026-12-27T15:38:23Z",
+   "fecha": "2026-12-27T17:43:31Z",
    "tema": "empresas"
+  },
+  {
+   "titulo": "Autos 0 km sin vender: cuántos son y qué podría pasar con los fabricados en 2025",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
+   "fecha": "2026-12-27T17:28:30Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La minera detrás de los derrames en Chile negocia una megafusión con Teck, que ya explora cobre en la Argentina",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-minera-detras-de-los-derrames-en-chile-negocia-una-megafusion-con-teck-que-ya-explora-cobre-en-la-argentina-aIqZg0v3xzHr",
+   "fecha": "2026-12-27T17:14:44Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Primera inversión en 2027: todo lo que tenés que saber sobre el plazo fijo",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/primera-inversion-2027-todo-lo-que-tenes-que-saber-el-plazo-fijo-n6359187",
+   "fecha": "2026-12-27T17:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El INDEC difunde nuevos datos de consumo mientras las ventas siguen sin repuntar",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-indec-difunde-nuevos-datos-de-consumo-mientras-las-ventas-siguen-sin-repuntar-a1l8a6l1MEIc",
+   "fecha": "2026-12-27T16:21:31Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Radiografía del cuentapropismo: cómo se trabaja y cuánto se gana en una de las modalidades laborales que más creció en la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/radiografia-del-cuentapropismo-como-se-trabaja-y-cuanto-se-gana-en-una-de-las-modalidades-laborales-que-mas-crecio-en-la-argentina/",
+   "fecha": "2026-12-27T15:41:14Z",
+   "tema": "otros"
   },
   {
    "titulo": "CEDEARs: por qué su principal argumento a favor se convirtió en un salvavidas de plomo",
@@ -114,13 +184,6 @@
    "url": "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/",
    "fecha": "2026-12-27T13:31:36Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "¿Autos 2025 sin vender? Cuántos son y qué podría pasar con vehículos que en pocos días dejarán de ser 0 km",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/27/autos-2025-sin-vender-cuantos-son-y-que-podria-pasar-con-vehiculos-que-en-pocos-dias-dejaran-de-ser-0-km/",
-   "fecha": "2026-12-27T12:38:23Z",
-   "tema": "otros"
   },
   {
    "titulo": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
@@ -340,13 +403,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Las reformas estructurales que se necesitan para crecer a tasas más altas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/las-reformas-estructurales-que-se-necesitan-para-crecer-a-tasas-mas-altas-nid27122026/",
-   "fecha": "2026-12-27T03:01:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Después de la Carta Orgánica, la Argentina necesita una regla fiscal",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/despues-de-la-carta-organica-la-argentina-necesita-una-regla-fiscal-nid27122026/",
@@ -366,6 +422,13 @@
    "url": "https://www.lanacion.com.ar/economia/ingresos-brutos-otra-reforma-destinada-al-fracaso-nid27122026/",
    "fecha": "2026-12-27T03:01:00Z",
    "tema": "politica"
+  },
+  {
+   "titulo": "Las reformas estructurales que se necesitan para crecer a tasas más altas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/las-reformas-estructurales-que-se-necesitan-para-crecer-a-tasas-mas-altas-nid27122026/",
+   "fecha": "2026-12-27T03:01:00Z",
+   "tema": "otros"
   },
   {
    "titulo": "Nicolás Cachanosky: \"Si fuera cierto que tenemos un muro de dólares, el riesgo país no estaría donde está\"",
@@ -606,20 +669,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Nuevas transferencias remotas de autos usados: qué hay que revisar para evitar engaños y no comprar un vehículo clonado",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/26/nuevas-transferencias-remotas-de-autos-usados-que-hay-que-revisar-para-evitar-enganos-y-no-comprar-un-vehiculo-clonado/",
-   "fecha": "2026-12-26T05:14:33Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Total Factor Productivity: qué es y qué mide el nuevo índice preferido de Javier Milei para seguir la evolución de la economía",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/26/total-factor-productivity-que-es-y-que-mide-el-nuevo-indice-preferido-de-javier-milei-para-seguir-la-evolucion-de-la-economia/",
-   "fecha": "2026-12-26T05:12:59Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Cumplieron 60 años, pero no pueden jubilarse: cayó 27% la cantidad de mujeres que accedieron al beneficio previsional",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/cumplieron-60-pero-no-pueden-jubilarse-cayo-27-la-cantidad-de-mujeres-que-accedieron-al-beneficio-previsional-en-2026-ayFUq6h9IfSG",
@@ -702,41 +751,6 @@
    "url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
    "fecha": "2026-12-25T20:32:30Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Donald Trump confirmó que firmará proyecto de ley para restringir chips a China y Beijing amenazó con represalias",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/donald-trump-confirmo-que-firmara-proyecto-ley-restringir-chips-china-y-beijing-amenazo-represalias-n6359711",
-   "fecha": "2026-12-25T18:27:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
-   "fecha": "2026-12-25T17:00:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685",
-   "fecha": "2026-12-25T16:34:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
-   "fecha": "2026-12-25T16:21:36Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Cómo funcionará el RIIR, el régimen que busca impulsar inversiones desde US$12 millones",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/como-funcionara-el-riir-el-regimen-que-busca-impulsar-inversiones-desde-us12-millones-atwDf1v4v2Vg",
-   "fecha": "2026-12-25T16:20:01Z",
-   "tema": "empresas"
   }
  ]
 }
