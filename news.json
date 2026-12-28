@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T00:23:16.050685Z",
+ "actualizado": "2026-12-28T05:36:09.475994Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,12 +35,12 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 8
+   "n": 9
   },
   {
    "medio": "Infobae",
    "ok": true,
-   "n": 25
+   "n": 24
   },
   {
    "medio": "La Nación",
@@ -55,10 +55,24 @@
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 22
+   "n": 17
   }
  ],
  "items": [
+  {
+   "titulo": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
+   "fecha": "2026-12-28T03:00:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/politica/kicillof-repaso-mas-de-dos-decadas-de-economia-argentina-y-califico-de-anacronico-el-plan-de-milei-azIPl1A7lGqf",
+   "fecha": "2026-12-28T02:10:34Z",
+   "tema": "politica"
+  },
   {
    "titulo": "“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo por las fuertes tormentas",
    "medio": "La Nación",
@@ -667,55 +681,6 @@
    "url": "https://www.ambito.com/economia/estos-seran-los-trabajos-mas-buscados-2027-cuales-pagan-14-millones-al-mes-y-como-acceder-ellos-n6359314",
    "fecha": "2026-12-26T10:00:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "La ventana que se cerró: por qué el mercado descarta que la Argentina vuelva a emitir deuda en el exterior en 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/26/la-ventana-que-se-cerro-por-que-el-mercado-descarta-que-la-argentina-vuelva-a-emitir-deuda-en-el-exterior-en-2027/",
-   "fecha": "2026-12-26T05:15:15Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Cumplieron 60 años, pero no pueden jubilarse: cayó 27% la cantidad de mujeres que accedieron al beneficio previsional",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/cumplieron-60-pero-no-pueden-jubilarse-cayo-27-la-cantidad-de-mujeres-que-accedieron-al-beneficio-previsional-en-2026-ayFUq6h9IfSG",
-   "fecha": "2026-12-26T05:12:12Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El mercado inmobiliario cierra 2026 en una meseta y apuesta al crédito hipotecario para reactivar las ventas en 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mercado-inmobiliario-cerro-2026-en-una-meseta-y-apuesta-al-credito-hipotecario-para-reactivar-las-ventas-en-2027-ajwGv9K7V74S",
-   "fecha": "2026-12-26T05:09:23Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Quiénes fueron los ganadores y perdedores del modelo de Javier Milei en 2026",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/quienes-fueron-los-ganadores-y-perdedores-del-modelo-de-javier-milei-en-2026-aJCby8a40Ehw",
-   "fecha": "2026-12-26T04:26:47Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La inversión, la peligrosa variable económica que todavía no repunta",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/columnistas/la-inversion-la-peligrosa-variable-economica-que-todavia-no-repunta-a1v5v6U57QnO",
-   "fecha": "2026-12-26T04:09:19Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "Río de Janeiro cobrará una tasa de hasta 20 reales por día a los turistas extranjeros desde marzo de 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/sociedad/rio-de-janeiro-cobrara-una-tasa-de-hasta-20-reales-por-dia-a-los-turistas-extranjeros-desde-marzo-de-2027-aX3pN4B91v58",
-   "fecha": "2026-12-26T03:12:13Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Con tres meses de sueldos atrasados, los trabajadores de Pauny fabricaron dos tractores y su venta sirvió para pagarles parte de la deuda",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/sociedad/con-tres-meses-de-sueldos-atrasados-los-trabajadores-de-pauny-fabricaron-dos-tractores-y-su-venta-sirvio-para-pagarles-parte-de-la-deuda-ayTAe1t1OjMd",
-   "fecha": "2026-12-26T01:13:30Z",
-   "tema": "politica"
   }
  ]
 }
