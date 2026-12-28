@@ -1,6 +1,6 @@
 # Econochanta
 
-La economía argentina explicada en lenguaje común: 105 indicadores con su período, su comparación y su fuente al lado de cada cifra.
+La economía argentina explicada en lenguaje común: 112 indicadores con su período, su comparación y su fuente al lado de cada cifra.
 
 PWA estática (HTML, CSS y JS, sin build ni librerías). Los datos salen de fuentes públicas. Si una fuente falla se muestra el último dato real, con su fecha; nunca se completa con valores de ejemplo.
 
@@ -31,6 +31,7 @@ Las direcciones viejas (`#dolares`, `#inflacion:infM`, `#tablero:id`, `#glosario
 **Cómo se lee**
 
 - **Colores.** Verde: el cambio es mejor para la mayoría. Rojo: es peor. Gris: depende de quién seas, como el dólar y las tasas. No indican si el número subió o bajó: eso lo dice la flecha.
+- **Un color por tema.** Turquesa: dólares y exterior. Ámbar: precios y consumo. Azul: producción, trabajo y personas. Violeta: bancos y finanzas. Fucsia: Estado. Se definen una sola vez en `styles.css` (`.f1` a `.f5`) y qué tema usa cada uno está en `FAM`, en `app.js`.
 - **Dato e interpretación.** «Qué mide» describe el dato. «Cómo lo leemos» es interpretación de Econochanta y lo aclara.
 - **Dos fechas.** Junto a cada cifra va el período del dato; aparte, cuándo se consultó.
 - **Gráficos.** Se recorren con el mouse, el dedo, la barra o los botones, y tienen una tabla equivalente que se descarga en CSV.
@@ -47,17 +48,22 @@ A mano ────────────────────────�
 DolarAPI, data912, balanza del BCRA ────────────────────┘
 ```
 
-La web lee un solo archivo, `data/indicadores.json`. Encima, el navegador actualiza cada 5 minutos los dólares (DolarAPI) y las acciones y bonos (data912, con demora).
+La web lee `data/indicadores.json` y, para la noticia del día del Inicio, `data/diaria.json`. Encima, el navegador actualiza cada 5 minutos los dólares (DolarAPI) y las acciones y bonos (data912, con demora).
 
 | Archivo | Quién lo actualiza |
 |---|---|
 | `data/resumen.json`, `data/indicadores.json`, `data/cambios.json` | Action `resumen.yml`, cada hora de 8 a 23 |
 | `data/indec.json`, `data/indec_extra.json` | Action `indec.yml`, de lunes a viernes, varias veces por día |
+| `data/diaria.json` | La misma Action: `build_diaria.py` elige una noticia por día |
 | `news.json` | Action `news.yml`, cada hora |
 | `data/deuda.json` | **A mano**, cuando Finanzas publica un trimestre: `python scripts/build_deuda.py` |
 | `data/manual.json` | **A mano**: inflación de los países vecinos, exportaciones e importaciones recientes y valores de mandatos terminados |
 
 Los textos con cifras se arman desde las series, así que cambian con el dato. Si quedan menos de 95 indicadores o aparece un valor inválido, `build_indicadores.py` termina con error y no pisa el archivo anterior.
+
+**Noticia del día.** `build_diaria.py` mira qué dato es nuevo, qué operación hizo el Banco Central y qué se movió más que de costumbre, y se queda con una por día. No repite el mismo dato y guarda las últimas 60. El texto sale de las series; los titulares de los medios van aparte, con su link. No usa claves ni inteligencia artificial.
+
+**Desgloses.** Las partes de un total (ingresos, gastos, depósitos, préstamos) se calculan en una misma fecha y tienen que sumar 100%. Si no suman, el desglose no se muestra y quedan las tarjetas. Se abren y se cierran: arranca abierto el que tiene el dato elegido o, si no hay, el primero. Las partes van en grupos (`GRU`, en `scripts/build_indicadores.py`), cada uno con el color de su tema.
 
 ### Fuentes
 

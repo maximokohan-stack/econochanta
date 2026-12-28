@@ -45,6 +45,15 @@ def bajar(key, c):
         r = get(BCRA + c["ref"] + "?desde=" + desde + "&hasta=" + hoy + "&limit=3000")
         det = (r.get("results") or [{}])[0].get("detalle") or []
         pts = [[x["fecha"], float(x["valor"])] for x in det if x.get("valor") is not None]
+    elif c["src"] == "dg+":
+        # suma de varias series mensuales: solo los meses en que la fuente ya cargo todas las fechas
+        desde = (date.today() - timedelta(days=365 * 6)).isoformat()
+        ids, filas = c["ref"].split(","), {}
+        for i in range(0, len(ids), 12):
+            grupo = ids[i:i + 12]
+            for x in get(DG + "&ids=" + ",".join(grupo) + "&start_date=" + desde + "&limit=1000").get("data") or []:
+                filas.setdefault(x[0], []).extend(x[1:])
+        pts = [[f, sum(v or 0 for v in l) * c["mult"]] for f, l in filas.items() if len(l) == len(ids) and any(l) and f <= hoy]
     else:
         pts = []
         variantes = ["&start_date=" + (date.today() - timedelta(days=365 * a)).isoformat() for a in (10, 6, 4, 2)]

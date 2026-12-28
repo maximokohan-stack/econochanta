@@ -26,11 +26,14 @@ jobs:
           python-version: "3.12"
       - run: python scripts/build_resumen.py
       - run: python scripts/build_indicadores.py
+      - name: Elegir la noticia del dia
+        run: python scripts/build_diaria.py
+        continue-on-error: true   # si falla, los datos se guardan igual y queda la ultima noticia
       - name: Guardar cambios
         run: |
           git config user.name "econochanta-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/resumen.json data/indicadores.json data/cambios.json
+          git add data/resumen.json data/indicadores.json data/cambios.json data/diaria.json
           git diff --staged --quiet && exit 0
           git commit -m "Actualizar resumen de datos"
           git pull --rebase origin main

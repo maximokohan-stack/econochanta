@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
-<link rel="stylesheet" href="styles.css?v=36">
+<link rel="stylesheet" href="styles.css?v=38">
 <link rel="preload" href="data/indicadores.json" as="fetch" crossorigin>
 <script>
 // el tema se define antes de pintar, para que no haya un destello
@@ -53,9 +53,24 @@
 </template>
 <template if="esIni">
 <main id="main" tabindex="-1">
-<div class="pan techo"><section class="env frente" aria-labelledby="t-foco">
+<h1 class="oculto">Econochanta: los datos de la economía argentina, explicados</h1>
+<template if="hoy"><div class="pan hoy tono {{hoy.fam}}"><section class="env" aria-labelledby="t-hoy">
+<div class="hoyg">
+<div aria-live="polite"><p class="hoyk"><strong>{{hoy.que}}</strong><span>{{hoy.fecha}}</span></p>
+<h2 id="t-hoy" class="hoyt">{{hoy.tit}}</h2>
+<p class="hoyx">{{hoy.txt}}</p><p class="ch" style="margin-top: 8px">{{hoy.fu}}</p></div>
+<button type="button" class="hoyc" on-click="{{hoy.ir}}" aria-label="{{hoy.lab}}"><span class="hoyn"><span>{{hoy.nom}}</span><strong class="cif">{{hoy.val}}</strong></span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path d="{{hoy.b}}" style="fill: var(--barra)"></path><path d="{{hoy.u}}" style="fill: var(--serie)"></path><path d="{{hoy.a}}" style="fill: var(--serie)" fill-opacity="0.16"></path><polyline points="{{hoy.l}}" fill="none" style="stroke: var(--serie)" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"></polyline></svg><span class="eje num"><span>{{hoy.x1}}</span><span>{{hoy.x2}}</span></span></button>
+</div>
+<div class="hoyb"><button type="button" class="enl" aria-expanded="{{hoy.ab}}" aria-controls="hoy-mas" on-click="{{hoy.abre}}">{{hoy.abT}}</button><template if="hoy.uno"><p class="ch hoym1">En los medios: <a href="{{hoy.uno.u}}" target="_blank" rel="noopener noreferrer">{{hoy.uno.t}}</a> {{hoy.uno.m}}</p></template><template if="hoy.varias"><span class="hoyv"><span class="ch">Otros días</span><button type="button" class="fl" aria-label="Noticia del día anterior" on-click="{{hoy.menos}}" aria-disabled="{{hoy.noMenos}}">‹</button><button type="button" class="fl" aria-label="Noticia del día siguiente" on-click="{{hoy.mas}}" aria-disabled="{{hoy.noMas}}">›</button></span></template></div>
+<template if="hoy.abierta"><div id="hoy-mas" class="hoym">
+<div><h3 class="h3">Cómo lo leemos</h3><p style="margin-top: 6px; color: var(--tinta2)">{{hoy.lee}}</p><p class="ch" style="margin-top: 6px">Es interpretación nuestra, no un dato de la fuente.</p></div>
+<div><h3 class="h3">Contra cuándo</h3><dl><template each="hoy.cs" as="c"><div><dt>{{c.etq}}</dt><dd class="cif">{{c.val}}</dd><dd class="num" style="color: {{c.col}}">{{c.t}}</dd></div></template></dl></div>
+<template if="hoy.hayMed"><div><h3 class="h3">Operaciones y anuncios en los medios</h3><ul><template each="hoy.med" as="m"><li><a href="{{m.u}}" target="_blank" rel="noopener noreferrer">{{m.t}}</a><span class="ch">{{m.m}}, {{m.f}}</span></li></template></ul><p class="ch" style="margin-top: 8px">Son titulares de cada medio. No los verificamos.</p></div></template>
+</div></template>
+</section></div></template>
+<div class="pan techo {{fam}}"><section class="env frente" aria-labelledby="t-foco">
 <div style="min-width: 0">
-<h1 id="t-foco" class="h1">{{foco.tit}}</h1>
+<h2 id="t-foco" class="h1">{{foco.tit}}</h2>
 <p style="margin-top: 12px; font-size: 18px; color: var(--tinta2); max-width: 680px">{{foco.sub}}</p>
 <div class="dat">
 <p class="{{x.gc}}">{{x.val}}</p>
@@ -94,12 +109,12 @@
 </div>
 <div style="min-width: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px"><h2 class="h3">Argentina en cifras</h2><a href="#indicadores" on-click="{{irInd}}" style="font-size: 15px; font-weight: 600">Ver los {{total}} datos</a></div>
-<ul class="lis"><template each="lista" as="k"><li><button type="button" aria-pressed="{{k.pr}}" on-click="{{k.ir}}"><span class="n">{{k.nom}}</span><span class="cif">{{k.val}}</span><span class="ch">{{k.per}}, {{k.fu}}</span><span class="num" style="font-size: 14px; font-weight: 600; text-align: right; color: {{k.col}}">{{k.t}}</span></button></li></template></ul>
+<ul class="lis"><template each="lista" as="k"><li><button type="button" aria-pressed="{{k.pr}}" on-click="{{k.ir}}"><span class="n">{{k.nom}}</span><svg class="{{k.fam}}" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path d="{{k.b}}" style="fill: var(--barra)"></path><path d="{{k.u}}" style="fill: var(--serie)"></path><polyline points="{{k.l}}" fill="none" style="stroke: var(--serie)" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"></polyline></svg><span class="cif">{{k.val}}</span><span class="ch">{{k.per}}, {{k.fu}}</span><span class="num" style="font-size: 14px; font-weight: 600; text-align: right; color: {{k.col}}">{{k.t}}</span></button></li></template></ul>
 <p class="ch" style="margin-top: 12px">Tocá una cifra y el gráfico cambia. El cambio es contra un año antes. <a href="#detalle" on-click="{{foco.ir}}">Ver {{foco.nom}} en detalle</a></p>
 </div>
 </section></div>
 
-<section class="env sec" aria-labelledby="t-flu">
+<section class="env sec f4" aria-labelledby="t-flu">
 <div class="dos">
 <div>
 <h2 id="t-flu" class="h2">{{fl.tit}}</h2>
@@ -110,14 +125,14 @@
 </div>
 <div>
 <ul><template each="fl.fs" as="f"><li class="cas"><span style="line-height: 1.3"><strong>{{f.n}}</strong><span class="ch" style="display: block; line-height: 1.3">{{f.d}}</span></span><span class="via" aria-hidden="true"><span class="cero" style="left: {{fl.cero}}"></span><span style="left: {{f.l}}; width: {{f.w}}; background: {{f.col}}"></span></span><strong class="cif" style="font-size: 20px; text-align: right">{{f.v}}</strong></li></template></ul>
-<p class="ch" style="margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--linea)">En millones de dólares. Cada barra arranca donde termina la anterior: <b>azul</b>, entraron; <b>gris</b>, salieron. BCRA, Balance cambiario de {{fl.mes}}, datos provisorios. El último mes cargado es {{fl.m1}}. Consultado {{consultado}}.</p>
+<p class="ch" style="margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--linea)">En millones de dólares. Cada barra arranca donde termina la anterior: <b>turquesa</b>, entraron; <b>gris</b>, salieron. BCRA, Balance cambiario de {{fl.mes}}, datos provisorios. El último mes cargado es {{fl.m1}}. Consultado {{consultado}}.</p>
 </div>
 </div>
 </section>
 
 
 <div class="env sec par2">
-<section id="region" aria-labelledby="t-reg">
+<section id="region" class="f2" aria-labelledby="t-reg">
 <h2 id="t-reg" class="h2">{{reg.tit}}</h2>
 <div class="tabs" role="group" aria-label="Comparación" style="margin-top: 10px"><button type="button" aria-pressed="{{reg.pA}}" on-click="{{reg.aA}}">En 12 meses</button><button type="button" aria-pressed="{{reg.pM}}" on-click="{{reg.aM}}">En el mes</button></div>
 <ul style="margin-top: 14px"><template each="reg.fs" as="p"><li class="bar" style="min-height: 52px"><span style="font-weight: {{p.fw}}">{{p.n}}</span><span class="p" aria-hidden="true" style="height: 24px"><span style="width: {{p.w}}; background: {{p.col}}"></span></span><strong class="cif" style="font-size: 20px">{{p.t}}</strong></li></template></ul>
@@ -134,19 +149,20 @@
 </main>
 </template>
 <template if="esInd">
-<nav class="pan secs" aria-label="Secciones de Indicadores"><div class="env"><template each="secs1" as="m"><button type="button" aria-pressed="{{m.pr}}" on-click="{{m.ir}}">{{m.t}}</button></template><i aria-hidden="true"></i><template each="secs2" as="m"><button type="button" aria-pressed="{{m.pr}}" on-click="{{m.ir}}">{{m.t}}</button></template></div></nav>
+<nav class="pan secs" aria-label="Secciones de Indicadores"><div class="env"><template each="secs1" as="m"><button type="button" class="{{m.fam}}" aria-pressed="{{m.pr}}" on-click="{{m.ir}}">{{m.t}}</button></template><i aria-hidden="true"></i><template each="secs2" as="m"><button type="button" aria-pressed="{{m.pr}}" on-click="{{m.ir}}">{{m.t}}</button></template></div></nav>
 <main id="main" tabindex="-1">
 <template if="vTodos">
 <div class="env" style="padding-top: 36px">
 <h1 class="h1">Indicadores de Argentina</h1>
 <p style="margin-top: 10px; font-size: 18px; color: var(--tinta2); max-width: 760px">Los {{total}} datos, por tema, con su último valor y el cambio contra un año antes. Entrá a un tema para ver todos los gráficos juntos.</p>
-<div class="ind3"><template each="todos" as="t"><section><h2><button type="button" on-click="{{t.ir}}">{{t.nom}}</button></h2><p class="ch" style="margin-bottom: 8px">{{t.d}}</p>
+<ul class="ley" aria-label="Qué significa cada color"><li class="f4"><i aria-hidden="true"></i>Dólares y exterior</li><li class="f2"><i aria-hidden="true"></i>Precios y consumo</li><li class="f1"><i aria-hidden="true"></i>Producción, trabajo y personas</li><li class="f3"><i aria-hidden="true"></i>Bancos y finanzas</li><li class="f5"><i aria-hidden="true"></i>Estado</li></ul>
+<div class="ind3"><template each="todos" as="t"><section class="{{t.fam}}"><h2><button type="button" on-click="{{t.ir}}">{{t.nom}}</button></h2><p class="ch" style="margin-bottom: 8px">{{t.d}}</p>
 <template each="t.xs" as="k"><button type="button" class="ren" on-click="{{k.ir}}"><span>{{k.n}}</span><span class="cif">{{k.v}}</span><span class="v num" style="color: {{k.col}}">{{k.t}}</span></button></template></section></template></div>
 </div>
 </template>
 
 <template if="vTema">
-<div class="pan techo"><section class="env frente" aria-labelledby="t-ind">
+<div class="{{fam}}"><div class="pan techo tono {{fam}}"><section class="env frente" aria-labelledby="t-ind">
 <div style="min-width: 0"><h1 id="t-ind" class="h1" style="font-size: 32px">{{x.tit}}</h1>
 <div class="dat">
 <p class="{{x.gc}}">{{x.val}}</p>
@@ -209,12 +225,12 @@
 <p style="margin: 4px 0 14px" aria-live="polite"><strong>{{de.ha}}</strong>: {{de.ht}}</p>
 <div class="anos" role="group" aria-label="Elegir año"><template each="de.hs" as="a"><button type="button" aria-label="{{a.lab}}" aria-pressed="{{a.pr}}" on-click="{{a.ir}}"><span style="height: {{a.h1}}; background: var(--propio)"></span><span style="height: {{a.h2}}; background: var(--serie)"></span></button></template></div>
 <div class="eje num" aria-hidden="true"><span>{{de.h0}}</span><span>{{de.h1}}</span></div>
-<p class="ch" style="margin-top: 12px"><b>Azul</b>: con terceros. <b>Gris</b>: dentro del propio Estado. Dato al {{de.fecha}}. Secretaría de Finanzas y BCRA; la suma de las dos es de Econochanta. No incluye el swap con China ni los préstamos REPO del Central, que no se publican como serie. La fuente trimestral no dice cuánto tiene cada organismo público.</p>
+<p class="ch" style="margin-top: 12px"><b>Fucsia</b>: con terceros. <b>Gris</b>: dentro del propio Estado. Dato al {{de.fecha}}. Secretaría de Finanzas y BCRA; la suma de las dos es de Econochanta. No incluye el swap con China ni los préstamos REPO del Central, que no se publican como serie. La fuente trimestral no dice cuánto tiene cada organismo público.</p>
 </section>
 </template>
 
 <template if="esSector">
-<section class="env sec" aria-labelledby="t-flu">
+<section class="env sec f4" aria-labelledby="t-flu">
 <div class="dos">
 <div>
 <h2 id="t-flu" class="h2">{{fl.tit}}</h2>
@@ -225,31 +241,32 @@
 </div>
 <div>
 <ul><template each="fl.fs" as="f"><li class="cas"><span style="line-height: 1.3"><strong>{{f.n}}</strong><span class="ch" style="display: block; line-height: 1.3">{{f.d}}</span></span><span class="via" aria-hidden="true"><span class="cero" style="left: {{fl.cero}}"></span><span style="left: {{f.l}}; width: {{f.w}}; background: {{f.col}}"></span></span><strong class="cif" style="font-size: 20px; text-align: right">{{f.v}}</strong></li></template></ul>
-<p class="ch" style="margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--linea)">En millones de dólares. Cada barra arranca donde termina la anterior: <b>azul</b>, entraron; <b>gris</b>, salieron. BCRA, Balance cambiario de {{fl.mes}}, datos provisorios. El último mes cargado es {{fl.m1}}. Consultado {{consultado}}.</p>
+<p class="ch" style="margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--linea)">En millones de dólares. Cada barra arranca donde termina la anterior: <b>turquesa</b>, entraron; <b>gris</b>, salieron. BCRA, Balance cambiario de {{fl.mes}}, datos provisorios. El último mes cargado es {{fl.m1}}. Consultado {{consultado}}.</p>
 </div>
 </div>
 </section>
 
+</template>
+
+<template if="t.hayMas">
+<div class="env sec par2"><template each="t.mas" as="m"><section><h2 class="h2" style="font-size: 22px">{{m.t}}</h2><ul style="margin-top: 12px"><template each="m.fs" as="f"><li class="bar"><span style="line-height: 1.25">{{f.n}}</span><span class="p" aria-hidden="true"><span style="width: {{f.w}}; background: {{f.col}}"></span></span><strong class="cif" style="font-size: 17px">{{f.t}}</strong></li></template></ul><p class="ch" style="margin-top: 10px">{{m.nota}} {{m.fu}}.</p></section></template></div>
 </template>
 
 <template if="t.hayGr">
 <section class="env sec" aria-labelledby="t-gr">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; margin-bottom: 16px"><h2 id="t-gr" class="h2">{{t.tit}}</h2><p class="ch">Tocá uno para verlo en grande. El cambio es contra un año antes.</p></div>
-<template each="t.grs" as="g"><div class="grp"><h3>{{g.n}}</h3><div><template each="g.xs" as="k"><button type="button" class="cel" aria-pressed="{{k.pr}}" on-click="{{k.ir}}"><span class="n">{{k.n}}</span><span class="cif">{{k.v}}</span><span class="c"><span class="num" style="color: {{k.col}}; font-weight: 600">{{k.t}}</span> <span style="color: var(--suave)">{{k.p}}</span></span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path d="{{k.b}}" style="fill: var(--barra)"></path><path d="{{k.u}}" style="fill: var(--serie)"></path><path d="{{k.a}}" style="fill: var(--serie)" fill-opacity="0.12"></path><polyline points="{{k.l}}" fill="none" style="stroke: var(--serie)" stroke-width="2" vector-effect="non-scaling-stroke"></polyline></svg></button></template></div></div></template>
+<template each="t.grs" as="g"><template if="g.des"><div class="desp">
+<div class="dc"><div class="dt"><h3><button type="button" aria-expanded="{{g.ab}}" aria-controls="{{g.id}}" on-click="{{g.abre}}">{{g.t}}</button></h3><p class="df">{{g.f}}</p></div>
+<div class="pv" aria-hidden="true"><template if="g.hayTira"><span class="tira"><template each="g.tira" as="p"><span style="flex: {{p.w}} 0 0; background: {{p.bg}}; color: {{p.co}}">{{p.k}}</span></template></span></template><template if="g.hayCols"><span class="cols"><template each="g.cols" as="p"><span><i style="top: {{p.t}}; height: {{p.h}}; background: {{p.bg}}"></i></span></template></span></template></div>
+<span class="mm" aria-hidden="true">{{g.mas}} <b>{{g.sg}}</b></span></div>
+<template if="g.abierto"><div class="dl" id="{{g.id}}">
+<template if="g.hayTabs"><div class="tabs" role="group" aria-label="{{g.t}}: ordenar por"><template each="g.tabs" as="m"><button type="button" aria-pressed="{{m.pr}}" on-click="{{m.ir}}">{{m.t}}</button></template></div></template>
+<div class="dr dh" aria-hidden="true"><span>{{g.c0}}</span><span></span><span class="v1">{{g.c1}}</span><span class="v2">{{g.c2}}</span><span class="sp">{{g.c3}}</span></div>
+<ul><template each="g.fs" as="k"><li><template if="k.ir"><button type="button" class="dr" aria-label="{{k.lab}}" aria-pressed="{{k.pr}}" on-click="{{k.ir}}"><span class="n">{{k.n}}<span class="ch">{{k.d}}</span></span><span class="db" aria-hidden="true"><span style="left: {{k.l}}; width: {{k.w}}; background: {{k.bg}}"></span><i class="{{g.ref}}" style="left: {{g.cero}}"></i></span><span class="v1 cif" style="color: {{k.col}}">{{k.v1}}</span><span class="v2 num"><span class="solom ch">{{g.c2}}</span>{{k.v2}}</span><svg class="sp" viewBox="0 0 200 46" preserveAspectRatio="none"><path d="{{k.b}}" style="fill: {{k.sc}}" fill-opacity="0.45"></path><path d="{{k.u}}" style="fill: {{k.sc}}"></path><polyline points="{{k.p}}" fill="none" style="stroke: {{k.sc}}" stroke-width="2.5" vector-effect="non-scaling-stroke"></polyline></svg></button></template><template if="k.gru"><button type="button" class="dr gru" aria-expanded="{{k.ab}}" on-click="{{k.ir2}}"><span class="n">{{k.n}}<span class="ch">{{k.d}}</span></span><span class="db" aria-hidden="true"><span style="left: {{k.l}}; width: {{k.w}}; background: {{k.bg}}"></span><i class="{{g.ref}}" style="left: {{g.cero}}"></i></span><span class="v1 cif" style="color: {{k.col}}">{{k.v1}}</span><span class="v2 num"><span class="solom ch">{{g.c2}}</span>{{k.v2}}</span><span class="mm" aria-hidden="true">{{k.mas}} <b>{{k.sg}}</b></span></button><template if="k.hayHs"><ul class="hs"><template each="k.hs" as="h"><li><button type="button" class="dr" aria-label="{{h.lab}}" aria-pressed="{{h.pr}}" on-click="{{h.ir}}"><span class="n">{{h.n}}<span class="ch">{{h.d}}</span></span><span class="db" aria-hidden="true"><span style="left: {{h.l}}; width: {{h.w}}; background: {{h.bg}}"></span><i class="{{g.ref}}" style="left: {{g.cero}}"></i></span><span class="v1 cif" style="color: {{h.col}}">{{h.v1}}</span><span class="v2 num"><span class="solom ch">{{g.c2}}</span>{{h.v2}}</span><svg class="sp" viewBox="0 0 200 46" preserveAspectRatio="none"><path d="{{h.b}}" style="fill: {{h.sc}}" fill-opacity="0.45"></path><path d="{{h.u}}" style="fill: {{h.sc}}"></path><polyline points="{{h.p}}" fill="none" style="stroke: {{h.sc}}" stroke-width="2.5" vector-effect="non-scaling-stroke"></polyline></svg></button></li></template></ul></template></template><template if="k.fijo"><div class="dr"><span class="n">{{k.n}}<span class="ch">{{k.d}}</span></span><span class="db" aria-hidden="true"><span style="left: {{k.l}}; width: {{k.w}}; background: {{k.bg}}"></span><i class="{{g.ref}}" style="left: {{g.cero}}"></i></span><span class="v1 cif" style="color: {{k.col}}">{{k.v1}}</span><span class="v2 num"><span class="solom ch">{{g.c2}}</span>{{k.v2}}</span></div></template></li></template></ul><p class="ch dn">{{g.nota}}</p></div></template></div></template>
+<template if="g.cels"><div class="grp"><h3>{{g.n}}</h3><div><template each="g.xs" as="k"><button type="button" class="cel" aria-pressed="{{k.pr}}" on-click="{{k.ir}}"><span class="n">{{k.n}}</span><span class="cif">{{k.v}}</span><span class="c"><span class="num" style="color: {{k.col}}; font-weight: 600">{{k.t}}</span> <span style="color: var(--suave)">{{k.p}}</span></span><svg viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path d="{{k.b}}" style="fill: var(--barra)"></path><path d="{{k.u}}" style="fill: var(--serie)"></path><path d="{{k.a}}" style="fill: var(--serie)" fill-opacity="0.12"></path><polyline points="{{k.l}}" fill="none" style="stroke: var(--serie)" stroke-width="2" vector-effect="non-scaling-stroke"></polyline></svg></button></template></div></div></template></template>
 </section>
 </template>
 
-
-<template if="esPrecios">
-<section class="env sec" aria-labelledby="t-rub">
-<h2 id="t-rub" class="h2">{{pr.tit}}</h2>
-<div class="tabs" role="group" aria-label="Comparar" style="margin-top: 8px"><button type="button" aria-pressed="{{pr.pM}}" on-click="{{pr.aM}}">En el mes</button><button type="button" aria-pressed="{{pr.pA}}" on-click="{{pr.aA}}">En 12 meses</button></div>
-<div class="par2" style="margin-top: 14px"><ul><template each="pr.ru.fs" as="f"><li class="bar"><span style="line-height: 1.25">{{f.n}}</span><span class="p" aria-hidden="true"><span style="width: {{f.w}}; background: {{f.col}}"></span><i style="left: {{pr.ru.pr}}"></i></span><strong class="cif" style="font-size: 18px; color: {{f.col}}">{{f.t}}</strong></li></template></ul>
-<div><h3 class="h3">Por región del país</h3><ul style="margin-top: 8px"><template each="pr.re.fs" as="f"><li class="bar"><span>{{f.n}}</span><span class="p" aria-hidden="true"><span style="width: {{f.w}}; background: {{f.col}}"></span><i style="left: {{pr.re.pr}}"></i></span><strong class="cif" style="font-size: 18px; color: {{f.col}}">{{f.t}}</strong></li></template></ul>
-</div></div>
-<p class="ch" style="margin-top: 14px"><b style="color: var(--mal)">Rojo</b>: subió más que el promedio, {{pr.prom}} (línea de puntos). <b style="color: var(--bien)">Verde</b>: menos. INDEC, IPC de {{pr.mes}}. Consultado {{consultado}}.</p>
-</section>
-</template>
 
 <template if="esBolsa">
 <section class="env sec" aria-labelledby="t-bol">
@@ -261,10 +278,8 @@
 </section>
 </template>
 
-<template if="t.hayMas">
-<div class="env sec par2"><template each="t.mas" as="m"><section><h2 class="h2" style="font-size: 22px">{{m.t}}</h2><ul style="margin-top: 12px"><template each="m.fs" as="f"><li class="bar"><span style="line-height: 1.25">{{f.n}}</span><span class="p" aria-hidden="true"><span style="width: {{f.w}}; background: {{f.col}}"></span></span><strong class="cif" style="font-size: 17px">{{f.t}}</strong></li></template></ul><p class="ch" style="margin-top: 10px">{{m.nota}} {{m.fu}}.</p></section></template></div>
-</template>
-</template>
+
+</div></template>
 
 <template if="vMov">
 <div class="env" style="padding-top: 36px">
@@ -280,7 +295,7 @@
 <h1 class="h1">Qué pasó en cada mandato</h1><p style="margin-top: 10px; font-size: 18px; color: var(--tinta2); max-width: 760px">Muestra qué pasó, no por qué. No es un ranking: cada gobierno empezó desde un lugar distinto.</p>
 <div class="tabs" role="group" aria-label="Indicador" style="margin-top: 14px"><template each="man.ops" as="o"><button type="button" aria-pressed="{{o.pr}}" on-click="{{o.ir}}">{{o.t}}</button></template></div>
 <h2 class="h2" style="margin: 26px 0 14px">{{man.t}}</h2>
-<div aria-live="polite"><template each="man.fs" as="f"><div class="man"><span><strong>{{f.n}}</strong><span class="ch" style="display: block">{{f.a}}</span></span><span class="via" aria-hidden="true" style="height: 40px"><span style="left: {{f.l}}; width: {{f.w}}; background: var(--serie)"></span><span class="cero" style="left: {{man.cero}}"></span></span><span style="text-align: right"><strong class="cif" style="font-size: 27px">{{f.v}}</strong><span class="ch num" style="display: block">{{f.d}}</span></span></div></template></div>
+<div class="{{man.fam}}" aria-live="polite"><template each="man.fs" as="f"><div class="man"><span><strong>{{f.n}}</strong><span class="ch" style="display: block">{{f.a}}</span></span><span class="via" aria-hidden="true" style="height: 40px"><span style="left: {{f.l}}; width: {{f.w}}; background: var(--serie)"></span><span class="cero" style="left: {{man.cero}}"></span></span><span style="text-align: right"><strong class="cif" style="font-size: 27px">{{f.v}}</strong><span class="ch num" style="display: block">{{f.d}}</span></span></div></template></div>
 <div class="par2" style="margin-top: 26px"><p style="color: var(--tinta2)">{{man.nota}}</p><ul style="list-style: disc; padding-left: 20px; font-size: 15px; color: var(--tinta2)"><li>Cada período se mide desde el mes anterior a la asunción.</li><li>Entre 2007 y 2015 el INDEC estuvo intervenido y sus cifras de precios fueron cuestionadas: no son comparables con las posteriores.</li><li>No hubo un índice nacional de precios hasta 2017; lo anterior está empalmado con otras series.</li><li>Las cotizaciones del dólar de los primeros años están redondeadas.</li></ul></div>
 <p class="ch" style="margin-top: 18px">{{man.fu}} Cálculo de Econochanta. Consultado {{consultado}}.</p>
 </div>
@@ -306,6 +321,7 @@
 <section style="margin-top: 34px" aria-labelledby="t-crit"><h2 id="t-crit" class="h2">Cuándo es verde y cuándo es rojo</h2><p style="margin: 8px 0 18px; color: var(--tinta2); max-width: 820px">El color dice si el cambio es mejor o peor para la mayoría de las personas, no si el número subió o bajó. Es un criterio de Econochanta. Cuando la respuesta depende de quién seas, va en gris.</p>
 <template each="crit" as="c"><div class="fue"><strong style="color: {{c.col}}">{{c.t}}</strong><span style="color: var(--tinta2)">{{c.xs}}</span></div></template>
 <p style="margin-top: 14px; color: var(--tinta2); max-width: 820px">En «Qué se movió», la intensidad compara el cambio con el movimiento habitual de ese mismo dato: suave si es menor a tres cuartos de la mediana de sus cambios, fuerte si la supera en un 75%.</p></section>
+<section style="margin-top: 44px" aria-labelledby="t-col"><h2 id="t-col" class="h2">Qué significa cada color</h2><p style="margin-top: 8px; color: var(--tinta2); max-width: 820px">Cada tema tiene su color, y se repite en las secciones, los gráficos y las partes de cada desglose. En los desgloses, el gris es lo que no entra en ningún grupo. El verde y el rojo quedan solo para mejor y peor.</p><ul class="ley" aria-label="Qué significa cada color"><li class="f4"><i aria-hidden="true"></i>Dólares y exterior</li><li class="f2"><i aria-hidden="true"></i>Precios y consumo</li><li class="f1"><i aria-hidden="true"></i>Producción, trabajo y personas</li><li class="f3"><i aria-hidden="true"></i>Bancos y finanzas</li><li class="f5"><i aria-hidden="true"></i>Estado</li></ul></section>
 <section style="margin-top: 44px" aria-labelledby="t-fue"><h2 id="t-fue" class="h2" style="margin-bottom: 14px">De dónde salen los datos</h2><template each="fues" as="f"><div class="fue"><a href="{{f.u}}" target="_blank" rel="noopener" style="font-weight: 700">{{f.n}}</a><span style="color: var(--tinta2)">{{f.d}}</span></div></template></section>
 </div>
 <footer class="env"><div class="pie"><span>La fecha junto a cada cifra es la del dato. Lo consultamos el {{consultado}}. {{viejo}}</span><span><b style="color: var(--bien)">Verde</b>: mejor para la mayoría. <b style="color: var(--mal)">Rojo</b>: peor. Gris: depende de quién seas. <a href="#fuentes" on-click="{{irFue}}">Fuentes y criterio</a></span></div></footer>
@@ -355,9 +371,9 @@
 </main>
 </template>
 </template>
-<script src="motor.js?v=36"></script>
-<script src="glosario.js?v=36"></script>
-<script src="analisis.js?v=36"></script>
-<script src="app.js?v=36"></script>
+<script src="motor.js?v=38"></script>
+<script src="glosario.js?v=38"></script>
+<script src="analisis.js?v=38"></script>
+<script src="app.js?v=38"></script>
 </body>
 </html>

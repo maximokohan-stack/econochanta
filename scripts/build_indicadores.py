@@ -32,7 +32,20 @@ R = {k: (v if isinstance(v, list) else v["points"]) for k, v in J("resumen.json"
 I = J("indec.json")["series"]; I = {k: (v if isinstance(v, list) else v["points"]) for k, v in I.items()}
 E = J("indec_extra.json")["datos"]; DEU = J("deuda.json"); MANU = J("manual.json")
 _dol = intenta("DolarAPI", lambda: get("https://dolarapi.com/v1/dolares"), PREVIO.get("dolares") or [])
-DOL = {x["casa"]: x for x in _dol if x.get("venta")}
+# una punta de compra y una de venta muy separadas no son un precio: pasa en feriados, cuando queda una orden suelta
+def creible(x): return bool(x.get("venta")) and not (x["casa"] in ("bolsa", "contadoconliqui", "cripto") and x.get("compra") and x["venta"] / x["compra"] > 1.06)
+for x in _dol:
+    if x.get("venta") and not creible(x): AVISOS.append(f"DolarAPI: {x['casa']} descartado, compra {x['compra']} y venta {x['venta']}")
+DOL = {x["casa"]: x for x in _dol if creible(x)}
+def limpia(s, ref):  # saca los saltos de más de 10% que el otro dólar financiero no acompaña
+    rf = {a[:10]: v for a, v in ref}; o = []
+    for a, v in s:
+        if o and abs(v / o[-1][1] - 1) > .10 and rf.get(a[:10]) and rf.get(o[-1][0][:10]) and abs(rf[a[:10]] / rf[o[-1][0][:10]] - 1) < .04: continue
+        o.append([a, v])
+    return o
+_mep, _ccl = R["dMep"], R["dCcl"]; R["dMep"], R["dCcl"] = limpia(_mep, _ccl), limpia(_ccl, _mep)
+for k_, a_, b_ in (("MEP", _mep, R["dMep"]), ("CCL", _ccl, R["dCcl"])):
+    if len(a_) != len(b_): AVISOS.append(f"{k_}: {len(a_) - len(b_)} días descartados, el último {[p for p in a_ if p not in b_][-1]}")
 def d912(tipo, tope):
     l = [x for x in get("https://data912.com/live/" + tipo) if x.get("c") and x.get("v") and x.get("pct_change") is not None]
     l.sort(key=lambda x: -x["v"] * x["c"]); return l if tope is None else l[:tope]
@@ -312,14 +325,6 @@ def filas(xs):  # xs: (nombre, valor, texto, tono)
 pc = lambda v, d=1: neg(v, d) + n(v, d) + "%"
 def fdia(s): return f"{dia(U0(s))} {U0(s)[:4]}"
 mas = {k: [] for k in ("dolar", "precios", "actividad", "trabajo", "tasas", "bcra", "estado", "comercio", "mercados")}
-sec_ = sorted([(a, real12(I[k])) for a, k in (("Sector público", "salPublico"), ("Privado en blanco", "salPrivado"), ("Privado informal", "salNoReg"))], key=lambda x: -U(x[1]))
-mas["trabajo"] = [dict(id="quien", t="Quién le ganó a los precios y quién no", filas=filas([(a, U(s), ("+" if U(s) > 0 else "") + pc(U(s)), "bien" if U(s) > 0 else "mal") for a, s in sec_]), nota="Cambio del sueldo en 12 meses, descontada la inflación. El dato del sector informal llega con más demora que los otros.", fu=f"Cálculo de Econochanta con datos del INDEC · {mesan(sec_[0][1])}")]
-tas = [("Plazo fijo a 30 días", td), ("BADLAR", ba), ("TAMAR", ta), ("Adelanto en cuenta", R["tasaAdelantos"]), ("Préstamo personal", tp)]
-mas["tasas"] = [dict(id="lados", t="Lo que pagan y lo que cobran los bancos", filas=filas([(a, U(s), pc(U(s)), "c") for a, s in tas]), nota="Las tres primeras son lo que pagan por depósitos; las dos últimas, lo que cobran por prestar. Tasas nominales anuales.", fu=f"BCRA · {fdia(td)}")]
-dd = [("A plazo", R["depPlazo"]), ("Caja de ahorro", R["depCA"]), ("Cuenta corriente", R["depCC"])]
-cr = [("Documentos", R["credDocumentos"]), ("Adelantos", R["credAdelantos"]), ("Hipotecarios", R["credHipotecarios"]), ("Prendarios", R["credPrendarios"])]
-mas["bcra"] = [dict(id="dep", t="Dónde está la plata depositada", filas=filas([(a, U(s), f"$ {n(U(s)/1e6,1)} bill.", "c") for a, s in dd]), nota="No suma el total: hay otros tipos de depósitos.", fu=f"BCRA · {fdia(dd[0][1])}"),
-  dict(id="cred", t="Qué préstamos crecen más", filas=filas(sorted([(a, yy(s), ("+" if yy(s) > 0 else "") + pc(yy(s), 0), "c") for a, s in cr], key=lambda x: -x[1])), nota=f"Cambio en 12 meses, sin descontar la inflación ({n(infIA,1)}%). Faltan personales y tarjetas.", fu=f"BCRA · {fdia(cr[0][1])}")]
 og = DEU["organismos"]; otr = up["multi"] - sum(og.values()); mm = lambda v: f"US$ {n(v/1000,1)} mil M"
 qu = [("Privados", up["privado"])] + sorted(((k, v) for k, v in og.items()), key=lambda x: -x[1]) + [("Otros organismos", otr), ("Deuda del Banco Central", up["bcra"]["total"])]
 an = DEU["vencimientos"]["anual"]
@@ -376,12 +381,15 @@ sec("pases", "tasas", "Entre bancos", "Pases entre terceros", "Pases", R["tasaPa
 sec("compras", "bcra", "Principales", "Compras de dólares del Central", "Compras del día", R["comprasDivisas"], "usd", "d", "abs", 1, BC, "Dólares que el Central compró, o vendió si es negativo, en el mercado de cambios ese día.", barras=True)
 for id_, key, g_, nm, co, q in (("circ", "circulacion", "Pesos", "Billetes y monedas en circulación", "Billetes en la calle", "Los pesos en efectivo que tienen personas, empresas y bancos."),
   ("dPlazo", "depPlazo", "Depósitos", "Depósitos a plazo", "A plazo", "Plazos fijos y otras colocaciones a término."), ("dAho", "depCA", "Depósitos", "Cajas de ahorro", "Caja de ahorro", "La plata en cajas de ahorro."), ("dCta", "depCC", "Depósitos", "Cuentas corrientes", "Cuenta corriente", "La plata en cuentas corrientes, sobre todo de empresas."),
-  ("cHip", "credHipotecarios", "Préstamos", "Créditos hipotecarios", "Hipotecarios", "Préstamos para comprar o construir una vivienda."), ("cPre", "credPrendarios", "Préstamos", "Créditos prendarios", "Prendarios", "Préstamos con un bien en garantía, casi siempre un auto."), ("cDoc", "credDocumentos", "Préstamos", "Documentos", "Documentos", "Préstamos y descuento de cheques, sobre todo a empresas."), ("cAde", "credAdelantos", "Préstamos", "Adelantos", "Adelantos", "Descubiertos en cuenta corriente.")):
-    sec(id_, "bcra", g_, nm, co, R[key], "bill", "d", "pct", 0, BC, q)
+  ("cHip", "credHipotecarios", "Préstamos", "Créditos hipotecarios", "Hipotecarios", "Préstamos para comprar o construir una vivienda."), ("cPre", "credPrendarios", "Préstamos", "Créditos prendarios", "Prendarios", "Préstamos con un bien en garantía, casi siempre un auto."), ("cDoc", "credDocumentos", "Préstamos", "Documentos", "Documentos", "Préstamos y descuento de cheques, sobre todo a empresas."), ("cAde", "credAdelantos", "Préstamos", "Adelantos", "Adelantos", "Descubiertos en cuenta corriente."),
+  ("cPer", "credPersonales", "Préstamos", "Préstamos personales, total prestado", "Personales", "Lo que deben las personas por préstamos personales."), ("cTar", "credTarjetas", "Préstamos", "Deuda con tarjetas de crédito", "Tarjetas", "Consumos con tarjeta de crédito que todavía no se pagaron.")):
+    sec(id_, "bcra", g_, nm, co, R[key], "bill", "d", "pct", 0, BC, q + (" Solo en pesos, sin descontar la inflación." if g_ == "Préstamos" else ""))
 sec("m2", "bcra", "Pesos", "Crecimiento del dinero (M2)", "Dinero, en un año", R["m2IA"], "pct", "d", "pp", 0, BC, "Cuánto creció en un año la plata disponible: efectivo más cuentas a la vista.", uni="en un año")
 # estado
-for id_, key, g_, nm, co, q in (("iAport", "fAportes", "De dónde sale la plata", "Aportes y contribuciones", "Aportes", "Lo que pagan empleados y empleadores para jubilaciones y seguridad social."), ("iIva", "fIva", "De dónde sale la plata", "IVA", "IVA", "La parte del impuesto al consumo que queda en la Nación."), ("iGan", "fGanancias", "De dónde sale la plata", "Ganancias", "Ganancias", "La parte del impuesto a los ingresos que queda en la Nación."), ("iCheq", "fDebCred", "De dónde sale la plata", "Impuesto al cheque", "Impuesto al cheque", "El impuesto a los débitos y créditos bancarios."), ("iRet", "fDerExp", "De dónde sale la plata", "Retenciones", "Retenciones", "Los derechos que se cobran a las exportaciones."), ("iBp", "fBienesPers", "De dónde sale la plata", "Bienes personales", "Bienes personales", "El impuesto al patrimonio."),
-  ("gJub", "fJubil", "En qué se gasta", "Jubilaciones y pensiones", "Jubilaciones", "El gasto más grande del Estado nacional."), ("gSal", "fSalarios", "En qué se gasta", "Sueldos del Estado", "Sueldos", "Sueldos de la administración nacional."), ("gAsi", "fAsig", "En qué se gasta", "Asignaciones familiares", "Asignaciones", "Asignaciones por hijo y familiares."), ("gPam", "fPami", "En qué se gasta", "PAMI", "PAMI", "Prestaciones de la obra social de jubilados."), ("gPnc", "fPensNC", "En qué se gasta", "Pensiones no contributivas", "Pensiones no contrib.", "Pensiones por discapacidad, vejez y otras que no exigen aportes."), ("gInt", "fIntereses", "En qué se gasta", "Intereses de la deuda", "Intereses", "Se concentran en enero y julio: un mes suelto dice poco.")):
+for id_, key, g_, nm, co, q in (("iAport", "fAportes", "De dónde sale la plata", "Aportes y contribuciones", "Aportes", "Lo que pagan empleados y empleadores para jubilaciones y seguridad social."), ("iIva", "fIva", "De dónde sale la plata", "IVA", "IVA", "La parte del impuesto al consumo que queda en la Nación."), ("iGan", "fGanancias", "De dónde sale la plata", "Ganancias", "Ganancias", "La parte del impuesto a los ingresos que queda en la Nación."), ("iCheq", "fDebCred", "De dónde sale la plata", "Impuesto al cheque", "Impuesto al cheque", "El impuesto a los débitos y créditos bancarios."), ("iRet", "fDerExp", "De dónde sale la plata", "Retenciones", "Retenciones", "Los derechos que se cobran a las exportaciones."), ("iBp", "fBienesPers", "De dónde sale la plata", "Bienes personales", "Bienes personales", "El impuesto al patrimonio."), ("iImp", "fImpoDer", "De dónde sale la plata", "Aranceles a la importación", "Aranceles", "Los derechos que se cobran a lo que entra del exterior."),
+  ("gJub", "fJubil", "En qué se gasta", "Jubilaciones y pensiones", "Jubilaciones", "El gasto más grande del Estado nacional."), ("gSal", "fSalarios", "En qué se gasta", "Sueldos del Estado", "Sueldos", "Sueldos de la administración nacional."), ("gAsi", "fAsig", "En qué se gasta", "Asignaciones familiares", "Asignaciones", "Asignaciones por hijo y familiares."), ("gPam", "fPami", "En qué se gasta", "PAMI", "PAMI", "Prestaciones de la obra social de jubilados."), ("gPnc", "fPensNC", "En qué se gasta", "Pensiones no contributivas", "Pensiones no contrib.", "Pensiones por discapacidad, vejez y otras que no exigen aportes."), ("gSub", "fSubsidios", "En qué se gasta", "Subsidios económicos", "Subsidios", "Lo que pone el Estado en energía, transporte y otros servicios para que cuesten menos."), ("gObr", "fObra", "En qué se gasta", "Obra pública y otros gastos de capital", "Obra pública", "Rutas, agua, vivienda, energía y otras inversiones, incluidas las que se hacen por medio de las provincias."),
+  ("gUni", "fUniversidades", "En qué se gasta", "Universidades nacionales", "Universidades", "Lo que la Nación les transfiere a las universidades."), ("gPro", "fProvincias", "En qué se gasta", "Transferencias a provincias", "Provincias", "Lo que la Nación les envía para gastos corrientes. No incluye la coparticipación."),
+  ("gInt", "fIntereses", "En qué se gasta", "Intereses de la deuda", "Intereses", "Se concentran en enero y julio: un mes suelto dice poco.")):
     sec(id_, "estado", g_, nm, co, R[key], "bill2", "m", "pct", 0, HA, q + " En pesos de cada mes, sin descontar la inflación.", barras=True)
 tot_ = [[p["fecha"], p["total"] + p["bcra"]["total"]] for p in pts]; ST = U(tot_); INT = up["agencias"]
 FD = "Secretaría de Finanzas y BCRA; suma de Econochanta"
@@ -446,10 +454,60 @@ for x in INDS:
     if x["id"] == "base": x["g"] = "Pesos"
     if x["id"] == "depositos": x["g"] = "Depósitos"
     if x["id"] == "prestamos": x["g"] = "Préstamos"
-CL = dict(infM="Inflación del mes", infIA="Inflación en 12 meses", nucleo="Inflación núcleo", regulados="Precios regulados", estacionales="Precios estacionales", salPriv="Sueldo privado en blanco", salPub="Sueldo público", salInf="Sueldo informal", sueldo="Sueldo en blanco", ripte="Sueldo promedio, en pesos", informal="Trabajo informal", dPlazo="Depósitos a plazo", dAho="Cajas de ahorro", dCta="Cuentas corrientes", cHip="Créditos hipotecarios", cPre="Créditos prendarios", cDoc="Préstamos con documentos", cAde="Préstamos por adelantos",
+CL = dict(cPer="Préstamos personales", cTar="Tarjetas de crédito", gSub="Subsidios", gObr="Obra pública", gUni="Universidades", gPro="Envíos a provincias", iImp="Aranceles", infM="Inflación del mes", infIA="Inflación en 12 meses", nucleo="Inflación núcleo", regulados="Precios regulados", estacionales="Precios estacionales", salPriv="Sueldo privado en blanco", salPub="Sueldo público", salInf="Sueldo informal", sueldo="Sueldo en blanco", ripte="Sueldo promedio, en pesos", informal="Trabajo informal", dPlazo="Depósitos a plazo", dAho="Cajas de ahorro", dCta="Cuentas corrientes", cHip="Créditos hipotecarios", cPre="Créditos prendarios", cDoc="Préstamos con documentos", cAde="Préstamos por adelantos",
   deuda="Deuda, solo terceros", deudaTot="Deuda total", deudaInt="Deuda intra-Estado", gSal="Sueldos del Estado", gInt="Intereses de la deuda", iAport="Aportes", primario="Resultado primario", financiero="Resultado financiero", saldo="Saldo comercial", cc="Cuenta corriente", camCC="Cta. corriente cambiaria", camBie="Dólares por bienes", camSer="Dólares por servicios", camInt="Dólares por intereses", camAho="Dólares para ahorro", camPre="Dólares por préstamos", camFmi="Dólares con el FMI", camRes="Efecto en reservas", bpB="Bienes (trimestre)", bpS="Servicios (trimestre)", breBlue="Brecha del blue", breMep="Brecha del MEP", brecha="Brecha del CCL", compras="Compras del Central", m2="Dinero (M2)")
 
 for x in INDS: x["cl"] = CL.get(x["id"], x["corto"])
+
+# ---------- desgloses ----------
+# cada uno reemplaza en la web a las tarjetas de su grupo: una lista ordenada, con el peso de cada parte y cuánto cambió
+XI = {x["id"]: x for x in INDS}; _ia = {a[:7]: v for a, v in ia}
+DE12 = dict(rAlim=pt(er["01"]), rBeb=I["ipcBebidas"], rRopa=I["ipcPrendas"], rViv=pt(er["04"]), rEqui=I["ipcEquipamiento"], rSalud=I["ipcSalud"], rTrans=I["ipcTransporte"], rComu=I["ipcComunicaciones"], rRecr=pt(er["09"]), rEduc=I["ipcEducacion"], rRest=pt(er["11"]), rVar=pt(er["12"]))
+for k, s_ in DE12.items(): XI[k]["ia"] = float(Decimal(repr(yy(s_))).quantize(Decimal("0.1"), ROUND_HALF_UP))
+def real(s_):  # cambio en 12 meses, descontada la inflación del mismo período (o de los últimos 12 meses publicados)
+    return round(((1 + yy(s_) / 100) / (1 + _ia.get(U0(s_)[:7], infIA) / 100) - 1) * 100, 1)
+def suma(*ss):  # suma por fecha, solo donde están todas
+    ms = [{a[:10]: v for a, v in z} for z in ss]; return [[a, sum(m[a] for m in ms)] for a in sorted(ms[0]) if all(a in m for m in ms)]
+def resta(a, b): mb = {x[:10]: v for x, v in b}; return [[x, v - mb[x[:10]]] for x, v in a if x[:10] in mb]
+# grupos de cada desglose: (nombre, nombre corto, color, ids). El color dice de qué se trata y se repite en toda la web: 1 trabajo y personas, 2 precios y consumo, 3 bancos y finanzas, 4 dólares y exterior, 5 Estado
+GRU = {"Depósitos": [("A plazo", "A plazo", 3, ["dPlazo"]), ("A la vista", "A la vista", 1, ["dAho", "dCta"])],
+  "Préstamos": [("Tarjetas y personales", "Tarjetas", 1, ["cTar", "cPer"]), ("Documentos y adelantos", "Documentos", 3, ["cDoc", "cAde"]), ("Con garantía", "Garantía", 2, ["cHip", "cPre"]), ("En dólares", "Dólares", 4, [])],
+  "De dónde sale la plata": [("Aportes", "Aportes", 1, ["iAport"]), ("Consumo y pagos", "Consumo", 2, ["iIva", "iCheq"]), ("Ganancias y patrimonio", "Ganancias", 5, ["iGan", "iBp"]), ("Comercio exterior", "Exterior", 4, ["iRet", "iImp"])],
+  "En qué se gasta": [("Jubilaciones y ayuda social", "Jubilaciones", 1, ["gJub", "gAsi", "gPam", "gPnc"]), ("Sueldos y universidades", "Sueldos", 5, ["gSal", "gUni"]), ("Subsidios y obra pública", "Subsidios", 2, ["gSub", "gObr"]), ("Provincias", "Provincias", 4, ["gPro"]), ("Intereses de la deuda", "Intereses", 3, ["gInt"])]}
+def parte(tema, g, t, total, partes, resto, de, k, dec, cola):  # partes: (id, serie, cómo se dice en la frase)
+    fe = min(U0(z)[:10] for z in [total] + [q[1] for q in partes] + [q[1] for q in resto]); c = lambda z: [p for p in z if p[0][:10] <= fe]
+    T = U(c(total)); fs = []
+    for id_, z, _ in partes: XI[id_]["part"] = round(U(c(z)) / T * 100, 1); XI[id_]["real"] = real(c(z)); fs.append(id_)
+    rs = [dict(n=a, d=d, v=f(U(c(z)), k), part=round(U(c(z)) / T * 100, 1), real=real(c(z))) for a, z, d, _ in resto]
+    if abs(sum(XI[i]["part"] for i in fs) + sum(z["part"] for z in rs) - 100) > 1: AVISOS.append(f"{g}: las partes no suman el total, no se arma el desglose"); return None
+    top = sorted([(XI[a]["part"], b) for a, _, b in partes] + [(z["part"], q[3]) for z, q in zip(rs, resto) if q[3]], key=lambda q: -q[0])[:2]
+    mv = sorted([(XI[a]["real"], XI[a]["corto"]) for a, _, _ in partes if XI[a]["part"] >= 1]); hi, lo = mv[-1], mv[0]
+    baja = lambda t_: t_ if t_[:2].isupper() else t_[0].lower() + t_[1:]
+    dice = lambda q: f"{baja(q[1])}, {n(q[0], 1)}% {'por encima de' if q[0] > 0 else 'por debajo de'} la inflación"
+    fr2 = f"Lo que más creció en un año: {dice(hi)}." if hi[0] > 0 else f"Todo creció menos que la inflación. Lo que menos perdió: {dice(hi)}."
+    if lo[0] < 0 and lo != hi: fr2 += f" Lo que más cayó: {dice(lo)}."
+    rt = real(c(total)); ZS = {a: c(z) for a, z, _ in partes}; gs = []
+    assert sorted(i for *_, q in GRU[g] for i in q) == sorted(fs), g  # cada parte está en un grupo, y en uno solo
+    for a, co_, col, q in GRU[g]:
+        if len(q) > 1: z = suma(*[ZS[i] for i in q]); gs.append(dict(n=a, k=co_, c=col, ids=q, v=f(U(z), k), part=round(U(z) / T * 100, 1), real=real(z)))
+        else: gs.append(dict(n=a, k=co_, c=col, ids=q))  # un solo dato: la fila es ese dato
+    return dict(tema=tema, g=g, tipo="parte", t=t, ids=fs, grupos=gs, resto=rs, f1=f"De cada $ 100 {de}, {n(top[0][0])} {top[0][1]} y {n(top[1][0])} {top[1][1]}.", f2=fr2,
+        nota=f"Total: $ {n(T / 1e6, dec)} billones, {per(fe, "m" if k == "bill2" else "d")}. Contra un año antes, {contra(rt)} descontada la inflación. {cola}")
+ORO = lambda t_: "BCRA. El cambio descuenta la inflación de los 12 meses a " + mesan(ia) + "." + t_
+gt = suma(R["fGastoPrim"], R["fIntereses"]); ING = [("iAport", "fAportes", "son aportes"), ("iIva", "fIva", "son IVA"), ("iGan", "fGanancias", "son Ganancias"), ("iCheq", "fDebCred", "son impuesto al cheque"), ("iRet", "fDerExp", "son retenciones"), ("iImp", "fImpoDer", "son aranceles"), ("iBp", "fBienesPers", "son Bienes personales")]
+GAS = [("gJub", "fJubil", "van a jubilaciones"), ("gSal", "fSalarios", "a sueldos"), ("gSub", "fSubsidios", "a subsidios"), ("gAsi", "fAsig", "a asignaciones"), ("gPam", "fPami", "al PAMI"), ("gObr", "fObra", "a obra pública"), ("gUni", "fUniversidades", "a universidades"), ("gPnc", "fPensNC", "a pensiones no contributivas"), ("gPro", "fProvincias", "a provincias"), ("gInt", "fIntereses", "a intereses")]
+DEP = [("dPlazo", "depPlazo", "están a plazo"), ("dAho", "depCA", "en cajas de ahorro"), ("dCta", "depCC", "en cuentas corrientes")]
+CRE = [("cDoc", "credDocumentos", "con documentos"), ("cTar", "credTarjetas", "con tarjeta"), ("cPer", "credPersonales", "son préstamos personales"), ("cAde", "credAdelantos", "son adelantos"), ("cHip", "credHipotecarios", "son hipotecarios"), ("cPre", "credPrendarios", "son prendarios")]
+L_ = lambda q: [(a, R[b], c) for a, b, c in q]; S_u = lambda q: suma(*[R[b] for _, b, _ in q]); HC = "Secretaría de Hacienda (IMIG), vía datos.gob.ar; las partes y el cambio los calcula Econochanta."
+DESG = [
+  dict(tema="precios", g="Por rubro, suba del mes", tipo="precio", t="Por rubro", ids=list(DE12)),
+  dict(tema="trabajo", g="Sueldos, descontada la inflación", tipo="signo", t="Sueldos contra precios", ids=["sueldo", "salPriv", "salPub", "salInf"], nota=f"Cambio en 12 meses, a {mesan(sr)}. A la derecha de la línea, el sueldo le ganó a los precios. El dato del sector informal llega con más demora que los otros. Cálculo de Econochanta con datos del INDEC."),
+  dict(tema="tasas", g="Lo que pagan por depósitos", junta=["Lo que cobran los bancos", "Entre bancos"], tipo="tasa", t="Lo que pagan y lo que cobran los bancos", ids=["tasaDep", "badlar", "tamar", "tasaPers", "adel", "baibar", "pases"], f1=f"Por un plazo fijo pagan {pc(U(td))} al año. Por un préstamo personal cobran {pc(U(tp))}.", nota="Tasas nominales anuales, sin gastos ni impuestos. BCRA, al " + fdia(td) + "."),
+  parte("bcra", "Depósitos", "Depósitos", dp, L_(DEP), [("Otros depósitos", resta(dp, S_u(DEP)), "", "")], "depositados", "bill", 1, ORO(" Incluye los depósitos en dólares, pasados a pesos.")),
+  parte("bcra", "Préstamos", "Préstamos", pr, L_(CRE), [("En dólares", resta(pr, suma(S_u(CRE), R["credOtros"])), "Pasados a pesos", "son en dólares"), ("Otros en pesos", R["credOtros"], "", "")], "prestados", "bill", 1, ORO(" «En dólares» es el total menos los préstamos en pesos.")),
+  parte("estado", "De dónde sale la plata", "De dónde sale la plata", R["fIngresos"], L_(ING), [("Todo lo demás", resta(R["fIngresos"], S_u(ING)), "", "")], "que entran al Estado", "bill2", 2, HC),
+  parte("estado", "En qué se gasta", "En qué se gasta", gt, L_(GAS), [("Todo lo demás", resta(gt, S_u(GAS)), "", "")], "que gasta el Estado", "bill2", 2, HC)]
+DESG = [z for z in DESG if z]
 
 # ---------- deuda, precios, región, mandatos y preguntas ----------
 DEUX = dict(hist=[[(MESL[int(up["fecha"][5:7])-1].capitalize() + " " + up["fecha"][:4]) if not h["anio"].isdigit() else h["anio"], h["total"], h["neta"]] for h in DEU["historia"]], tot=round(ST), ter=round(S_),
@@ -505,7 +563,7 @@ accH = f"{AHORA:%H:%M}" + f" del {dia(HOY)}" if ACC else PREVIO.get("accH", "")
 ORDEN = {t: i for i, (t, _) in enumerate(TE)}; INDS.sort(key=lambda x: ORDEN[x["tema"]])
 for x in INDS:
     for k in ("ant", "pri", "aprox"): x.pop(k, None)
-out = dict(generado=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), consultado=CONS, hoy=HOY, F=F, temas=[dict(id=a, nom=b, mas=mas[a]) for a, b in TE], inds=INDS, flujo=FLU, deudaX=DEUX, precios=PREC, region=REG, mandatos=MAND, preguntas=PREG, dolares=[{k: x.get(k) for k in ("casa", "venta", "fechaActualizacion")} for x in DOL.values()], acc=acc, accH=accH)
+out = dict(generado=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), consultado=CONS, hoy=HOY, F=F, temas=[dict(id=a, nom=b, mas=mas[a]) for a, b in TE], inds=INDS, flujo=FLU, deudaX=DEUX, precios=PREC, desgloses=DESG, region=REG, mandatos=MAND, preguntas=PREG, dolares=[{k: x.get(k) for k in ("casa", "compra", "venta", "fechaActualizacion")} for x in DOL.values()], acc=acc, accH=accH)
 if len(INDS) < 95: sys.exit("Faltan indicadores, no se guarda")
 txt = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 if "NaN" in txt or "Infinity" in txt: sys.exit("Hay valores inválidos, no se guarda")

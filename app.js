@@ -22,6 +22,7 @@ const PAGINAS_VIEJAS = { metodologia: "fuentes", glosario: "fuentes" };
 const ID_NUEVO = { transporte: "rTrans", salud: "rSalud", educacion: "rEduc", prendas: "rRopa", equipamiento: "rEqui", comunicaciones: "rComu", bebidas: "rBeb", tcMay: "mayorista", circ: "circ", tasaPases: "pases", tasaBaibar: "baibar", tasaAdelantos: "adel", depCC: "dCta", depCA: "dAho", depPlazo: "dPlazo", credAdelantos: "cAde", credDocumentos: "cDoc", credHipotecarios: "cHip", credPrendarios: "cPre", salarios: "sueldo", salNoReg: "salInf", resPrim: "primario", resFin: "financiero", intereses: "gInt", iva: "iIva", ganancias: "iGan", aportes: "iAport", derExp: "iRet", debCred: "iCheq", bienesPers: "iBp", jubil: "gJub", pami: "gPam", asig: "gAsi", pensNC: "gPnc", salEstado: "gSal", recaudIA: "recaud", bpCC: "cc", bpCF: "bpF", bpBienes: "bpB", bpServicios: "bpS" };
 const GLOSA_NO = ["salarios", "salNoReg", "salPriv", "salPub", "pbi", "recaud"]; // el dato de ahora se calcula distinto que el que explica el glosario
 const CINTA = [["riesgo", "Riesgo país"], ["oficial", "Dólar oficial"], ["blue", "Dólar blue"], ["mep", "Dólar MEP"], ["ccl", "Dólar CCL"], ["tarjeta", "Dólar tarjeta"], ["cripto", "Dólar cripto"], ["brecha", "Brecha"], ["reservas", "Reservas"], ["compras", "Compras del día"], ["badlar", "BADLAR"], ["tasaDep", "Plazo fijo"], ["uva", "UVA"]];
+const RARO = ["bolsa", "contadoconliqui", "cripto"]; // si la compra y la venta están muy separadas no hay un precio real (pasa en feriados): se descarta
 const EMPRESA = { GGAL: "Galicia", YPFD: "YPF", PAMP: "Pampa", BMA: "Macro", TXAR: "Ternium", ALUA: "Aluar", CEPU: "Central Puerto", TGSU2: "TGS", BBAR: "Francés", LOMA: "Loma Negra", TGNO4: "TGN", SUPV: "Supervielle", TECO2: "Telecom", EDN: "Edenor", TRAN: "Transener", CRES: "Cresud", COME: "Comercial del Plata", VALO: "Grupo Valores", BYMA: "BYMA", METR: "Metrogas", IRSA: "IRSA", MIRG: "Mirgor", AGRO: "Agrometal", CVH: "Cablevisión Holding", BHIP: "Banco Hipotecario", ECOG: "Ecogas", MOLI: "Molinos", LEDE: "Ledesma", HARG: "Holcim", TS: "Tenaris" };
 
 const nb = (t) => t.replace(/\$ /g, "$\u00a0").replace(/ bill\./g, "\u00a0bill.").replace(/ pp/g, "\u00a0pp").replace(/ pb"/g, '\u00a0pb"'); // el número no se corta de su unidad
@@ -29,6 +30,8 @@ const bsas = (t) => new Date(t - 3 * 3600000).toISOString(); // fecha y hora de 
 const diaMes = (f) => Number(f.slice(8, 10)) + " " + MES3[Number(f.slice(5, 7)) - 1];
 const pedir = (url, ms) => { const c = new AbortController(); const t = setTimeout(() => c.abort(), ms || 15000); return fetch(url, { signal: c.signal }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); }).finally(() => clearTimeout(t)); };
 
+// cada color dice de qué se trata: f1 producción, trabajo y personas; f2 precios y consumo; f3 bancos y finanzas; f4 dólares y exterior; f5 Estado
+const FAM = { dolar: "f4", precios: "f2", actividad: "f1", trabajo: "f1", tasas: "f3", bcra: "f3", estado: "f5", comercio: "f4", mercados: "f3" };
 class App {
   constructor() {
     this.state = {}; this.scrolls = {};
@@ -85,7 +88,7 @@ class App {
   /* ---------- datos ---------- */
 
   async traer() {
-    const [base, dol, acc] = await Promise.allSettled([pedir("data/indicadores.json"), pedir("https://dolarapi.com/v1/dolares"), pedir("https://data912.com/live/arg_stocks")]);
+    const [base, dia, dol, acc] = await Promise.allSettled([pedir("data/indicadores.json"), pedir("data/diaria.json"), pedir("https://dolarapi.com/v1/dolares"), pedir("https://data912.com/live/arg_stocks")]);
     if (base.status === "rejected" && !this._txt) throw base.reason;
     if (base.status === "fulfilled") { JSON.parse(base.value); this._txt = base.value; }
     const I = JSON.parse(nb(this._txt)); const X = {}; I.inds.forEach((x) => { X[x.id] = x; });
@@ -93,6 +96,7 @@ class App {
     // el archivo dice «hoy» por el día en que se armó: si es de otro día, va la fecha
     if (I.hoy !== hoy) I.inds.forEach((x) => { if (x.pc === "hoy") { x.pc = diaMes(I.hoy); x.per = x.per === "hoy" ? x.datoDe : x.per.replace("hoy", diaMes(I.hoy)); } });
     this._i = I; this._x = X; this._t = ahora;
+    if (dia.status === "fulfilled") this._dia = this.intenta(() => JSON.parse(nb(dia.value)).notas.filter((z) => z.fecha <= hoy && X[z.id])) || this._dia;
     const lista = dol.status === "fulfilled" ? this.intenta(() => JSON.parse(dol.value)) : null;
     if (Array.isArray(lista)) this.intenta(() => this.dolaresEnVivo(lista, hoy, ahora));
     const ac = acc.status === "fulfilled" ? this.intenta(() => this.especies(acc.value)) : null;
@@ -104,7 +108,7 @@ class App {
     return this.traer().then(() => { this.render(); if (this.state.pantalla === "noticias") this.traerNoticias(); if (this._bonos) { this._bonos = null; if (this.state.ver === "tema" && this._x[this.state.ind].tema === "mercados") this.traerBonos(); } });
   }
   dolaresEnVivo(lista, hoy, ahora) {
-    const C = {}; lista.forEach((d) => { if (d.venta > 0 && d.fechaActualizacion) C[d.casa] = d; });
+    const C = {}; lista.forEach((d) => { if (d.venta > 0 && d.fechaActualizacion && !(RARO.includes(d.casa) && d.compra && d.venta / d.compra > 1.06)) C[d.casa] = d; });
     const cons = diaMes(hoy) + " " + hoy.slice(0, 4) + ", " + bsas(ahora).slice(11, 16); const of = C.oficial;
     this._i.inds.forEach((x) => {
       const V = x.vivo, c = V && C[V.casa]; if (!c) return;
@@ -198,8 +202,8 @@ class App {
       tabla: v.map((w, j) => ({ f: F(j), v: this.fv(w, x.k), c: j ? this.cambio(w, v[j - 1], x).t : '—' })).reverse(),
     };
   }
-  chico(x) {
-    const S = x.ser.w || x.ser.b; const v = S.v.slice(x.ser.w ? -53 : -25); const n = v.length; let lo = Math.min(...v), hi = Math.max(...v); if (x.barras) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
+  chico(x, valores) {
+    const S = x.ser.w || x.ser.b; const v = valores || S.v.slice(x.ser.w ? -53 : -25); const n = v.length; let lo = Math.min(...v), hi = Math.max(...v); if (x.barras) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
     const Y = (w) => 44 - ((w - lo) / ((hi - lo) || 1)) * 42;
     if (x.barras) { const a = 200 / n; const B = (w, j) => { const y0 = Y(0), y1 = Y(w), h = Math.max(1.2, Math.abs(y1 - y0)); return 'M' + (j * a + a * 0.12).toFixed(1) + ' ' + Math.min(y0, y1).toFixed(1) + 'h' + (a * 0.76).toFixed(1) + 'v' + h.toFixed(1) + 'h-' + (a * 0.76).toFixed(1) + 'Z'; }; const p = v.map(B); return { b: p.slice(0, -1).join(''), u: p[n - 1], a: '', l: '' }; }
     const p = v.map((w, j) => ((j / (n - 1)) * 200).toFixed(1) + ',' + Y(w).toFixed(1)); return { b: '', u: '', a: 'M0,46L' + p.join('L') + 'L200,46Z', l: p.join(' ') };
@@ -246,14 +250,28 @@ class App {
       meses: M.map((m, j) => ({ lab: m[0] + ': ' + sg(m[2]) + ' millones de dólares', pr: j === k ? 'true' : 'false', ir: () => fija(j), t: (m[2] >= 0 ? cero - H(m[2]) : cero).toFixed(1) + '%', h: Math.max(1.5, Math.abs(H(m[2]))).toFixed(1) + '%', col: m[2] >= 0 ? 'var(--bien)' : 'var(--mal)' })),
       m0: M[0][0], m1: M[n - 1][0], menos: () => fija(k - 1), mas: () => fija(k + 1) };
   }
+  // noticia del día: la elige scripts/build_diaria.py; acá solo se muestra, con el gráfico cortado en la fecha de su dato
+  hoy(s, XX) {
+    const N = this._dia; if (!N || !N.length) return null;
+    const k = Math.min(s.nd || 0, N.length - 1), z = N[k], x = XX[z.id], S = x.ser.d || x.ser.b;
+    const u = S.u; let v = S.v.slice(), at = 0; const D = (f) => Date.parse(f), ME = (f) => Number(f.slice(0, 4)) * 12 + Number(f.slice(5, 7));
+    at = u === "d" ? Math.round((D(S.fin) - D(z.dato)) / 86400000) : Math.round((ME(S.fin) - ME(z.dato)) / { m: 1, q: 3, s: 6 }[u]);
+    if (at > 0 && at < v.length - 8) v = v.slice(0, v.length - at); else at = 0;
+    v = v.slice(u === "d" ? -61 : -25); const F = (f) => { const d = new Date(D(f)); return ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"][d.getUTCDay()] + " " + d.getUTCDate() + " de " + MESL[d.getUTCMonth()]; };
+    const esHoy = z.fecha === bsas(this._t).slice(0, 10), ab = !!s.nab; const va = (j) => () => this.setState({ nd: Math.max(0, Math.min(N.length - 1, j)) });
+    return { fam: FAM[x.tema], que: { "Dato nuevo": "Dato nuevo", "Operación": "Operación del día", "Movimiento": "Movimiento del día" }[z.tipo] || "Último dato publicado", fecha: (esHoy ? "Hoy, " : "") + F(z.fecha), tit: z.tit, txt: z.txt, nom: x.corto + ", " + z.per, val: z.val, ...this.chico(x, v), x1: this.fecha(S.fin, u, at + v.length - 1), x2: this.fecha(S.fin, u, at), ir: this.abre(z.id), lab: "Ver " + x.nom + " en detalle. " + z.val + ", " + z.per,
+      fu: "Fuente: " + z.fuente + ".", uno: z.medios[0] && /^https:/.test(z.medios[0].u) ? { t: z.medios[0].t, m: z.medios[0].m, u: z.medios[0].u } : null, ab: ab ? "true" : "false", abierta: ab, abT: ab ? "Ver menos" : "Cómo leerlo", abre: () => this.setState({ nab: !ab }), lee: z.lee || x.lect || x.que,
+      cs: z.comps.map((c) => ({ etq: c.etq, val: c.val, t: c.txt.replace("= ", "") + (c.pal && c.pal !== "neutral" ? ", " + c.pal : ""), col: "var(--" + c.tono + ")" })), hayMed: z.medios.length > 0, med: z.medios.filter((m) => /^https:/.test(m.u)).map((m) => ({ t: m.t, u: m.u, m: m.m, f: diaMes(bsas(D(m.f))) })),
+      varias: N.length > 1, menos: va(k + 1), mas: va(k - 1), noMenos: k >= N.length - 1 ? "true" : "false", noMas: k ? "false" : "true" };
+  }
   inicio(s, I, XX) {
     const R = I.region, C = I.preguntas;
     const x = XX[s.hi || 'infM']; const f = this.ficha(x); const rk = s.reg || 'ia'; const mx = Math.max(...R.paises.map((p) => p[rk]));
     const L = ['infM', 'infIA', 'oficial', 'emae', 'desoc', 'reservas', 'badlar', 'riesgo', 'camRes', 'deuda']; const FU = { oficial: 'DolarAPI', reservas: 'BCRA', badlar: 'BCRA', riesgo: 'ArgentinaDatos', camRes: 'BCRA', deuda: 'Finanzas y BCRA' };
     const k = s.clave || 0;
-    return { x: f, gr: this.grafico(x, s), fl: this.flujo(s, I),
-      foco: { nom: x.nom.charAt(0).toLowerCase() + x.nom.slice(1), ir: this.abre(x.id), tit: x.titIni || f.tit, sub: x.subIni || x.que },
-      lista: L.map((id) => { const y = XX[id]; const c = y.comps[y.comps.length - 1]; return { nom: { emae: 'Actividad económica', reservas: 'Reservas brutas', oficial: 'Dólar oficial', camRes: 'Dólares: entran menos salen' }[id] || y.nom, val: y.valIni || y.val, per: y.perIni || y.pc, fu: FU[id] || 'INDEC', t: c.txt + (c.pal && c.pal !== 'neutral' ? ', ' + c.pal : ''), col: 'var(--' + c.tono + ')', pr: id === x.id ? 'true' : 'false', ir: () => this.setState({ hi: id, i: null, rg: null, fmt: 'g' }) }; }),
+    return { x: f, gr: this.grafico(x, s), fl: this.flujo(s, I), hoy: this.hoy(s, XX),
+      fam: FAM[x.tema], foco: { nom: x.nom.charAt(0).toLowerCase() + x.nom.slice(1), ir: this.abre(x.id), tit: x.titIni || f.tit, sub: x.subIni || x.que },
+      lista: L.map((id) => { const y = XX[id]; const c = y.comps[y.comps.length - 1]; return { ...this.chico(y), fam: FAM[y.tema], nom: { emae: 'Actividad económica', reservas: 'Reservas brutas', oficial: 'Dólar oficial', camRes: 'Dólares: entran menos salen' }[id] || y.nom, val: y.valIni || y.val, per: y.perIni || y.pc, fu: FU[id] || 'INDEC', t: c.txt + (c.pal && c.pal !== 'neutral' ? ', ' + c.pal : ''), col: 'var(--' + c.tono + ')', pr: id === x.id ? 'true' : 'false', ir: () => this.setState({ hi: id, i: null, rg: null, fmt: 'g' }) }; }),
       reg: { tit: rk === 'ia' ? R.titIa : R.titM, fu: R.fuente, pA: rk === 'ia' ? 'true' : 'false', pM: rk === 'm' ? 'true' : 'false', aA: () => this.setState({ reg: 'ia' }), aM: () => this.setState({ reg: 'm' }), base: rk === 'ia' ? R.baseIa : R.baseM,
         fs: R.paises.map((p, j) => ({ n: p.n, t: rk === 'ia' ? p.tIa : p.tM, w: Math.max(1, (p[rk] / mx) * 100).toFixed(1) + '%', col: j ? 'var(--barra)' : 'var(--serie)', fw: j ? '500' : '700' })) },
       claves: C.map(([p], j) => ({ p, pr: j === k ? 'true' : 'false', ir: () => this.setState({ clave: j }) })), resp: C[k][1] };
@@ -263,18 +281,22 @@ class App {
     const CT = { trabajo: 'Trabajo y sueldos', mercados: 'Riesgo y bolsa', comercio: 'Sector externo', estado: 'Estado y deuda' };
     const DE = { dolar: 'Seis cotizaciones, el mayorista y las brechas', precios: 'Inflación, los 12 rubros, canastas y UVA', actividad: 'EMAE, industria, construcción y PBI', trabajo: 'Empleo, informalidad, sueldos y pobreza', tasas: 'Lo que pagan y lo que cobran los bancos', bcra: 'Reservas, pesos, depósitos y préstamos', estado: 'Resultado, ingresos, gastos y deuda', comercio: 'Comercio, dólares que entran y salen, balance de pagos', mercados: 'Riesgo país, acciones y bonos' };
     const out = {
-      secs1: [{ t: 'Todos', pr: si(ver === 'todos'), ir: this.ir('indicadores', { ver: 'todos' }) }].concat(I.temas.map((t) => ({ t: CT[t.id] || t.nom, pr: si(ver === 'tema' && t.id === tm.id), ir: this.abre(de(t.id)[0].id) }))),
+      secs1: [{ t: 'Todos', fam: '', pr: si(ver === 'todos'), ir: this.ir('indicadores', { ver: 'todos' }) }].concat(I.temas.map((t) => ({ t: CT[t.id] || t.nom, fam: FAM[t.id], pr: si(ver === 'tema' && t.id === tm.id), ir: this.abre(de(t.id)[0].id) }))),
       secs2: [['mov', 'Qué se movió'], ['man', 'Mandatos'], ['tab', 'Tabla']].map(([k, t]) => ({ t, pr: si(ver === k), ir: this.ir('indicadores', { ver: k }) })),
-      vTodos: ver === 'todos', vTema: ver === 'tema', vMov: ver === 'mov', vMan: ver === 'man', vTab: ver === 'tab',
+      fam: ver === 'tema' ? FAM[tm.id] : '', vTodos: ver === 'todos', vTema: ver === 'tema', vMov: ver === 'mov', vMan: ver === 'man', vTab: ver === 'tab',
     };
-    if (ver === 'todos') out.todos = I.temas.map((t) => ({ nom: t.nom, d: DE[t.id], ir: this.abre(de(t.id)[0].id), xs: de(t.id).map((k) => { const a = this.anual(k); return { n: k.cl, v: k.val, col: a.col, t: a.t.replace('= sin cambios', '=').replace(/(US)?\$\s/, '').replace(' M', ''), ir: this.abre(k.id) }; }) }));
+    if (ver === 'todos') out.todos = I.temas.map((t) => ({ nom: t.nom, fam: FAM[t.id], d: DE[t.id], ir: this.abre(de(t.id)[0].id), xs: de(t.id).map((k) => { const a = this.anual(k); return { n: k.cl, v: k.val, col: a.col, t: a.t.replace('= sin cambios', '=').replace(/(US)?\$\s/, '').replace(' M', ''), ir: this.abre(k.id) }; }) }));
     else if (ver === 'tema') {
       const gs = []; de(tm.id).forEach((k) => { let g = gs.find((z) => z.n === k.g); if (!g) gs.push(g = { n: k.g, xs: [] }); g.xs.push({ n: k.corto, v: k.val, p: k.pc, ...this.anual(k), ...this.chico(k), pr: si(k.id === x.id), ir: this.abre(k.id) }); });
-      Object.assign(out, { x: this.ficha(x), gr: this.grafico(x, s), esEstado: tm.id === 'estado', esSector: tm.id === 'comercio', esPrecios: tm.id === 'precios', esBolsa: tm.id === 'mercados',
-        t: { tit: 'Todo sobre ' + { dolar: 'el dólar', precios: 'los precios', actividad: 'la actividad', trabajo: 'trabajo y sueldos', tasas: 'las tasas', bcra: 'el Banco Central', estado: 'el Estado y su deuda', comercio: 'el sector externo', mercados: 'riesgo y bolsa' }[tm.id], grs: gs, hayGr: de(tm.id).length > 1, ...(() => { const g = gs.find((z) => z.n === x.g).xs; const j = g.findIndex((z) => z.pr === 'true'); const a = Math.max(0, Math.min(j - 3, g.length - 7)); return { cor: g.slice(a, a + 7), hayCor: g.length > 1, corT: x.g }; })(), hayMas: tm.mas.length > 0, mas: tm.mas.map((m) => ({ t: m.t, nota: m.nota, fu: m.fu, fs: m.filas.map((f) => ({ n: f.n, t: f.t, w: f.w + '%', col: f.c === 'c' ? 'var(--serie)' : 'var(--' + f.c + ')' })) })) } });
+      const DS = (I.desgloses || []).filter((d) => d.tema === tm.id); gs.forEach((g) => { g.cels = true; });
+      const con = DS.find((d) => d.ids.includes(x.id)) || DS[0];
+      DS.forEach((d) => { const g = gs.find((z) => z.n === d.g); if (!g) return; Object.assign(g, this.desglose(s, I, XX, { ...d, ini: d === con }, x.id), { des: true, cels: false }); (d.junta || []).forEach((n) => { const h = gs.find((z) => z.n === n); if (h) h.cels = false; });
+        if (d.tipo === 'precio') gs.splice(gs.indexOf(g) + 1, 0, { n: 'Por región', des: true, xs: [], ...this.desglose(s, I, XX, { g: d.g, tipo: 'precio', t: 'Por región', ids: [], filas: I.precios.regiones }, x.id), hayTabs: false }); });
+      if (tm.id === 'precios') gs.push(...gs.splice(gs.findIndex((g) => g.n === 'Canastas y ajustes'), 1)); // las canastas, después de los rubros
+      Object.assign(out, { x: this.ficha(x), gr: this.grafico(x, s), esEstado: tm.id === 'estado', esSector: tm.id === 'comercio', esBolsa: tm.id === 'mercados',
+        t: { tit: 'Todo sobre ' + { dolar: 'el dólar', precios: 'los precios', actividad: 'la actividad', trabajo: 'trabajo y sueldos', tasas: 'las tasas', bcra: 'el Banco Central', estado: 'el Estado y su deuda', comercio: 'el sector externo', mercados: 'riesgo y bolsa' }[tm.id], grs: gs, hayGr: de(tm.id).length > 1 || !!DS.length, ...(() => { const g = gs.find((z) => z.n === x.g).xs; const j = g.findIndex((z) => z.pr === 'true'); const a = Math.max(0, Math.min(j - 3, g.length - 7)); return { cor: g.slice(a, a + 7), hayCor: g.length > 1, corT: x.g }; })(), hayMas: tm.mas.length > 0, mas: tm.mas.map((m) => ({ t: m.t, nota: m.nota, fu: m.fu, fs: m.filas.map((f) => ({ n: f.n, t: f.t, w: f.w + '%', col: f.c === 'c' ? 'var(--serie)' : 'var(--' + f.c + ')' })) })) } });
       if (tm.id === 'comercio') out.fl = this.flujo(s, I);
       if (tm.id === 'estado') out.de = this.deuda(s, I);
-      if (tm.id === 'precios') out.pr = this.precios(s, I.precios);
       if (tm.id === 'mercados') out.bo = this.bolsa(s, I);
     } else if (ver === 'mov') {
       const p = s.per || 'mes', fi = s.mf || 'todo'; const xs = I.inds.filter((k) => k.mov[p]); const cu = (t) => xs.filter((k) => k.mov[p].tono === t).length; const L = { bien: 'b', mal: 'm', neutro: 'n' }; const falta = I.inds.length - xs.length;
@@ -286,7 +308,7 @@ class App {
         grupos: I.temas.map((t) => ({ nom: t.nom, xs: xs.filter((k) => k.tema === t.id && (fi === 'todo' || k.mov[p].tono === fi)).map((k) => { const m = k.mov[p]; return { corto: k.cl, txt: m.txt.replace('= ', ''), bg: 'var(--' + L[m.tono] + m.n + ')', lab: k.nom + ': ' + m.txt.replace('▲', 'subió').replace('▼', 'bajó').replace('= ', '') + ' ' + NP + (m.pal ? ', ' + m.pal : '') + '. Ver detalle', ir: this.abre(k.id) }; }) })).filter((g) => g.xs.length) };
     } else if (ver === 'man') {
       const M = I.mandatos; const m = M.inds.find((k) => k.id === s.man) || M.inds[0]; const vs = m.v.filter((v) => v !== null); const lo = Math.min(0, ...vs), hi = Math.max(0, ...vs); const P = (v) => ((v - lo) / (hi - lo)) * 100;
-      out.man = { t: m.t, nota: m.nota, fu: m.fu, cero: P(0).toFixed(2) + '%', ops: M.inds.map((k) => ({ t: k.c, pr: si(k.id === m.id), ir: () => this.setState({ man: k.id }) })),
+      out.man = { fam: { inf: 'f2', dol: 'f4', rie: 'f3', res: 'f3' }[m.id] || 'f1', t: m.t, nota: m.nota, fu: m.fu, cero: P(0).toFixed(2) + '%', ops: M.inds.map((k) => ({ t: k.c, pr: si(k.id === m.id), ir: () => this.setState({ man: k.id }) })),
         fs: M.gob.map(([n, a], j) => { const v = m.v[j]; return v === null ? { n, a, l: '0%', w: '0%', v: 'Sin dato', d: m.d[j] } : { n, a, l: Math.min(P(0), P(v)).toFixed(2) + '%', w: Math.max(0.4, Math.abs(P(v) - P(0))).toFixed(2) + '%', v: m.s[j], d: m.d[j] }; }) };
     } else {
       const f = this.norm(s.f || '').trim(), te = s.ft || 'todos'; const nom = {}; I.temas.forEach((t) => { nom[t.id] = t.nom; });
@@ -298,7 +320,7 @@ class App {
     return out;
   }
   deuda(s, I) {
-    const X = I.deudaX, so = s.deu === 't'; const BG = ['var(--propio)', 'var(--serie)', 'var(--linea2)', 'var(--tinta)'], CO = ['#0A0F20', 'var(--fondo)', 'var(--tinta)', 'var(--fondo)']; const mil = (v) => this.num(v / 1000, 1) + ' mil M'; const k = s.dp === undefined || s.dp === null || (so && s.dp === 0) ? -1 : s.dp;
+    const X = I.deudaX, so = s.deu === 't'; const BG = ['var(--propio)', 'var(--c1)', 'var(--c4)', 'var(--c3)'], CO = ['#0A0F20', 'var(--sobre)', '#0A0F20', '#FFFFFF']; const mil = (v) => this.num(v / 1000, 1) + ' mil M'; const k = s.dp === undefined || s.dp === null || (so && s.dp === 0) ? -1 : s.dp;
     const ps = X.partes.map(([n, v, d], j) => ({ n, v, d, j })).filter((p) => !so || p.j); const T = so ? X.ter : X.tot; const H = X.hist, hk = s.dh === undefined || s.dh === null ? H.length - 1 : s.dh; const mx = Math.max(...H.map((h) => (so ? h[2] : h[1]))); const h = H[hk]; const pc = (v) => this.num(v, 1) + '%';
     const sel = X.partes[k];
     return { intro: X.intro, fecha: X.fecha, h0: H[0][0], h1: H[H.length - 1][0].toLowerCase(), pT: so ? 'false' : 'true', pS: so ? 'true' : 'false', aT: () => this.setState({ deu: 'a', dp: null }), aS: () => this.setState({ deu: 't', dp: null }), val: this.num(T / 1000, 0) + ' mil', uni: 'millones de dólares, el ' + pc(X.pbi[so ? 1 : 0]) + ' de lo que produce el país en un año',
@@ -308,11 +330,47 @@ class App {
       ha: h[0], ht: so ? pc(h[2]) + ' del PBI con terceros.' : pc(h[1]) + ' del PBI en total; ' + pc(h[2]) + ' con terceros y ' + pc(h[1] - h[2]) + ' dentro del Estado.',
       hs: H.map((a, j) => ({ lab: a[0] + ': ' + pc(a[1]) + ' en total, ' + pc(a[2]) + ' con terceros', pr: j === hk ? 'true' : 'false', ir: () => this.setState({ dh: j }), h1: so ? '0%' : (((a[1] - a[2]) / mx) * 100).toFixed(1) + '%', h2: ((a[2] / mx) * 100).toFixed(1) + '%' })) };
   }
-  precios(s, P) {
-    const me = s.medida !== 'ia', k = me ? 1 : 2, pr = P.prom[me ? 0 : 1]; const F = (v) => (v < 0 && /[1-9]/.test(this.num(v, 1)) ? '−' : '') + this.num(v, 1) + '%';
-    const L = (xs) => { const m = Math.max(pr, ...xs.map((r) => Math.abs(r[k]))); return { pr: ((Math.max(0, pr) / m) * 100).toFixed(1) + '%', fs: xs.slice().sort((a, b) => b[k] - a[k]).map((r) => ({ n: r[0], t: F(r[k]), w: Math.max(1, (Math.abs(r[k]) / m) * 100).toFixed(1) + '%', col: r[k] > pr + 0.05 ? 'var(--mal)' : r[k] < pr - 0.05 ? 'var(--bien)' : 'var(--neutro)' })) }; };
-    const ru = L(P.rubros);
-    return { ru, re: L(P.regiones), mes: P.mes + ' ' + P.anio, prom: F(pr), tit: (me ? 'En el mes, lo que más subió fue ' : 'En 12 meses, lo que más subió fue ') + ru.fs[0].n.charAt(0).toLowerCase() + ru.fs[0].n.slice(1), pM: me ? 'true' : 'false', pA: me ? 'false' : 'true', aM: () => this.setState({ medida: 'mes' }), aA: () => this.setState({ medida: 'ia' }) };
+  // desglose: las partes de un total (o los rubros de un índice) en una sola lista ordenada, que reemplaza a las tarjetas del grupo
+  _parte(f, D) { return f.x ? f.x.part : (D.resto.find((r) => f.lab.startsWith(r.n + ":")) || {}).part || 0; }
+  desglose(s, I, XX, D, sel) {
+    const alt = s["m_" + D.g] === "b", xs = D.ids.map((i) => XX[i]).filter(Boolean); const pc = (v, sg) => (v < 0 && /[1-9]/.test(this.num(v, 1)) ? "−" : sg && /[1-9]/.test(this.num(v, 1)) ? "+" : "") + this.num(v, 1) + "%"; const ult = (x) => { const S = x.ser.b || x.ser.d; return S.v[S.v.length - 1]; };
+    const infl = (v) => (/^[^1-9]*$/.test(this.num(v, 1)) ? "Empató con la inflación" : v > 0 ? "Le ganó " + this.num(v, 1) + "% a la inflación" : "Perdió " + this.num(v, 1) + "% contra la inflación"); const T = D.tipo, P = I.precios;
+    let o = { t: D.t, nota: D.nota || "", c0: "", c2: "", ref: "cero", cero: "0%", f: D.f1 || "" }, fs, vmin = 0, marca = 0;
+    if (T === "precio") {
+      const pr = P.prom[alt ? 1 : 0]; const dos = D.filas ? D.filas.map((r) => ({ n: r[0], a: r[1], b: r[2] })) : xs.map((x) => ({ x, n: x.corto, d: x.que.split(/[.:]/)[0], a: ult(x), ta: x.val, b: x.ia }));
+      fs = dos.map((r) => { const v = alt ? r.b : r.a; const c = v > pr + 0.05 ? "mal" : v < pr - 0.05 ? "bien" : "neutro"; return { ...r, v, v1: alt ? pc(r.b) : r.ta || pc(r.a), v2: alt ? r.ta || pc(r.a) : pc(r.b), bg: "var(--" + c + ")", col: "var(--" + c + ")", lab: r.n + ": " + (r.ta || pc(r.a)) + " en el mes, " + pc(r.b) + " en 12 meses" }; });
+      marca = pr; Object.assign(o, { ref: "prom", c1: alt ? "En 12 meses" : "En el mes", c2: alt ? "En el mes" : "En 12 meses", c3: D.filas ? "" : "2 años", tabs: ["En el mes", "En 12 meses"] });
+      const m = fs.slice().sort((a, b) => b.v - a.v); const q = (r) => r.n.charAt(0).toLowerCase() + r.n.slice(1), Q = (r) => (D.filas ? r.n : q(r)); o.f = "Lo que más subió fue " + Q(m[0]) + ", " + m[0].v1 + ". Lo que menos, " + Q(m[m.length - 1]) + ", " + m[m.length - 1].v1 + ".";
+      if (D.filas) o.f = "Donde más subió fue en " + m[0].n + ", " + m[0].v1 + ". Donde menos, en " + m[m.length - 1].n + ", " + m[m.length - 1].v1 + ".";
+      o.nota = "La línea marca el promedio, " + pc(pr) + ". Rojo: subió más. Verde: subió menos. INDEC, IPC de " + P.mes + " de " + P.anio + ".";
+    } else if (T === "parte") {
+      const G = (r, x) => { const v = alt ? r.real : r.part; return { x, n: r.n, d: [r.d, alt ? pc(r.part) + " del total" : infl(r.real)].filter(Boolean).join(". "), v, v1: pc(v, alt), v2: r.v, bg: alt && v < 0 ? "var(--propio)" : x ? "var(--serie)" : "var(--barra)", col: "var(--tinta)", lab: r.n + ": " + r.v + ", " + pc(r.part) + " del total. En un año, " + infl(r.real).toLowerCase() }; };
+      fs = xs.map((x) => G({ n: x.corto, v: x.val, part: x.part, real: x.real }, x)).concat(D.resto.map((r) => G(r, null)));
+      Object.assign(o, { c1: alt ? "Descontada la inflación" : "Del total", c2: "Monto", c3: XX[D.ids[0]].ser.w ? "1 año" : "2 años", tabs: ["Cuánto pesa", "Cuánto cambió"], f: alt ? D.f2 : D.f1 });
+    } else {
+      fs = xs.map((x) => { const v = ult(x), c = x.comps[x.comps.length - 1], sg = T === "signo"; const lado = { "Lo que pagan por depósitos": "Lo que pagan", "Lo que cobran los bancos": "Lo que cobran", "Entre bancos": "Entre ellos" }[x.g]; const n = x.id === "sueldo" ? "Promedio en blanco" : x.corto; const co = sg ? "var(--" + (/^[^1-9]*$/.test(this.num(v, 1)) ? "neutro" : v > 0 ? "bien" : "mal") + ")" : "";
+        return { x, n, d: sg ? "" : lado, v, v1: (sg && v > 0 && /[1-9]/.test(x.val) ? "+" : "") + x.val, v2: sg ? c.val : c.txt, bg: sg ? co : lado === "Lo que pagan" ? "var(--c1)" : lado === "Lo que cobran" ? "var(--c2)" : "var(--propio)", col: sg ? co : "var(--tinta)", lab: n + ": " + x.val + ". Un año antes, " + c.val }; });
+      Object.assign(o, T === "signo" ? { c1: "En 12 meses", c2: "Un año antes", c3: "2 años" } : { c1: "Tasa anual", c2: "Contra un año antes", c3: "1 año" });
+      if (T === "signo") { const g = fs.filter((f) => f.v > 0.04).map((f) => ({ sueldo: "promedio en blanco", salPriv: "privado en blanco", salPub: "público", salInf: "informal" })[f.x.id]); o.f = !g.length ? "Ningún sueldo les ganó a los precios en el último año." : g.length === fs.length ? "Todos los sueldos les ganaron a los precios en el último año." : g.length === 1 ? "Solo el sueldo " + g[0] + " le ganó a los precios en el último año." : "Les ganaron a los precios los sueldos " + g.slice(0, -1).join(", ") + " y " + g[g.length - 1] + ". Los demás perdieron."; }
+    }
+    const vs = fs.map((f) => f.v).concat((D.grupos || []).filter((g) => g.part).map((g) => (alt ? g.real : g.part))), lo = Math.min(0, marca, ...vs), hi = Math.max(0, marca, ...vs), W = (v) => ((v - lo) / ((hi - lo) || 1)) * 100;
+    o.cero = W(marca).toFixed(2) + "%"; const alFinal = (f) => T === "parte" && !alt && !f.x && !f.hs && /demás|Otros/.test(f.n) ? 1 : 0; // «todo lo demás» va al final
+    const orden = (z) => z.slice().sort((a, b) => alFinal(a) - alFinal(b) || b.v - a.v);
+    const fila = (f) => { const g = f.x ? this.chico(f.x) : { b: "", u: "", l: "" }; return { n: f.n, d: f.d || "", v1: f.v1, v2: f.v2, bg: f.bg, sc: T === "parte" ? f.bg : "var(--serie)", col: f.col, lab: f.lab, l: Math.min(W(0), W(f.v)).toFixed(2) + "%", w: Math.max(0.5, Math.abs(W(f.v) - W(0))).toFixed(2) + "%", b: g.b, u: g.u, p: g.l, ir: f.x ? this.abre(f.x.id) : null, fijo: !f.x, pr: f.x && f.x.id === sel ? "true" : "false" }; };
+    const pide = (k, v) => () => this.setState({ [k]: v }), abierto = (k, def) => (s[k] === undefined ? def : s[k]);
+    if (T === "parte") { // un grupo con varias partes se abre; uno con una sola es directamente ese dato
+      const gs = orden(D.grupos.map((g) => { const c = "var(--c" + g.c + ")"; if (!g.part) return { ...fs.find((f) => (g.ids.length ? f.x && f.x.id === g.ids[0] : f.n === g.n)), n: g.n, k: g.k, bg: c };
+        return { n: g.n, k: g.k, bg: c, v: alt ? g.real : g.part, v1: pc(alt ? g.real : g.part, alt), v2: g.v, col: "var(--tinta)", d: alt ? pc(g.part) + " del total" : infl(g.real), hs: orden(fs.filter((f) => f.x && g.ids.includes(f.x.id))).map((f) => ({ ...f, bg: c })) }; }).concat(fs.filter((f) => !f.x && !D.grupos.some((g) => g.n === f.n)).map((f) => ({ ...f, bg: "var(--propio)" }))));
+      o.fs = gs.map((f) => { if (!f.hs) return fila(f); const k = "g_" + D.g + f.n, ab = abierto(k, f.hs.some((h) => h.x.id === sel)); return { ...fila(f), fijo: false, gru: true, ab: ab ? "true" : "false", mas: ab ? "Cerrar" : "Ver " + f.hs.length, sg: ab ? "−" : "+", ir2: pide(k, !ab), hs: ab ? f.hs.map(fila) : [], hayHs: ab }; });
+      const peso = (f) => (f.hs ? f.hs.reduce((z, h) => z + this._parte(h, D), 0) : this._parte(f, D)); const gris = (f) => (f.bg === "var(--propio)" ? 1 : 0);
+      o.tira = gs.slice().sort((a, b) => gris(a) - gris(b) || peso(b) - peso(a)).map((f) => { const w = peso(f), k = f.k || ""; return { w: w.toFixed(2), bg: f.bg, co: /c[24]\)/.test(f.bg) ? "#0A0F20" : /c3/.test(f.bg) ? "#FFFFFF" : "var(--sobre)", k: w * 3.3 > k.length * 8 + 14 ? k : "" }; }); o.hayTira = true;
+    } else {
+      o.fs = orden(fs).map(fila); const base = T === "precio" ? W(marca) : W(0);
+      o.cols = orden(fs).map((f) => { const y = W(f.v); return { t: (100 - Math.max(y, base)).toFixed(1) + "%", h: Math.max(3, Math.abs(y - base)).toFixed(1) + "%", bg: f.bg }; }); o.hayCols = true;
+    }
+    const kb = "o_" + D.t, ab = abierto(kb, !!D.ini); Object.assign(o, { ab: ab ? "true" : "false", abre: pide(kb, !ab), abierto: ab, sg: ab ? "−" : "+", mas: ab ? "Cerrar" : "Abrir", id: "des-" + this.norm(D.t).replace(/[^a-z]+/g, "-") });
+    const tb = o.tabs || []; o.tabs = tb.map((t, j) => ({ t, pr: (j === 1) === alt ? "true" : "false", ir: () => this.setState({ ["m_" + D.g]: j ? "b" : "a" }) })); o.hayTabs = tb.length > 0;
+    return o;
   }
   bolsa(s, I) {
     const bon = s.bq === 'b', o = s.bo || 'v', B = this._bonos; const si = (b) => (b ? 'true' : 'false'); const xs = bon ? (B && B.xs) || [] : I.acc; const h = bon ? B && B.h : I.accH;
