@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T20:15:01.415420Z",
+ "actualizado": "2026-12-28T00:23:16.050685Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 10
+   "n": 8
   },
   {
    "medio": "Infobae",
@@ -50,15 +50,50 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 16
+   "n": 14
   },
   {
    "medio": "Perfil",
    "ok": true,
-   "n": 23
+   "n": 22
   }
  ],
  "items": [
+  {
+   "titulo": "“Que nadie se quede afuera”: por US$60, una empresa ofrece un maíz a quienes perdieron todo por las fuertes tormentas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/que-nadie-se-quede-afuera-por-us60-una-empresa-ofrece-un-maiz-a-quienes-perdieron-todo-por-las-nid27122026/",
+   "fecha": "2026-12-27T23:00:23Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/27/cuales-fueron-las-cuatro-etapas-por-las-que-paso-la-economia-en-tres-anos-de-gobierno-de-milei/",
+   "fecha": "2026-12-27T22:26:47Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
+   "fecha": "2026-12-27T22:22:42Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Se crearon más de 100.000 puestos por la reforma laboral, pero no alcanzó a compensar la caída del empleo privado formal",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/se-crearon-mas-de-100000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar-la-caida-del-nid27122026/",
+   "fecha": "2026-12-27T22:18:36Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Cuáles serían los efectos de prohibir la entrada de autos chinos, como propone un proyecto",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/autos/473372-autos-chinos-que-consecuencias-tendria-la-prohibicion-que-propone-pichetto",
+   "fecha": "2026-12-27T21:00:00Z",
+   "tema": "otros"
+  },
   {
    "titulo": "El crédito al agro marca un récord de $8,3 billones, aunque caen las expectativas de inversión",
    "medio": "Perfil",
@@ -156,13 +191,6 @@
    "url": "https://www.iprofesional.com/finanzas/473398-la-accion-invisible-que-subio-mas-del-180-en-el-ano-y-pocos-inversores-tienen-en-el-radar",
    "fecha": "2026-12-27T14:02:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron una fábrica de US$1,5 millones",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/empezaron-sin-oficinas-con-dos-camionetas-que-debian-al-banco-y-construyeron-una-fabrica-de-us15-nid26122026/",
-   "fecha": "2026-12-27T13:59:35Z",
-   "tema": "otros"
   },
   {
    "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo productor y lidera a 1200 jóvenes",
@@ -382,6 +410,13 @@
    "tema": "otros"
   },
   {
+   "titulo": "La baja del riesgo país descomprimió tensiones",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/la-baja-del-riesgo-pais-descomprimio-tensiones-nid27122026/",
+   "fecha": "2026-12-27T03:01:00Z",
+   "tema": "mercados"
+  },
+  {
    "titulo": "Una historia de cómo la IA puede deformar la realidad",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/una-historia-de-como-la-ia-puede-deformar-la-realidad-nid27122026/",
@@ -396,11 +431,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "La baja del riesgo país descomprimió tensiones",
+   "titulo": "Las reformas estructurales que se necesitan para crecer a tasas más altas",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-baja-del-riesgo-pais-descomprimio-tensiones-nid27122026/",
+   "url": "https://www.lanacion.com.ar/economia/las-reformas-estructurales-que-se-necesitan-para-crecer-a-tasas-mas-altas-nid27122026/",
    "fecha": "2026-12-27T03:01:00Z",
-   "tema": "mercados"
+   "tema": "otros"
   },
   {
    "titulo": "Después de la Carta Orgánica, la Argentina necesita una regla fiscal",
@@ -422,13 +457,6 @@
    "url": "https://www.lanacion.com.ar/economia/ingresos-brutos-otra-reforma-destinada-al-fracaso-nid27122026/",
    "fecha": "2026-12-27T03:01:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Las reformas estructurales que se necesitan para crecer a tasas más altas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/las-reformas-estructurales-que-se-necesitan-para-crecer-a-tasas-mas-altas-nid27122026/",
-   "fecha": "2026-12-27T03:01:00Z",
-   "tema": "otros"
   },
   {
    "titulo": "Nicolás Cachanosky: \"Si fuera cierto que tenemos un muro de dólares, el riesgo país no estaría donde está\"",
@@ -536,25 +564,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "El salario pretendido superó los $2 millones en noviembre, pero perdió frente a la inflación",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-salario-pretendido-supero-los-2-millones-en-noviembre-pero-perdio-frente-a-la-inflacion-nid26122026/",
-   "fecha": "2026-12-26T19:08:18Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "La Justicia frenó al Gobierno y las bodegas locales deberán seguir pagando un aporte obligatorio que querían eliminar",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
    "fecha": "2026-12-26T18:17:56Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Hito mundial: por primera vez, cosecharon y cocinaron arroz editado genéticamente",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/hito-mundial-por-primera-vez-cosecharon-y-cocinaron-arroz-editado-geneticamente-nid26122026/",
-   "fecha": "2026-12-26T17:16:41Z",
-   "tema": "otros"
   },
   {
    "titulo": "Ingresos formales y poder adquisitivo: quiénes ganaron y quiénes perdieron en tres años de gobierno de Milei",
@@ -662,13 +676,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "Qué hay detrás de la recompra de deuda que evalúa el Gobierno: las cifras en juego y la incógnita sobre el financiamiento",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/26/que-hay-detras-de-la-recompra-de-deuda-que-evalua-el-gobierno-las-cifras-en-juego-y-la-incognita-sobre-el-financiamiento/",
-   "fecha": "2026-12-26T05:14:52Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "Cumplieron 60 años, pero no pueden jubilarse: cayó 27% la cantidad de mujeres que accedieron al beneficio previsional",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/cumplieron-60-pero-no-pueden-jubilarse-cayo-27-la-cantidad-de-mujeres-que-accedieron-al-beneficio-previsional-en-2026-ayFUq6h9IfSG",
@@ -709,48 +716,6 @@
    "url": "https://www.perfil.com/sociedad/con-tres-meses-de-sueldos-atrasados-los-trabajadores-de-pauny-fabricaron-dos-tractores-y-su-venta-sirvio-para-pagarles-parte-de-la-deuda-ayTAe1t1OjMd",
    "fecha": "2026-12-26T01:13:30Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "El gasto promedio para Navidad por regalo fue de $65.000: rubros ganadores y perdedores",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473351-cuales-fueron-los-rubros-mas-elegidos-por-argentinos-para-regalar-en-navidad",
-   "fecha": "2026-12-25T22:00:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Crédito caro en EEUU: la hipoteca a 30 años trepó a 7,21% y profundiza el estancamiento inmobiliario",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/credito-caro-eeuu-la-hipoteca-30-anos-trepo-721-y-profundiza-el-estancamiento-inmobiliario-n6359724",
-   "fecha": "2026-12-25T21:06:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "De agujero negro de dólares a motor de la economía: Milei apuesta a la energía para 2027",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473316-de-agujero-negro-de-dolares-a-motor-de-la-economia-la-carta-que-tiene-milei-para-2027",
-   "fecha": "2026-12-25T20:51:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El BCRA dispuso asueto para empleados bancarios el 31 de diciembre, tras presión gremial",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre",
-   "fecha": "2026-12-25T20:50:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Nación giró $19.500 millones para cinco provincias para reforzar las respuestas por las inundaciones",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741",
-   "fecha": "2026-12-25T20:33:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso para la venta",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
-   "fecha": "2026-12-25T20:32:30Z",
-   "tema": "otros"
   }
  ]
 }
