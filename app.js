@@ -266,7 +266,8 @@ class App {
   }
   inicio(s, I, XX) {
     const R = I.region, C = I.preguntas;
-    const x = XX[s.hi || 'infM']; const f = this.ficha(x); const rk = s.reg || 'ia'; const mx = Math.max(...R.paises.map((p) => p[rk]));
+    const hi = s.hi || (this._dia && this._dia[0] && this._dia[0].id === 'infM' ? 'oficial' : 'infM'), x = XX[hi]; // si la noticia de hoy es la inflación, el gráfico grande abre con otro dato
+    const f = this.ficha(x); const rk = s.reg || 'ia'; const mx = Math.max(...R.paises.map((p) => p[rk]));
     const L = ['infM', 'infIA', 'oficial', 'emae', 'desoc', 'reservas', 'badlar', 'riesgo', 'camRes', 'deuda']; const FU = { oficial: 'DolarAPI', reservas: 'BCRA', badlar: 'BCRA', riesgo: 'ArgentinaDatos', camRes: 'BCRA', deuda: 'Finanzas y BCRA' };
     const k = s.clave || 0;
     return { x: f, gr: this.grafico(x, s), fl: this.flujo(s, I), hoy: this.hoy(s, XX),

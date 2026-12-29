@@ -10,7 +10,8 @@ Qué puede ser noticia:
 
 Reglas: una sola por día; no se cuenta dos veces el mismo dato; no se repite el tema de los tres días anteriores si hay
 otra cosa; y durante el día solo se cambia si se publica un dato de más peso o uno más nuevo de lo mismo. Los días sin
-novedades (feriados, fines de semana) va el último dato publicado que todavía no se contó, y se dice que es eso.
+novedades (feriados, fines de semana) va el último dato publicado que todavía no se contó, y se dice que es eso. Ese
+relleno nunca es el dato que el Inicio ya muestra en grande, y deja su lugar si más tarde aparece una novedad.
 
 Los titulares de los medios salen de news.json: solo título, medio y enlace.
 Para probar otra fecha: ECONO_HOY=2026-12-24 python scripts/build_diaria.py
@@ -70,10 +71,11 @@ for id, peso in PESO.items():
     candidata(id, peso - 7 * dias(HOY, e), "Dato nuevo", fr[0], " ".join(fr[1:] + ([a] if a else [])), ref="publicación nueva")
 
 # reserva para los días sin novedades: el último dato publicado de cada tema, si todavía no se contó
+RELLENO = "Último dato publicado"; EN_GRANDE = "infM"   # el que el Inicio abre en el gráfico grande (ver inicio() en app.js)
 for id, peso in PESO.items():
-    if id not in X or any(c["id"] == id for c in C): continue
+    if id == EN_GRANDE or id not in X or any(c["id"] == id for c in C): continue
     x = X[id]; fr = re.split(r"(?<=\.) ", x["resp"]); a = antes(x); viejo = dias(HOY, fin(x))
-    if viejo <= 200: candidata(id, 14 + peso / 5 - viejo / 12, "Último dato publicado", fr[0], " ".join(fr[1:] + ([a] if a else [])), ref="reserva")
+    if viejo <= 200: candidata(id, 14 + peso / 5 - viejo / 12, RELLENO, fr[0], " ".join(fr[1:] + ([a] if a else [])), ref="reserva")
 
 def raro(c, hist):   # 0 a 1: qué parte de los movimientos de los últimos meses fue más chica que este
     h = [abs(z) for z in hist]; return sum(z < abs(c) for z in h) / max(1, len(h))
@@ -155,7 +157,7 @@ posibles = sorted((c for c in C if (c["id"], c["dato"]) not in contadas), key=la
 llano = lambda t: " " + re.sub(r"[^a-z0-9$ ]+", " ", "".join(z for z in unicodedata.normalize("NFD", t) if unicodedata.category(z) != "Mn").lower()) + " "
 CLAVES = dict(compras=["reservas", "compra de dolares", "compro dolares", "compras del bcra"], reservas=["reservas"], riesgo=["riesgo pais", "bonos"], ccl=["ccl", "contado con liqui", "dolares financieros"], blue=["blue"], oficial=["dolar oficial", "dolar hoy"],
   tasaDep=["plazo fijo", "plazos fijos", "tasas"], prestamos=["creditos", "prestamos", "morosidad"], cHip=["hipotecario", "hipotecarios"], depositos=["depositos"], infM=["inflacion", "ipc"], pobreza=["pobreza"], desoc=["desempleo", "desocupacion"], emae=["actividad economica", "emae"],
-  primario=["superavit", "deficit"], saldo=["balanza comercial", "exportaciones", "importaciones"], sueldo=["salarios", "sueldos"], canasta=["canasta"], pbi=["pbi"], deuda=["deuda"], recaud=["recaudacion"], ipi=["industria"], smvm=["salario minimo"], cc=["cuenta corriente"], camRes=["cambiario", "balance cambiario"])
+  primario=["superavit", "deficit"], saldo=["balanza comercial", "exportaciones", "importaciones"], sueldo=["salarios", "sueldos"], canasta=["canasta basica", "canasta alimentaria", "canasta de crianza", "linea de pobreza"], pbi=["pbi"], deuda=["deuda"], recaud=["recaudacion"], ipi=["industria"], smvm=["salario minimo"], cc=["cuenta corriente"], camRes=["cambiario", "balance cambiario"])
 OPERA = ["licitacion", "licito", "coloco", "coloca", "colocacion", "pago", "pagara", "emitio", "emision", "emite", "obligaciones negociables", "repo", "canje", "recompra", "compro", "adquirio", "desembolso", "prestamo", "vencimiento", "vencimientos"]
 PLATA = ["fmi", "deuda", "bonos", "letras", "lecap", "tesoro", "dolares", "millones", "usd", "u s", "reservas", "tasa", "swap", "bopreal"]   # para no confundir una licitación de obra con una financiera
 def medios(id):
@@ -176,6 +178,7 @@ def armar(c):
 elegida = actual
 if not posibles and not actual: print("Sin novedades: queda la última noticia")
 elif not actual: elegida = armar(posibles[0])
+elif posibles and actual["tipo"] == RELLENO and (actual["id"] == EN_GRANDE or (posibles[0]["tipo"] != RELLENO and posibles[0]["id"] not in recientes)): elegida = armar(posibles[0])
 elif (mismo := next((c for c in posibles if c["id"] == actual["id"] and c["dato"] > actual["dato"]), None)): elegida = armar(mismo)
 elif posibles and posibles[0]["tipo"] == "Dato nuevo" and estreno(posibles[0]["id"]) == HOY and posibles[0]["id"] != actual["id"] and posibles[0]["puntos"] > actual["puntos"] + 10: elegida = armar(posibles[0])
 else: elegida = dict(actual, medios=medios(actual["id"]) or actual["medios"])   # misma noticia, titulares al día
