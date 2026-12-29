@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T02:40:51.391896Z",
+ "actualizado": "2026-12-29T06:35:50.188153Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 19
+   "n": 20
   },
   {
    "medio": "Infobae",
@@ -59,6 +59,62 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El riesgo país aflojó, pero el mercado aún teme un default en 2028 y exige tasas del 16% ante las dudas electorales",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-aflojo-pero-el-mercado-aun-teme-un-default-en-2028-y-exige-tasas-del-16-ante-las-dudas-electorales/",
+   "fecha": "2026-12-29T05:58:35Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Un índice privado que mide precios semana a semana marcó en diciembre la inflación más baja en 13 años",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
+   "fecha": "2026-12-29T05:58:17Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Cuenta regresiva final: ya se termina la opción de pagar peajes en efectivo, pero habrá un esquema especial para ir a la Costa",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/cuenta-regresiva-final-ya-se-termina-la-opcion-de-pagar-peajes-en-efectivo-pero-habra-un-esquema-especial-para-ir-a-la-costa/",
+   "fecha": "2026-12-29T05:57:22Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Créditos hipotecarios: cuánto se necesita para comprar una vivienda y qué bancos ofrecen las cuotas iniciales más bajas",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/creditos-hipotecarios-cuanto-se-necesita-para-comprar-una-vivienda-y-que-bancos-ofrecen-las-cuotas-iniciales-mas-bajas/",
+   "fecha": "2026-12-29T05:57:15Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales por una ley clave de EEUU",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
+   "fecha": "2026-12-29T05:57:08Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "No importa terminar con la desigualdad de los ingresos, importa terminar con la pobreza",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/opinion/2026/12/29/no-importa-terminar-con-la-desigualdad-de-los-ingresos-importa-terminar-con-la-pobreza/",
+   "fecha": "2026-12-29T05:55:46Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La economía de CABA cayó 2,5% interanual y entró en recesión técnica",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444",
+   "fecha": "2026-12-29T03:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La pobreza en CABA subió al 18,4% y ya afecta a 565.000 personas: creció el impacto sobre los chicos",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+   "fecha": "2026-12-29T02:56:13Z",
+   "tema": "otros"
+  },
   {
    "titulo": "Malvinas: el Reino Unido consideró venderle a Chile el portaaviones Hermes",
    "medio": "Ámbito",
@@ -480,6 +536,13 @@
    "tema": "otros"
   },
   {
+   "titulo": "La presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Javier Milei al asumir",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-presion-impositiva-cerraria-2026-un-punto-del-pbi-debajo-del-nivel-que-recibio-javier-milei-al-asumir-n6360341",
+   "fecha": "2026-12-28T17:40:00Z",
+   "tema": "actividad"
+  },
+  {
    "titulo": "Nubia apuesta al gaming y a la inteligencia artificial para consolidarse en Argentina y el mundo",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/tecnologia/nubia-apuesta-al-gaming-y-a-la-inteligencia-artificial-para-consolidarse-en-argentina-y-el-mundo-nid28122026/",
@@ -739,13 +802,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "Inundaciones en siete provincias: denuncian que hay 15 obras hídricas paralizadas y casi $340.000 millones sin ejecutar",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/inundaciones-en-siete-provincias-denuncian-que-hay-15-obras-hidricas-paralizadas-y-casi-340000-millones-sin-ejecutar/",
-   "fecha": "2026-12-28T13:13:49Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Subsidios eléctricos: vuelven a subir luego de tres meses en baja",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/energia/473468-subsidios-a-la-luz-vuelven-a-subir-luego-de-tres-meses-en-baja",
@@ -767,66 +823,10 @@
    "tema": "politica"
   },
   {
-   "titulo": "Solo 4 de las 19 empresas argentinas que cotizan en Wall Street cierran el año con subas: cuáles son",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/solo-4-de-las-19-empresas-argentinas-que-cotizan-en-wall-street-cierran-el-ano-con-subas-cuales-son/",
-   "fecha": "2026-12-28T12:52:16Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Cuáles son los descuentos para cancelar deudas de ARBA que estarán vigentes hasta el 31 de diciembre",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/cuales-son-los-descuentos-para-cancelar-deudas-de-arba-que-podran-utilizarse-hasta-el-31-de-diciembre/",
-   "fecha": "2026-12-28T12:50:39Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Año Nuevo: cómo funcionarán los bancos y qué pasa con los vencimientos de ARCA",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/ano-nuevo-como-funcionaran-los-bancos-y-que-pasa-los-vencimientos-arca-n6360155",
    "fecha": "2026-12-28T12:39:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Donald Trump carga contra la Fed y la acusa de ser \"el mayor y más peligroso enemigo\" de EEUU",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/donald-trump-carga-contra-la-fed-y-la-acusa-ser-el-mayor-y-mas-peligroso-enemigo-eeuu-n6360135",
-   "fecha": "2026-12-28T12:13:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Quedan pocos días para pagar las multas de ARCA sin aumento: cuáles serán los montos a partir de enero",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/quedan-pocos-dias-para-pagar-las-multas-de-arca-sin-aumento-cuales-seran-los-montos-a-partir-de-enero/",
-   "fecha": "2026-12-28T11:54:25Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "El consumo masivo cayó 6,7% en el bimestre octubre-noviembre y acumula una baja del 2,3% en 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/el-consumo-masivo-cayo-67-octubre-y-noviembre-y-acumula-una-baja-del-23-2026-n6360132",
-   "fecha": "2026-12-28T11:53:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "China quedó a un paso de superar a Brasil como principal socio comercial de la Argentina",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/china-quedo-a-un-paso-de-superar-a-brasil-como-principal-socio-comercial-de-la-argentina/",
-   "fecha": "2026-12-28T10:58:50Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Salarios vs inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011",
-   "fecha": "2026-12-28T10:00:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "De cuánto será la PUAM de ANSES en enero 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/de-cuanto-sera-la-puam-de-anses-en-enero-2027/",
-   "fecha": "2026-12-28T09:19:35Z",
    "tema": "otros"
   }
  ]
