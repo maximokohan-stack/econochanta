@@ -1,6 +1,6 @@
 """Arma data/indicadores.json: los indicadores, textos, comparaciones y series que muestra la web.
 
-Lee lo que ya dejaron los otros scripts (data/resumen.json, indec.json, indec_extra.json, deuda.json y manual.json) y
+Lee lo que ya dejaron los otros scripts (data/resumen.json, indec.json, indec_extra.json, consumo.json, deuda.json y manual.json) y
 suma tres consultas públicas sin clave: DolarAPI, data912 y el balance cambiario del BCRA (que guarda en
 data/cambios.json). Si una de esas tres falla, sigue con lo último que se había guardado, con su fecha.
 
@@ -30,7 +30,7 @@ HOY = AHORA.date().isoformat()
 PREVIO = J("indicadores.json", {})
 R = {k: (v if isinstance(v, list) else v["points"]) for k, v in J("resumen.json")["series"].items()}
 I = J("indec.json")["series"]; I = {k: (v if isinstance(v, list) else v["points"]) for k, v in I.items()}
-E = J("indec_extra.json")["datos"]; DEU = J("deuda.json"); MANU = J("manual.json")
+E = J("indec_extra.json")["datos"]; DEU = J("deuda.json"); MANU = J("manual.json"); CO = J("consumo.json")["series"]
 _dol = intenta("DolarAPI", lambda: get("https://dolarapi.com/v1/dolares"), PREVIO.get("dolares") or [])
 # una punta de compra y una de venta muy separadas no son un precio: pasa en feriados, cuando queda una orden suelta
 def creible(x): return bool(x.get("venta")) and not (x["casa"] in ("bolsa", "contadoconliqui", "cripto") and x.get("compra") and x["venta"] / x["compra"] > 1.06)
@@ -360,6 +360,40 @@ sec("uva", "precios", "Canastas y ajustes", "UVA", "UVA", R["uva"], "ars2", "d",
 pbv = [[a, (v / en(pb, anio_antes(a))[1] - 1) * 100] for a, v in pb if en(pb, anio_antes(a)) and en(pb, anio_antes(a))[0] == anio_antes(a)]
 sec("pbi", "actividad", "Principales", "Producto bruto interno (PBI)", "PBI", pbv, "pct", "q", "pp", 1, "Cálculo de Econochanta con Cuentas nacionales del INDEC, vía datos.gob.ar", "Cuánto creció o cayó, contra un año antes, todo lo que produce el país.", barras=True, uni="contra un año antes",
     resp=f"En el {trim(pbv)} de {U0(pbv)[:4]} el PBI {'creció' if U(pbv)>0 else 'cayó'} {n(U(pbv),1)}% contra un año antes.")
+# consumo: cambio contra un año antes, en cantidades (sin la suba de precios). Es la comparación que publica el INDEC
+def ia_(s): m = {a[:7]: v for a, v in s}; return [[a, round((v / m[f"{int(a[:4])-1}{a[4:7]}"] - 1) * 100, 1)] for a, v in s if m.get(f"{int(a[:4])-1}{a[4:7]}")]
+def trims(s):  # suma por trimestre, solo los completos
+    q = {}
+    for a, v in s: q.setdefault(f"{a[:4]}-{(int(a[5:7])-1)//3*3+1:02d}-01", []).append(v)
+    return [[a, sum(l)] for a, l in q.items() if len(l) == 3]
+def racha(s):  # cuántos períodos seguidos lleva del mismo lado de cero
+    k = 0
+    for _, v in reversed(s):
+        if (v > 0) != (U(s) > 0) or round(v, 1) == 0: break
+        k += 1
+    return k
+def seguidos(s, sube, baja):  # la racha se cuenta desde tres períodos
+    k = racha(s); return f"Van {k} meses seguidos de {sube if U(s) > 0 else baja}. " if k >= 3 else ""
+va = lambda s: contra(U(s)) + " que un año antes"
+G1 = "Consumo"; sup, may, sho = ia_(CO["superReal"]), ia_(CO["mayorReal"]), [p for p in ia_(CO["shopReal"]) if p[0] >= "2022-10"]
+SA = "contra un año antes"; vs_ = CO["superVentas"]
+sec("super", "actividad", G1, "Ventas en supermercados", "Supermercados", sup, "pct", "m", "pp", 1, "INDEC, Encuesta de supermercados", "Cuánta mercadería vendieron, comparada con el mismo mes del año anterior y sin contar la suba de precios.", barras=True, uni=SA,
+    resp=f"En {mesde(sup)} los supermercados vendieron {va(sup)}, sin contar los aumentos.", lect=seguidos(sup, "suba", "baja") + f"Mide cantidades, no plata. En pesos vendieron {contra(yy(vs_))}, pero eso incluye los aumentos de precios. No abarca almacenes, ferias ni otros comercios de barrio.")
+sec("mayor", "actividad", G1, "Ventas en mayoristas", "Mayoristas", may, "pct", "m", "pp", 1, "INDEC, Encuesta de autoservicios mayoristas", "Lo que los autoservicios mayoristas les vendieron a los consumidores, sin contar la suba de precios.", barras=True, uni=SA,
+    resp=f"En {mesde(may)} los mayoristas vendieron {va(may)}, sin contar los aumentos.", lect=seguidos(may, "suba", "baja") + "Son las ventas a familias, no a otros comercios. Salta más que la de supermercados: conviene mirar varios meses.")
+sec("shop", "actividad", G1, "Ventas en shoppings", "Shoppings", sho, "pct", "m", "pp", 1, "INDEC, Encuesta nacional de centros de compras", "Cuánto vendieron los centros de compras, sin contar la suba de precios.", barras=True, uni=SA,
+    resp=f"En {mesde(sho)} los shoppings vendieron {va(sho)}, sin contar los aumentos.", lect=seguidos(sho, "suba", "baja") + "Pesa mucho la ropa, así que depende de la temporada y de las promociones. El gráfico empieza en octubre de 2022: antes, los cierres de la pandemia deforman la comparación.")
+cof = CO["confianza"]
+sec("confia", "actividad", G1, "Confianza de supermercados y mayoristas", "Confianza del comercio", cof, "pct", "m", "pp", 1, "INDEC, Encuesta de tendencia de negocios", "Cómo ven el negocio los directivos: las ventas de hoy, los stocks y lo que esperan para los próximos tres meses.", barras=True, uni="de −100 a 100",
+    resp=f"En {mesde(cof)} la confianza de supermercados y mayoristas fue de {pc(U(cof))}, en una escala de −100 a 100.", lect=f"{'Por debajo de cero hay más respuestas pesimistas que optimistas' if U(cof) < 0 else 'Por encima de cero hay más respuestas optimistas que pesimistas'}. Es una opinión, no una venta: sirve para anticipar hacia dónde va el sector.")
+for id_, key, nm, co_, pl in (("vTele", "uTele", "Televisores vendidos", "Televisores", "televisores"), ("vHela", "uHela", "Heladeras vendidas", "Heladeras", "heladeras"), ("vLava", "uLava", "Lavarropas vendidos", "Lavarropas", "lavarropas"), ("vCelu", "uCelu", "Celulares vendidos", "Celulares", "celulares")):
+    un = trims(CO[key]); v_ = ia_(un)
+    sec(id_, "actividad", "Electrodomésticos, en unidades", nm, co_, v_, "pct", "q", "pp", 1, "Cálculo de Econochanta con la Encuesta de electrodomésticos del INDEC", f"Cuántos {pl} vendieron los comercios en el trimestre, contra el mismo trimestre del año anterior.".replace("Cuántos heladeras", "Cuántas heladeras"), barras=True, uni=SA,
+        resp=f"En el {trim(un)} de {U0(un)[:4]} se vendieron {n(U(un))} {pl}, {va(v_)}.", lect="Son unidades, así que los precios no influyen. Cuenta casas de electrodomésticos, supermercados y mayoristas, no todas las ventas del país." + (f" En el trimestre anterior, con el Mundial, se habían vendido {n(un[-2][1])}." if key == "uTele" and U0(un)[:7] == "2026-07" else ""))
+G2 = "Cómo se paga en el súper"
+for id_, key, nm, co_, q in (("pCre", "superCredito", "Pagos con tarjeta de crédito en el súper", "Tarjeta de crédito", "Compras en supermercados pagadas con crédito, en una o más cuotas."), ("pDeb", "superDebito", "Pagos con tarjeta de débito en el súper", "Tarjeta de débito", "Compras en supermercados pagadas con débito."),
+  ("pOtr", "superOtros", "Pagos con billeteras y otros medios en el súper", "Billeteras, QR y otros", "Billeteras virtuales, códigos QR, vales y tarjetas de regalo."), ("pEfe", "superEfectivo", "Pagos en efectivo en el súper", "Efectivo", "Compras en supermercados pagadas con billetes.")):
+    sec(id_, "actividad", G2, nm, co_, CO[key], "bill2", "m", "pct", 0, "INDEC, Encuesta de supermercados", q, resp=f"En {mesde(CO[key])} fueron $ {n(U(CO[key]) / 1e6, 2)} billones: {n(U(CO[key]) / U(vs_) * 100, 1)} de cada $ 100 que vendieron los supermercados.", lect="Está en pesos, así que sube con los precios. Para saber si un medio de pago gana lugar, mirá qué parte del total representa.")
 # trabajo
 EP = "INDEC, Encuesta permanente de hogares"
 for id_, key, nm, co, d_, q in (("empleo", "tasa_de_empleo", "Tasa de empleo", "Empleo", 1, "De cada 100 habitantes, cuántos trabajan. Cuenta también a chicos y jubilados."),
@@ -445,6 +479,7 @@ for x in INDS:
     if x["id"] == "canasta": x["g"] = "Canastas y ajustes"
     if x["tema"] == "precios" and x["g"] == "Principales": x["g"] = "Inflación"
     if x["id"] in ("desoc", "informal"): x["g"] = "Empleo"
+    if x["tema"] == "actividad" and x["g"] == "Principales": x["g"] = "Producción"
     if x["id"] == "sueldo": x["g"] = "Sueldos, descontada la inflación"
     if x["id"] in ("smvm", "haber"): x["g"] = "Montos en pesos"
     if x["id"] == "pobreza": x["g"] = "Pobreza"
@@ -464,8 +499,8 @@ for x in INDS: x["cl"] = CL.get(x["id"], x["corto"])
 XI = {x["id"]: x for x in INDS}; _ia = {a[:7]: v for a, v in ia}
 DE12 = dict(rAlim=pt(er["01"]), rBeb=I["ipcBebidas"], rRopa=I["ipcPrendas"], rViv=pt(er["04"]), rEqui=I["ipcEquipamiento"], rSalud=I["ipcSalud"], rTrans=I["ipcTransporte"], rComu=I["ipcComunicaciones"], rRecr=pt(er["09"]), rEduc=I["ipcEducacion"], rRest=pt(er["11"]), rVar=pt(er["12"]))
 for k, s_ in DE12.items(): XI[k]["ia"] = float(Decimal(repr(yy(s_))).quantize(Decimal("0.1"), ROUND_HALF_UP))
-def real(s_):  # cambio en 12 meses, descontada la inflación del mismo período (o de los últimos 12 meses publicados)
-    return round(((1 + yy(s_) / 100) / (1 + _ia.get(U0(s_)[:7], infIA) / 100) - 1) * 100, 1)
+def real(s_, px=None):  # px: índice de precios propio, si no es la inflación general; cambio en 12 meses, descontada la inflación del mismo período (o de los últimos 12 meses publicados)
+    return round(((1 + yy(s_) / 100) / (1 + (yy(px) if px else _ia.get(U0(s_)[:7], infIA)) / 100) - 1) * 100, 1)
 def suma(*ss):  # suma por fecha, solo donde están todas
     ms = [{a[:10]: v for a, v in z} for z in ss]; return [[a, sum(m[a] for m in ms)] for a in sorted(ms[0]) if all(a in m for m in ms)]
 def resta(a, b): mb = {x[:10]: v for x, v in b}; return [[x, v - mb[x[:10]]] for x, v in a if x[:10] in mb]
@@ -473,36 +508,39 @@ def resta(a, b): mb = {x[:10]: v for x, v in b}; return [[x, v - mb[x[:10]]] for
 GRU = {"Depósitos": [("A plazo", "A plazo", 3, ["dPlazo"]), ("A la vista", "A la vista", 1, ["dAho", "dCta"])],
   "Préstamos": [("Tarjetas y personales", "Tarjetas", 1, ["cTar", "cPer"]), ("Documentos y adelantos", "Documentos", 3, ["cDoc", "cAde"]), ("Con garantía", "Garantía", 2, ["cHip", "cPre"]), ("En dólares", "Dólares", 4, [])],
   "De dónde sale la plata": [("Aportes", "Aportes", 1, ["iAport"]), ("Consumo y pagos", "Consumo", 2, ["iIva", "iCheq"]), ("Ganancias y patrimonio", "Ganancias", 5, ["iGan", "iBp"]), ("Comercio exterior", "Exterior", 4, ["iRet", "iImp"])],
+  "Cómo se paga en el súper": [("Tarjetas", "Tarjetas", 3, ["pCre", "pDeb"]), ("Billeteras, QR y otros", "Billeteras", 1, ["pOtr"]), ("Efectivo", "Efectivo", 2, ["pEfe"])],
   "En qué se gasta": [("Jubilaciones y ayuda social", "Jubilaciones", 1, ["gJub", "gAsi", "gPam", "gPnc"]), ("Sueldos y universidades", "Sueldos", 5, ["gSal", "gUni"]), ("Subsidios y obra pública", "Subsidios", 2, ["gSub", "gObr"]), ("Provincias", "Provincias", 4, ["gPro"]), ("Intereses de la deuda", "Intereses", 3, ["gInt"])]}
-def parte(tema, g, t, total, partes, resto, de, k, dec, cola):  # partes: (id, serie, cómo se dice en la frase)
+def parte(tema, g, t, total, partes, resto, de, k, dec, cola, px=None):  # partes: (id, serie, cómo se dice en la frase)
     fe = min(U0(z)[:10] for z in [total] + [q[1] for q in partes] + [q[1] for q in resto]); c = lambda z: [p for p in z if p[0][:10] <= fe]
     T = U(c(total)); fs = []
-    for id_, z, _ in partes: XI[id_]["part"] = round(U(c(z)) / T * 100, 1); XI[id_]["real"] = real(c(z)); fs.append(id_)
-    rs = [dict(n=a, d=d, v=f(U(c(z)), k), part=round(U(c(z)) / T * 100, 1), real=real(c(z))) for a, z, d, _ in resto]
+    for id_, z, _ in partes: XI[id_]["part"] = round(U(c(z)) / T * 100, 1); XI[id_]["real"] = real(c(z), px); fs.append(id_)
+    rs = [dict(n=a, d=d, v=f(U(c(z)), k), part=round(U(c(z)) / T * 100, 1), real=real(c(z), px)) for a, z, d, _ in resto]
     if abs(sum(XI[i]["part"] for i in fs) + sum(z["part"] for z in rs) - 100) > 1: AVISOS.append(f"{g}: las partes no suman el total, no se arma el desglose"); return None
     top = sorted([(XI[a]["part"], b) for a, _, b in partes] + [(z["part"], q[3]) for z, q in zip(rs, resto) if q[3]], key=lambda q: -q[0])[:2]
     mv = sorted([(XI[a]["real"], XI[a]["corto"]) for a, _, _ in partes if XI[a]["part"] >= 1]); hi, lo = mv[-1], mv[0]
     baja = lambda t_: t_ if t_[:2].isupper() else t_[0].lower() + t_[1:]
-    dice = lambda q: f"{baja(q[1])}, {n(q[0], 1)}% {'por encima de' if q[0] > 0 else 'por debajo de'} la inflación"
-    fr2 = f"Lo que más creció en un año: {dice(hi)}." if hi[0] > 0 else f"Todo creció menos que la inflación. Lo que menos perdió: {dice(hi)}."
+    dice = lambda q: f"{baja(q[1])}, {n(q[0], 1)}% {'por encima de' if q[0] > 0 else 'por debajo de'} {'los precios' if px else 'la inflación'}"
+    fr2 = f"Lo que más creció en un año: {dice(hi)}." if hi[0] > 0 else f"Todo creció menos que {'los precios' if px else 'la inflación'}. Lo que menos perdió: {dice(hi)}."
     if lo[0] < 0 and lo != hi: fr2 += f" Lo que más cayó: {dice(lo)}."
-    rt = real(c(total)); ZS = {a: c(z) for a, z, _ in partes}; gs = []
+    rt = real(c(total), px); ZS = {a: c(z) for a, z, _ in partes}; gs = []
     assert sorted(i for *_, q in GRU[g] for i in q) == sorted(fs), g  # cada parte está en un grupo, y en uno solo
     for a, co_, col, q in GRU[g]:
-        if len(q) > 1: z = suma(*[ZS[i] for i in q]); gs.append(dict(n=a, k=co_, c=col, ids=q, v=f(U(z), k), part=round(U(z) / T * 100, 1), real=real(z)))
+        if len(q) > 1: z = suma(*[ZS[i] for i in q]); gs.append(dict(n=a, k=co_, c=col, ids=q, v=f(U(z), k), part=round(U(z) / T * 100, 1), real=real(z, px)))
         else: gs.append(dict(n=a, k=co_, c=col, ids=q))  # un solo dato: la fila es ese dato
     return dict(tema=tema, g=g, tipo="parte", t=t, ids=fs, grupos=gs, resto=rs, f1=f"De cada $ 100 {de}, {n(top[0][0])} {top[0][1]} y {n(top[1][0])} {top[1][1]}.", f2=fr2,
-        nota=f"Total: $ {n(T / 1e6, dec)} billones, {per(fe, "m" if k == "bill2" else "d")}. Contra un año antes, {contra(rt)} descontada la inflación. {cola}")
+        nota=f"Total: $ {n(T / 1e6, dec)} billones, {per(fe, "m" if k == "bill2" else "d")}. Contra un año antes, {contra(rt)} {'sin contar los aumentos' if px else 'descontada la inflación'}. {cola}", **(dict(px=True) if px else {}))
 ORO = lambda t_: "BCRA. El cambio descuenta la inflación de los 12 meses a " + mesan(ia) + "." + t_
 gt = suma(R["fGastoPrim"], R["fIntereses"]); ING = [("iAport", "fAportes", "son aportes"), ("iIva", "fIva", "son IVA"), ("iGan", "fGanancias", "son Ganancias"), ("iCheq", "fDebCred", "son impuesto al cheque"), ("iRet", "fDerExp", "son retenciones"), ("iImp", "fImpoDer", "son aranceles"), ("iBp", "fBienesPers", "son Bienes personales")]
 GAS = [("gJub", "fJubil", "van a jubilaciones"), ("gSal", "fSalarios", "a sueldos"), ("gSub", "fSubsidios", "a subsidios"), ("gAsi", "fAsig", "a asignaciones"), ("gPam", "fPami", "al PAMI"), ("gObr", "fObra", "a obra pública"), ("gUni", "fUniversidades", "a universidades"), ("gPnc", "fPensNC", "a pensiones no contributivas"), ("gPro", "fProvincias", "a provincias"), ("gInt", "fIntereses", "a intereses")]
 DEP = [("dPlazo", "depPlazo", "están a plazo"), ("dAho", "depCA", "en cajas de ahorro"), ("dCta", "depCC", "en cuentas corrientes")]
 CRE = [("cDoc", "credDocumentos", "con documentos"), ("cTar", "credTarjetas", "con tarjeta"), ("cPer", "credPersonales", "son préstamos personales"), ("cAde", "credAdelantos", "son adelantos"), ("cHip", "credHipotecarios", "son hipotecarios"), ("cPre", "credPrendarios", "son prendarios")]
 L_ = lambda q: [(a, R[b], c) for a, b, c in q]; S_u = lambda q: suma(*[R[b] for _, b, _ in q]); HC = "Secretaría de Hacienda (IMIG), vía datos.gob.ar; las partes y el cambio los calcula Econochanta."
+PAG = [("pCre", CO["superCredito"], "se pagan con crédito"), ("pDeb", CO["superDebito"], "con débito"), ("pOtr", CO["superOtros"], "con billeteras, QR y otros"), ("pEfe", CO["superEfectivo"], "en efectivo")]
 DESG = [
   dict(tema="precios", g="Por rubro, suba del mes", tipo="precio", t="Por rubro", ids=list(DE12)),
   dict(tema="trabajo", g="Sueldos, descontada la inflación", tipo="signo", t="Sueldos contra precios", ids=["sueldo", "salPriv", "salPub", "salInf"], nota=f"Cambio en 12 meses, a {mesan(sr)}. A la derecha de la línea, el sueldo le ganó a los precios. El dato del sector informal llega con más demora que los otros. Cálculo de Econochanta con datos del INDEC."),
   dict(tema="tasas", g="Lo que pagan por depósitos", junta=["Lo que cobran los bancos", "Entre bancos"], tipo="tasa", t="Lo que pagan y lo que cobran los bancos", ids=["tasaDep", "badlar", "tamar", "tasaPers", "adel", "baibar", "pases"], f1=f"Por un plazo fijo pagan {pc(U(td))} al año. Por un préstamo personal cobran {pc(U(tp))}.", nota="Tasas nominales anuales, sin gastos ni impuestos. BCRA, al " + fdia(td) + "."),
+  parte("actividad", G2, G2, vs_, PAG, [], "que se gastan en el súper", "bill2", 2, "Los aumentos son los de los propios supermercados, según el INDEC. Encuesta de supermercados.", CO["superPrecios"]),
   parte("bcra", "Depósitos", "Depósitos", dp, L_(DEP), [("Otros depósitos", resta(dp, S_u(DEP)), "", "")], "depositados", "bill", 1, ORO(" Incluye los depósitos en dólares, pasados a pesos.")),
   parte("bcra", "Préstamos", "Préstamos", pr, L_(CRE), [("En dólares", resta(pr, suma(S_u(CRE), R["credOtros"])), "Pasados a pesos", "son en dólares"), ("Otros en pesos", R["credOtros"], "", "")], "prestados", "bill", 1, ORO(" «En dólares» es el total menos los préstamos en pesos.")),
   parte("estado", "De dónde sale la plata", "De dónde sale la plata", R["fIngresos"], L_(ING), [("Todo lo demás", resta(R["fIngresos"], S_u(ING)), "", "")], "que entran al Estado", "bill2", 2, HC),

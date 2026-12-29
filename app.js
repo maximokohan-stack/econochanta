@@ -280,22 +280,31 @@ class App {
   indicadores(s, I, XX) {
     const ver = s.ver || 'todos'; const x = XX[s.ind] || XX.oficial; const tm = I.temas.find((t) => t.id === x.tema); const de = (id) => I.inds.filter((k) => k.tema === id); const si = (b) => (b ? 'true' : 'false');
     const CT = { trabajo: 'Trabajo y sueldos', mercados: 'Riesgo y bolsa', comercio: 'Sector externo', estado: 'Estado y deuda' };
-    const DE = { dolar: 'Seis cotizaciones, el mayorista y las brechas', precios: 'Inflación, los 12 rubros, canastas y UVA', actividad: 'EMAE, industria, construcción y PBI', trabajo: 'Empleo, informalidad, sueldos y pobreza', tasas: 'Lo que pagan y lo que cobran los bancos', bcra: 'Reservas, pesos, depósitos y préstamos', estado: 'Resultado, ingresos, gastos y deuda', comercio: 'Comercio, dólares que entran y salen, balance de pagos', mercados: 'Riesgo país, acciones y bonos' };
+    const DE = { dolar: 'Seis cotizaciones, el mayorista y las brechas', precios: 'Inflación, los 12 rubros, canastas y UVA', actividad: 'Producción, consumo y cómo se paga en el súper', trabajo: 'Empleo, informalidad, sueldos y pobreza', tasas: 'Lo que pagan y lo que cobran los bancos', bcra: 'Reservas, pesos, depósitos y préstamos', estado: 'Resultado, ingresos, gastos y deuda', comercio: 'Comercio, dólares que entran y salen, balance de pagos', mercados: 'Riesgo país, acciones y bonos' };
     const out = {
       secs1: [{ t: 'Todos', fam: '', pr: si(ver === 'todos'), ir: this.ir('indicadores', { ver: 'todos' }) }].concat(I.temas.map((t) => ({ t: CT[t.id] || t.nom, fam: FAM[t.id], pr: si(ver === 'tema' && t.id === tm.id), ir: this.abre(de(t.id)[0].id) }))),
       secs2: [['mov', 'Qué se movió'], ['man', 'Mandatos'], ['tab', 'Tabla']].map(([k, t]) => ({ t, pr: si(ver === k), ir: this.ir('indicadores', { ver: k }) })),
       fam: ver === 'tema' ? FAM[tm.id] : '', vTodos: ver === 'todos', vTema: ver === 'tema', vMov: ver === 'mov', vMan: ver === 'man', vTab: ver === 'tab',
     };
-    if (ver === 'todos') out.todos = I.temas.map((t) => ({ nom: t.nom, fam: FAM[t.id], d: DE[t.id], ir: this.abre(de(t.id)[0].id), xs: de(t.id).map((k) => { const a = this.anual(k); return { n: k.cl, v: k.val, col: a.col, t: a.t.replace('= sin cambios', '=').replace(/(US)?\$\s/, '').replace(' M', ''), ir: this.abre(k.id) }; }) }));
+    const plega = (k, n) => { const ab = !!s[k]; return { ab: si(ab), abierto: ab, fle: ab ? 'fle si' : 'fle', mas: ab ? 'Cerrar' : 'Ver ' + n, abre: () => this.setState({ [k]: !ab }) }; };
+    const todas = (ks) => { const ab = ks.every((k) => s[k]); return { t: ab ? 'Cerrar todo' : 'Abrir todo', ir: () => this.setState(Object.fromEntries(ks.map((k) => [k, !ab]))) }; };
+    if (ver === 'todos') {
+      const ren = (k) => { const a = this.anual(k); return { n: k.cl, v: k.val, col: a.col, t: a.t.replace('= sin cambios', '=').replace(/(US)?\$\s/, '').replace(' M', ''), ir: this.abre(k.id) }; };
+      out.todos = I.temas.map((t) => { const xs = de(t.id), gs = []; xs.forEach((k) => { let g = gs.find((z) => z.n === k.g); if (!g) gs.push(g = { n: k.g, xs: [] }); g.xs.push(ren(k)); });
+        return { nom: t.nom, fam: FAM[t.id], d: DE[t.id], ir: this.abre(xs[0].id), ver: 'Ver los gráficos de este tema', id: 'rub-' + t.id, k: { ...ren(xs[0]), ...this.chico(xs[0]) }, gs, ...plega('t_' + t.id, xs.length) }; });
+      out.todosAb = todas(I.temas.map((t) => 't_' + t.id));
+    }
     else if (ver === 'tema') {
       const gs = []; de(tm.id).forEach((k) => { let g = gs.find((z) => z.n === k.g); if (!g) gs.push(g = { n: k.g, xs: [] }); g.xs.push({ n: k.corto, v: k.val, p: k.pc, ...this.anual(k), ...this.chico(k), pr: si(k.id === x.id), ir: this.abre(k.id) }); });
       const DS = (I.desgloses || []).filter((d) => d.tema === tm.id); gs.forEach((g) => { g.cels = true; });
-      const con = DS.find((d) => d.ids.includes(x.id)) || DS[0];
-      DS.forEach((d) => { const g = gs.find((z) => z.n === d.g); if (!g) return; Object.assign(g, this.desglose(s, I, XX, { ...d, ini: d === con }, x.id), { des: true, cels: false }); (d.junta || []).forEach((n) => { const h = gs.find((z) => z.n === n); if (h) h.cels = false; });
+      DS.forEach((d) => { const g = gs.find((z) => z.n === d.g); if (!g) return; Object.assign(g, this.desglose(s, I, XX, d, x.id), { des: true, cels: false }); (d.junta || []).forEach((n) => { const h = gs.find((z) => z.n === n); if (h) h.cels = false; });
         if (d.tipo === 'precio') gs.splice(gs.indexOf(g) + 1, 0, { n: 'Por región', des: true, xs: [], ...this.desglose(s, I, XX, { g: d.g, tipo: 'precio', t: 'Por región', ids: [], filas: I.precios.regiones }, x.id), hayTabs: false }); });
+      // los grupos sin desglose también se despliegan; si el tema tiene uno solo, queda a la vista
+      const uno = gs.length < 2; gs.forEach((g) => { if (g.des || !g.cels) return; g.solo = uno; g.plg = !uno; if (uno) return; const m = g.xs.slice(0, 2).map((z) => z.n + ': ' + z.v.replace(/\.$/, '') + '.').join(' '), q = g.xs.length - 2; Object.assign(g, plega('o_' + g.n, g.xs.length), { t: g.n, f: m + (q > 0 ? ' Y ' + q + ' más.' : ''), mini: g.xs.slice(0, 4).map((z) => ({ b: z.b, u: z.u, a: z.a, l: z.l })), id: 'des-' + this.norm(g.n).replace(/[^a-z]+/g, '-') }); });
       if (tm.id === 'precios') gs.push(...gs.splice(gs.findIndex((g) => g.n === 'Canastas y ajustes'), 1)); // las canastas, después de los rubros
+      const kk = gs.filter((g) => g.des || g.plg).map((g) => 'o_' + g.t);
       Object.assign(out, { x: this.ficha(x), gr: this.grafico(x, s), esEstado: tm.id === 'estado', esSector: tm.id === 'comercio', esBolsa: tm.id === 'mercados',
-        t: { tit: 'Todo sobre ' + { dolar: 'el dólar', precios: 'los precios', actividad: 'la actividad', trabajo: 'trabajo y sueldos', tasas: 'las tasas', bcra: 'el Banco Central', estado: 'el Estado y su deuda', comercio: 'el sector externo', mercados: 'riesgo y bolsa' }[tm.id], grs: gs, hayGr: de(tm.id).length > 1 || !!DS.length, ...(() => { const g = gs.find((z) => z.n === x.g).xs; const j = g.findIndex((z) => z.pr === 'true'); const a = Math.max(0, Math.min(j - 3, g.length - 7)); return { cor: g.slice(a, a + 7), hayCor: g.length > 1, corT: x.g }; })(), hayMas: tm.mas.length > 0, mas: tm.mas.map((m) => ({ t: m.t, nota: m.nota, fu: m.fu, fs: m.filas.map((f) => ({ n: f.n, t: f.t, w: f.w + '%', col: f.c === 'c' ? 'var(--serie)' : 'var(--' + f.c + ')' })) })) } });
+        t: { tit: 'Todo sobre ' + { dolar: 'el dólar', precios: 'los precios', actividad: 'la actividad', trabajo: 'trabajo y sueldos', tasas: 'las tasas', bcra: 'el Banco Central', estado: 'el Estado y su deuda', comercio: 'el sector externo', mercados: 'riesgo y bolsa' }[tm.id], grs: gs, hayAb: kk.length > 0, ab: todas(kk), ayu: kk.length ? 'Tocá la flechita para desplegar cada parte, y un dato para verlo en grande.' : 'Tocá uno para verlo en grande.', hayGr: de(tm.id).length > 1 || !!DS.length, ...(() => { const g = gs.find((z) => z.n === x.g).xs; const j = g.findIndex((z) => z.pr === 'true'); const a = Math.max(0, Math.min(j - 3, g.length - 7)); return { cor: g.slice(a, a + 7), hayCor: g.length > 1, corT: x.g }; })(), hayMas: tm.mas.length > 0, mas: tm.mas.map((m) => ({ t: m.t, nota: m.nota, fu: m.fu, fs: m.filas.map((f) => ({ n: f.n, t: f.t, w: f.w + '%', col: f.c === 'c' ? 'var(--serie)' : 'var(--' + f.c + ')' })) })) } });
       if (tm.id === 'comercio') out.fl = this.flujo(s, I);
       if (tm.id === 'estado') out.de = this.deuda(s, I);
       if (tm.id === 'mercados') out.bo = this.bolsa(s, I);
@@ -335,7 +344,7 @@ class App {
   _parte(f, D) { return f.x ? f.x.part : (D.resto.find((r) => f.lab.startsWith(r.n + ":")) || {}).part || 0; }
   desglose(s, I, XX, D, sel) {
     const alt = s["m_" + D.g] === "b", xs = D.ids.map((i) => XX[i]).filter(Boolean); const pc = (v, sg) => (v < 0 && /[1-9]/.test(this.num(v, 1)) ? "−" : sg && /[1-9]/.test(this.num(v, 1)) ? "+" : "") + this.num(v, 1) + "%"; const ult = (x) => { const S = x.ser.b || x.ser.d; return S.v[S.v.length - 1]; };
-    const infl = (v) => (/^[^1-9]*$/.test(this.num(v, 1)) ? "Empató con la inflación" : v > 0 ? "Le ganó " + this.num(v, 1) + "% a la inflación" : "Perdió " + this.num(v, 1) + "% contra la inflación"); const T = D.tipo, P = I.precios;
+    const infl = D.px ? (v) => (/^[^1-9]*$/.test(this.num(v, 1)) ? "Igual que hace un año" : (v > 0 ? "Subió " : "Bajó ") + this.num(v, 1) + "%") + ", sin contar los aumentos" : (v) => (/^[^1-9]*$/.test(this.num(v, 1)) ? "Empató con la inflación" : v > 0 ? "Le ganó " + this.num(v, 1) + "% a la inflación" : "Perdió " + this.num(v, 1) + "% contra la inflación"); const T = D.tipo, P = I.precios;
     let o = { t: D.t, nota: D.nota || "", c0: "", c2: "", ref: "cero", cero: "0%", f: D.f1 || "" }, fs, vmin = 0, marca = 0;
     if (T === "precio") {
       const pr = P.prom[alt ? 1 : 0]; const dos = D.filas ? D.filas.map((r) => ({ n: r[0], a: r[1], b: r[2] })) : xs.map((x) => ({ x, n: x.corto, d: x.que.split(/[.:]/)[0], a: ult(x), ta: x.val, b: x.ia }));
@@ -347,7 +356,7 @@ class App {
     } else if (T === "parte") {
       const G = (r, x) => { const v = alt ? r.real : r.part; return { x, n: r.n, d: [r.d, alt ? pc(r.part) + " del total" : infl(r.real)].filter(Boolean).join(". "), v, v1: pc(v, alt), v2: r.v, bg: alt && v < 0 ? "var(--propio)" : x ? "var(--serie)" : "var(--barra)", col: "var(--tinta)", lab: r.n + ": " + r.v + ", " + pc(r.part) + " del total. En un año, " + infl(r.real).toLowerCase() }; };
       fs = xs.map((x) => G({ n: x.corto, v: x.val, part: x.part, real: x.real }, x)).concat(D.resto.map((r) => G(r, null)));
-      Object.assign(o, { c1: alt ? "Descontada la inflación" : "Del total", c2: "Monto", c3: XX[D.ids[0]].ser.w ? "1 año" : "2 años", tabs: ["Cuánto pesa", "Cuánto cambió"], f: alt ? D.f2 : D.f1 });
+      Object.assign(o, { c1: alt ? (D.px ? "Sin los aumentos" : "Descontada la inflación") : "Del total", c2: "Monto", c3: XX[D.ids[0]].ser.w ? "1 año" : "2 años", tabs: ["Cuánto pesa", "Cuánto cambió"], f: alt ? D.f2 : D.f1 });
     } else {
       fs = xs.map((x) => { const v = ult(x), c = x.comps[x.comps.length - 1], sg = T === "signo"; const lado = { "Lo que pagan por depósitos": "Lo que pagan", "Lo que cobran los bancos": "Lo que cobran", "Entre bancos": "Entre ellos" }[x.g]; const n = x.id === "sueldo" ? "Promedio en blanco" : x.corto; const co = sg ? "var(--" + (/^[^1-9]*$/.test(this.num(v, 1)) ? "neutro" : v > 0 ? "bien" : "mal") + ")" : "";
         return { x, n, d: sg ? "" : lado, v, v1: (sg && v > 0 && /[1-9]/.test(x.val) ? "+" : "") + x.val, v2: sg ? c.val : c.txt, bg: sg ? co : lado === "Lo que pagan" ? "var(--c1)" : lado === "Lo que cobran" ? "var(--c2)" : "var(--propio)", col: sg ? co : "var(--tinta)", lab: n + ": " + x.val + ". Un año antes, " + c.val }; });
@@ -362,14 +371,14 @@ class App {
     if (T === "parte") { // un grupo con varias partes se abre; uno con una sola es directamente ese dato
       const gs = orden(D.grupos.map((g) => { const c = "var(--c" + g.c + ")"; if (!g.part) return { ...fs.find((f) => (g.ids.length ? f.x && f.x.id === g.ids[0] : f.n === g.n)), n: g.n, k: g.k, bg: c };
         return { n: g.n, k: g.k, bg: c, v: alt ? g.real : g.part, v1: pc(alt ? g.real : g.part, alt), v2: g.v, col: "var(--tinta)", d: alt ? pc(g.part) + " del total" : infl(g.real), hs: orden(fs.filter((f) => f.x && g.ids.includes(f.x.id))).map((f) => ({ ...f, bg: c })) }; }).concat(fs.filter((f) => !f.x && !D.grupos.some((g) => g.n === f.n)).map((f) => ({ ...f, bg: "var(--propio)" }))));
-      o.fs = gs.map((f) => { if (!f.hs) return fila(f); const k = "g_" + D.g + f.n, ab = abierto(k, f.hs.some((h) => h.x.id === sel)); return { ...fila(f), fijo: false, gru: true, ab: ab ? "true" : "false", mas: ab ? "Cerrar" : "Ver " + f.hs.length, sg: ab ? "−" : "+", ir2: pide(k, !ab), hs: ab ? f.hs.map(fila) : [], hayHs: ab }; });
+      o.fs = gs.map((f) => { if (!f.hs) return fila(f); const k = "g_" + D.g + f.n, ab = abierto(k, f.hs.some((h) => h.x.id === sel)); return { ...fila(f), fijo: false, gru: true, ab: ab ? "true" : "false", mas: ab ? "Cerrar" : "Ver " + f.hs.length, fle: ab ? "fle si" : "fle", ir2: pide(k, !ab), hs: ab ? f.hs.map(fila) : [], hayHs: ab }; });
       const peso = (f) => (f.hs ? f.hs.reduce((z, h) => z + this._parte(h, D), 0) : this._parte(f, D)); const gris = (f) => (f.bg === "var(--propio)" ? 1 : 0);
       o.tira = gs.slice().sort((a, b) => gris(a) - gris(b) || peso(b) - peso(a)).map((f) => { const w = peso(f), k = f.k || ""; return { w: w.toFixed(2), bg: f.bg, co: /c[24]\)/.test(f.bg) ? "#0A0F20" : /c3/.test(f.bg) ? "#FFFFFF" : "var(--sobre)", k: w * 3.3 > k.length * 8 + 14 ? k : "" }; }); o.hayTira = true;
     } else {
       o.fs = orden(fs).map(fila); const base = T === "precio" ? W(marca) : W(0);
       o.cols = orden(fs).map((f) => { const y = W(f.v); return { t: (100 - Math.max(y, base)).toFixed(1) + "%", h: Math.max(3, Math.abs(y - base)).toFixed(1) + "%", bg: f.bg }; }); o.hayCols = true;
     }
-    const kb = "o_" + D.t, ab = abierto(kb, !!D.ini); Object.assign(o, { ab: ab ? "true" : "false", abre: pide(kb, !ab), abierto: ab, sg: ab ? "−" : "+", mas: ab ? "Cerrar" : "Abrir", id: "des-" + this.norm(D.t).replace(/[^a-z]+/g, "-") });
+    const kb = "o_" + D.t, ab = abierto(kb, false); Object.assign(o, { ab: ab ? "true" : "false", abre: pide(kb, !ab), abierto: ab, fle: ab ? "fle si" : "fle", mas: ab ? "Cerrar" : "Ver " + o.fs.length, id: "des-" + this.norm(D.t).replace(/[^a-z]+/g, "-") });
     const tb = o.tabs || []; o.tabs = tb.map((t, j) => ({ t, pr: (j === 1) === alt ? "true" : "false", ir: () => this.setState({ ["m_" + D.g]: j ? "b" : "a" }) })); o.hayTabs = tb.length > 0;
     return o;
   }
@@ -417,7 +426,7 @@ class App {
     const L = (d) => I.inds.filter((x) => x.dirr === d).map((x) => x.nom).join(', ') + '.';
     return { crit: [['Mejor si sube', L(1), 'var(--bien)'], ['Mejor si baja', L(-1), 'var(--bien)'], ['Depende de quién seas', L(0), 'var(--neutro)']].map(([t, xs, col]) => ({ t, xs, col })),
       fues: [
-        ['INDEC', 'https://www.indec.gob.ar', 'Precios, canastas, actividad, industria, trabajo, sueldos, pobreza y comercio exterior.'],
+        ['INDEC', 'https://www.indec.gob.ar', 'Precios, canastas, actividad, industria, consumo, trabajo, sueldos, pobreza y comercio exterior.'],
         ['Banco Central (BCRA)', 'https://www.bcra.gob.ar', 'Reservas, base monetaria, depósitos, préstamos, tasas, dólar mayorista y deuda propia del Central.'],
         ['BCRA, Indicadores cambiarios', 'https://www.bcra.gob.ar', 'Dólares que entran y salen por el mercado de cambios, mes a mes. Datos provisorios: el último mes cargado es ' + I.flujo.meses[I.flujo.meses.length - 1][0].replace(' ', ' de ') + '.'],
         ['Secretaría de Finanzas', 'https://www.argentina.gob.ar/economia/finanzas', 'Deuda del Tesoro: a quién le debe, cuándo vence y cuánto pesa sobre el PBI.'],

@@ -50,7 +50,7 @@ vistos = dict(PREV["vistos"]); primera = not vistos
 fin = lambda x: (x["ser"].get("b") or x["ser"]["d"])["fin"]
 for x in X.values():
     v = vistos.get(x["id"])
-    if not v or v[0] < fin(x): vistos[x["id"]] = [fin(x), None if primera else HOY]   # None: ya estaba cuando empezó el registro
+    if not v or v[0] < fin(x): vistos[x["id"]] = [fin(x), None if primera or not v else HOY]   # None: ya estaba cuando empezó el registro, o es un indicador recién agregado a la web
 def estreno(id): return vistos[id][1]
 
 # ---------- candidatas ----------
@@ -60,7 +60,7 @@ def candidata(id, puntos, tipo, tit, txt, dato=None, ref=None, comps=None):
     x = X[id]; C.append(dict(id=id, puntos=round(puntos, 1), tipo=tipo, tit=frase(tit), txt=txt, dato=dato or fin(x), ref=ref or "", comps=comps))
 
 # publicaciones: peso de cada una. Los datos que salen juntos cuentan como una sola (el principal).
-PESO = dict(infM=100, pobreza=98, desoc=94, emae=92, primario=88, saldo=86, sueldo=84, canasta=80, pbi=90, camRes=78, cc=76, deuda=88, recaud=80, ipi=74, informal=72, cemento=66, smvm=70, ripte=62, haber=58)
+PESO = dict(infM=100, pobreza=98, desoc=94, emae=92, primario=88, saldo=86, sueldo=84, canasta=80, pbi=90, camRes=78, cc=76, deuda=88, recaud=80, ipi=74, informal=72, super=73, confia=60, cemento=66, smvm=70, ripte=62, haber=58)
 def antes(x):
     ps = [(c["etq"].split(" (")[0].lower(), c["val"]) for c in x["comps"]]
     return " ".join(f"{e[0].upper() + e[1:]}: {v.replace(' M', ' millones').replace(' bill.', ' billones')}." for e, v in ps)
@@ -157,7 +157,7 @@ posibles = sorted((c for c in C if (c["id"], c["dato"]) not in contadas), key=la
 llano = lambda t: " " + re.sub(r"[^a-z0-9$ ]+", " ", "".join(z for z in unicodedata.normalize("NFD", t) if unicodedata.category(z) != "Mn").lower()) + " "
 CLAVES = dict(compras=["reservas", "compra de dolares", "compro dolares", "compras del bcra"], reservas=["reservas"], riesgo=["riesgo pais", "bonos"], ccl=["ccl", "contado con liqui", "dolares financieros"], blue=["blue"], oficial=["dolar oficial", "dolar hoy"],
   tasaDep=["plazo fijo", "plazos fijos", "tasas"], prestamos=["creditos", "prestamos", "morosidad"], cHip=["hipotecario", "hipotecarios"], depositos=["depositos"], infM=["inflacion", "ipc"], pobreza=["pobreza"], desoc=["desempleo", "desocupacion"], emae=["actividad economica", "emae"],
-  primario=["superavit", "deficit"], saldo=["balanza comercial", "exportaciones", "importaciones"], sueldo=["salarios", "sueldos"], canasta=["canasta basica", "canasta alimentaria", "canasta de crianza", "linea de pobreza"], pbi=["pbi"], deuda=["deuda"], recaud=["recaudacion"], ipi=["industria"], smvm=["salario minimo"], cc=["cuenta corriente"], camRes=["cambiario", "balance cambiario"])
+  primario=["superavit", "deficit"], saldo=["balanza comercial", "exportaciones", "importaciones"], sueldo=["salarios", "sueldos"], canasta=["canasta basica", "canasta alimentaria", "canasta de crianza", "linea de pobreza"], pbi=["pbi"], deuda=["deuda"], recaud=["recaudacion"], ipi=["industria"], super=["supermercados", "consumo masivo", "mayoristas"], confia=["supermercados", "consumo masivo"], smvm=["salario minimo"], cc=["cuenta corriente"], camRes=["cambiario", "balance cambiario"])
 OPERA = ["licitacion", "licito", "coloco", "coloca", "colocacion", "pago", "pagara", "emitio", "emision", "emite", "obligaciones negociables", "repo", "canje", "recompra", "compro", "adquirio", "desembolso", "prestamo", "vencimiento", "vencimientos"]
 PLATA = ["fmi", "deuda", "bonos", "letras", "lecap", "tesoro", "dolares", "millones", "usd", "u s", "reservas", "tasa", "swap", "bopreal"]   # para no confundir una licitación de obra con una financiera
 def medios(id):

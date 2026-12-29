@@ -1,6 +1,6 @@
 # Econochanta
 
-La economía argentina explicada en lenguaje común: 112 indicadores con su período, su comparación y su fuente al lado de cada cifra.
+La economía argentina explicada en lenguaje común: 124 indicadores con su período, su comparación y su fuente al lado de cada cifra.
 
 PWA estática (HTML, CSS y JS, sin build ni librerías). Los datos salen de fuentes públicas. Si una fuente falla se muestra el último dato real, con su fecha; nunca se completa con valores de ejemplo.
 
@@ -54,7 +54,8 @@ La web lee `data/indicadores.json` y, para la noticia del día del Inicio, `data
 |---|---|
 | `data/resumen.json`, `data/indicadores.json`, `data/cambios.json` | Action `resumen.yml`, cada hora de 8 a 23 |
 | `data/indec.json`, `data/indec_extra.json` | Action `indec.yml`, de lunes a viernes, varias veces por día |
-| `data/diaria.json` | La misma Action: `build_diaria.py` elige una noticia por día |
+| `data/consumo.json` | La misma Action: `fetch_consumo.py` baja las cinco encuestas de comercio del INDEC. La historia inicial salió de sus planillas públicas |
+| `data/diaria.json` | Action `resumen.yml`: `build_diaria.py` elige una noticia por día |
 | `news.json` | Action `news.yml`, cada hora |
 | `data/deuda.json` | **A mano**, cuando Finanzas publica un trimestre: `python scripts/build_deuda.py` |
 | `data/manual.json` | **A mano**: inflación de los países vecinos, exportaciones e importaciones recientes y valores de mandatos terminados |
@@ -63,7 +64,7 @@ Los textos con cifras se arman desde las series, así que cambian con el dato. S
 
 **Noticia del día.** `build_diaria.py` mira qué dato es nuevo, qué operación hizo el Banco Central y qué se movió más que de costumbre, y se queda con una por día. No repite el mismo dato y guarda las últimas 60. El texto sale de las series; los titulares de los medios van aparte, con su link. No usa claves ni inteligencia artificial.
 
-**Desgloses.** Las partes de un total (ingresos, gastos, depósitos, préstamos) se calculan en una misma fecha y tienen que sumar 100%. Si no suman, el desglose no se muestra y quedan las tarjetas. Se abren y se cierran: arranca abierto el que tiene el dato elegido o, si no hay, el primero. Las partes van en grupos (`GRU`, en `scripts/build_indicadores.py`), cada uno con el color de su tema.
+**Desgloses.** Las partes de un total (ingresos, gastos, depósitos, préstamos) se calculan en una misma fecha y tienen que sumar 100%. Si no suman, el desglose no se muestra y quedan las tarjetas. Como todo en Indicadores, arrancan cerrados y se despliegan con la flechita (tema, parte y subparte); el estado se guarda en `t_`, `o_` y `g_` mientras la página está abierta. Las partes van en grupos (`GRU`, en `scripts/build_indicadores.py`), cada uno con el color de su tema.
 
 ### Fuentes
 
@@ -74,6 +75,7 @@ Los textos con cifras se arman desde las series, así que cambian con el dato. S
 | Reservas, dinero, depósitos, préstamos y tasas | BCRA, API de estadísticas v4.0 |
 | Entrada y salida de dólares | BCRA, API de indicadores cambiarios (datos provisorios) |
 | Precios, canastas, actividad, trabajo, pobreza | API del INDEC y datos.gob.ar |
+| Supermercados, mayoristas, shoppings, electrodomésticos y confianza del comercio | API del INDEC; historia inicial, planillas de indec.gob.ar |
 | Comercio exterior y balance de pagos | INDEC, vía datos.gob.ar |
 | Resultado fiscal, ingresos y gastos | Secretaría de Hacienda, vía datos.gob.ar |
 | Deuda | Secretaría de Finanzas y BCRA |
