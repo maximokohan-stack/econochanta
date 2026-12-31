@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T22:33:53.454045Z",
+ "actualizado": "2026-12-31T03:13:38.608849Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -60,6 +60,160 @@
  ],
  "items": [
   {
+   "titulo": "Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un cambio en el campo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tenia-100-anos-murio-haydee-carrique-de-capelle-una-mujer-ligada-a-los-origenes-de-un-cambio-en-el-nid30122026/",
+   "fecha": "2026-12-31T01:52:09Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
+   "fecha": "2026-12-31T01:13:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "A qué hora es el Countdown Concert 2027 desde Tokio en Netflix",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/tecnologia/a-que-hora-es-el-countdown-concert-2027-desde-tokio-en-netflix-nid30122026/",
+   "fecha": "2026-12-31T01:01:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
+   "fecha": "2026-12-31T00:14:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
+   "fecha": "2026-12-31T00:09:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de forma independiente",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026/",
+   "fecha": "2026-12-30T23:50:11Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El empleo público cayó 7,2% interanual y ATE anticipa un 2027 de alta conflictividad",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-empleo-publico-cayo-72-interanual-y-ate-anticipa-un-2027-de-alta-conflictividad-aIsFk7B7BT8F",
+   "fecha": "2026-12-30T23:48:23Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobiliario rural",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/tenia-89-anos-murio-el-ingeniero-agronomo-que-fue-uno-de-los-pioneros-del-mercado-inmobiliario-rural-nid30122026/",
+   "fecha": "2026-12-30T23:48:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Banco Central creó un registro digital de cupones de tarjetas de crédito para bajar las tasas a los comercios",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-banco-central-lanzo-un-registro-digital-de-cupones-de-tarjetas-de-credito-para-bajar-las-tasas-a-los-comercios-apYdb4L5LMlk",
+   "fecha": "2026-12-30T23:47:37Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cuba y la fallida apertura económica inspirada en el \"modelo vietnamita\": qué papel jugaron las sanciones de EEUU",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/cuba-y-la-fallida-apertura-economica-inspirada-el-modelo-vietnamita-que-papel-jugaron-las-sanciones-eeuu-n6361164",
+   "fecha": "2026-12-30T23:45:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las ventas de autos 0 km repuntaron fuerte en diciembre, pero cerraron el año 10% por debajo de 2025",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/30/las-ventas-de-autos-0-km-repuntaron-fuerte-en-diciembre-pero-cerraron-el-ano-10-por-debajo-de-2025/",
+   "fecha": "2026-12-30T23:25:32Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La demanda de dólares de los argentinos superó los USD 4.000 millones en noviembre y el ahorro alcanzó un máximo en 2026",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-demanda-de-dolares-supero-los-usd-4.000-millones-en-noviembre-y-el-ahorro-alcanzo-un-maximo-en-2026-akNSz9r5tcEz",
+   "fecha": "2026-12-30T23:24:51Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "RDEco: el desafío de construir confianza para atraer inversiones y sostener el crecimiento económico",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-el-desafio-de-construir-confianza-para-atraer-inversiones-y-sostener-el-crecimiento-economico-aq1fl4J7R4BB",
+   "fecha": "2026-12-30T23:14:33Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "“No va a quemar 20 mil millones de dólares”: en RDEco explicaron cómo funcionaría el muro de reservas de Milei",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/no-va-a-quemar-20-mil-millones-de-dolares-en-rdeco-explicaron-como-funcionaria-el-muro-de-reservas-de-milei-a9gcz0R8CisH",
+   "fecha": "2026-12-30T23:06:40Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "RDEco: Juan Luis Bour advirtió que el Banco Central no precisó cuántos dólares buscará comprar en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/rdeco-juan-luis-bour-advirtio-que-el-banco-central-no-preciso-cuantos-dolares-buscara-comprar-en-2027-ao3Qj5D0RiP6",
+   "fecha": "2026-12-30T22:59:31Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El Salario Mínimo aumentará 1,9% en enero y alcanzará los $414.200",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/el-salario-minimo-aumentara-19-en-enero-y-alcanzara-los-414.200-akgra6l6slhV",
+   "fecha": "2026-12-30T22:57:12Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "La bolsa argentina fue una de las 3 peores del mundo: el riesgo país, segundo en la región",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/finanzas/473841-bolsa-argentina-fue-una-de-las-3-peores-del-mundo-el-riesgo-pais-segundo-en-la-region",
+   "fecha": "2026-12-30T22:49:00Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Subte B: CABA firmó un acuerdo con la CAF por u$s145 millones para comprar formaciones nuevas a China",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/subte-b-caba-firmo-un-acuerdo-la-caf-us145-millones-comprar-formaciones-nuevas-china-n6361198",
+   "fecha": "2026-12-30T22:47:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“La primera mitad del 2026 fue muy contractiva por el lado financiero”: Juan Luis Bour analizó en RDEco el balance económico del año",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/mas-perfil/la-primera-mitad-del-2026-fue-muy-contractiva-por-el-lado-financiero-juan-luis-bour-analizo-en-rdeco-el-balance-economico-del-ano-aPuve8X6QYip",
+   "fecha": "2026-12-30T22:46:14Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "El riesgo país bajó casi 19% en diciembre y las acciones argentinas escalaron hasta 14% en Wall Street",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-bajo-casi-19-en-diciembre-y-las-acciones-argentinas-escalaron-hasta-14-en-wall-street-nid30122026/",
+   "fecha": "2026-12-30T22:42:42Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "El Gobierno confirmó cuándo se anunciará un nuevo aumento para jubilados",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/politica/473836-gobierno-javier-milei-confirmo-cuando-se-anunciara-nuevo-aumento-para-jubilados",
+   "fecha": "2026-12-30T22:40:00Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "El Gobierno prepara un cambio en la conducción de ARCA tras críticas a su gestión",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473832-arca-cambia-director-preocupacion-recaudacion-controles-aduaneros",
+   "fecha": "2026-12-30T22:14:00Z",
+   "tema": "dolar"
+  },
+  {
    "titulo": "Ahorristas aceleraron compra de dólares, que batió récord desde elección legislativa 2025",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/473831-compra-dolares-salto-feroz-alerta-ahorristas-diciembre-2026",
@@ -107,13 +261,6 @@
    "url": "https://www.perfil.com/economia/las-empresas-y-las-provincias-emitieron-apenas-us441-millones-en-deuda-en-dolares-durante-diciembre-al3yS0z8Umvw",
    "fecha": "2026-12-30T21:44:34Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobiliario rural",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/tenia-89-anos-murio-el-ingeniero-agronomo-que-fue-uno-de-los-pioneros-del-mercado-inmobiliario-rural-nid30122026/",
-   "fecha": "2026-12-30T21:42:10Z",
-   "tema": "otros"
   },
   {
    "titulo": "Para el pueblo cubano, solo buenas noticias",
@@ -480,13 +627,6 @@
    "tema": "actividad"
   },
   {
-   "titulo": "Deforestación: comenzó a regir una exigencia europea clave para la carne y la soja",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/deforestacion-comenzo-a-regir-una-exigencia-europea-clave-para-la-carne-y-la-soja-nid30122026/",
-   "fecha": "2026-12-30T16:23:45Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Más de la mitad de los hogares tomó deuda en los últimos seis meses y casi seis de cada diez la destinó a gastos básicos",
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/30/mas-de-la-mitad-de-los-hogares-tomo-deuda-en-los-ultimos-seis-meses-y-casi-seis-de-cada-diez-la-destino-a-gastos-basicos/",
@@ -501,18 +641,11 @@
    "tema": "actividad"
   },
   {
-   "titulo": "SUAF de Anses: el monto de las asignaciones familiares en enero de 2027",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-enero-de-2027-nid29122026/",
-   "fecha": "2026-12-30T16:12:36Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El balance de 2026: un mercado que terminó en rojo y un dólar que corrió muy por detrás de la inflación",
+   "titulo": "En la última rueda de 2026, las acciones terminaron en rojo el riesgo país cerró en 801 puntos",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/el-merval-cae-05-en-la-ultima-rueda-bursatil-del-ano-y-el-riesgo-pais-se-mantiene-por-encima-de-los-800-puntos-aDENj7T5NC2X",
    "fecha": "2026-12-30T16:08:57Z",
-   "tema": "dolar"
+   "tema": "mercados"
   },
   {
    "titulo": "La industria no hace pie: volvió a caer en noviembre y se encamina a cerrar en rojo el 2026",
@@ -547,20 +680,6 @@
    "medio": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/30/calendario-de-anses-cuando-cobraran-jubilados-pensionados-y-beneficiarios-de-auh-en-enero-de-2027/",
    "fecha": "2026-12-30T15:14:18Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Cómo se prepara la Argentina para exportar GNL en 2027",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/como-se-prepara-la-argentina-para-exportar-gnl-en-2027-nid30122026/",
-   "fecha": "2026-12-30T15:07:40Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Logro del Conicet: crearon una variedad de soja con más del 80% de vainas de cuatro granos",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/logro-del-conicet-crearon-una-variedad-de-soja-con-mas-del-80-de-vainas-de-cuatro-granos-nid30122026/",
-   "fecha": "2026-12-30T15:03:20Z",
    "tema": "otros"
   },
   {
@@ -620,13 +739,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "La Fed publicará los detalles de su última reunión y el mercado busca señales sobre el futuro de las tasas",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
-   "fecha": "2026-12-30T13:57:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La aclaración de PAMI sobre la nueva modalidad de entrega de los medicamentos para jubilados",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/la-aclaracion-de-pami-sobre-la-nueva-modalidad-de-entrega-de-los-medicamentos-para-jubilados-aDPJY6Q7aPKD",
@@ -662,32 +774,11 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Jubilados del IPS: hasta cuándo pueden cobrar los haberes de diciembre y cómo consultar",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473494-jubilados-del-ips-hasta-cuando-pueden-cobrar-los-haberes-de-diciembre-y-como-consultar",
-   "fecha": "2026-12-30T13:00:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Fin de año y los primeros 3 días de 2027 sin bancos: qué servicios funcionarán online y cómo retirar efectivo",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/fin-ano-y-los-primeros-3-dias-2027-bancos-que-servicios-funcionaran-online-y-como-retirar-efectivo-n6360177",
    "fecha": "2026-12-30T12:58:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Paritarias: qué gremios negociaron aumentos de sueldo para enero 2027",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/management/473460-paritarias-que-gremios-negociaron-aumentos-de-sueldo-para-enero-2027",
-   "fecha": "2026-12-30T12:56:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Inversiones: más de 200.000 adolescentes ya tienen cuenta para operar en la Bolsa",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473581-inversores-adolescentes-206-047-jovenes-ya-operan-en-el-mercado",
-   "fecha": "2026-12-30T12:56:00Z",
-   "tema": "mercados"
   },
   {
    "titulo": "El Gobierno busca sumar 2.500 MW de potencia eléctrica con inversiones privadas para reducir los cortes de luz",
@@ -709,13 +800,6 @@
    "url": "https://www.ambito.com/economia/brasil-activara-medidas-reciprocas-contra-la-union-europea-el-veto-injustificado-sus-carnes-n6360889",
    "fecha": "2026-12-30T12:32:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "La producción de acero cayó en noviembre y la industria advierte por una economía a dos velocidades",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-produccion-de-acero-cayo-en-noviembre-y-la-industria-advierte-por-una-economia-a-dos-velocidades-ar5yL3I74kpL",
-   "fecha": "2026-12-30T12:28:48Z",
-   "tema": "actividad"
   },
   {
    "titulo": "Cómo prepararnos para aprovechar el salto de productividad que promete la inteligencia artificial",
@@ -744,90 +828,6 @@
    "url": "https://www.infobae.com/economia/2026/12/30/por-que-una-caipirinha-en-brasil-puede-costar-ocho-veces-mas-segun-donde-se-compre-las-claves-para-gastar-menos/",
    "fecha": "2026-12-30T11:51:24Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "ARCA dio marcha atrás con los controles a billeteras virtuales y criptoactivos: qué cambia desde 2027",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/arca-dio-marcha-atras-los-controles-billeteras-virtuales-y-criptoactivos-que-cambia-2027-n6360844",
-   "fecha": "2026-12-30T11:42:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Polémica por el proyecto de Pichetto para prohibir los autos eléctricos e híbridos chinos: cuántas unidades se venden en el país",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/polemica-por-el-proyecto-de-pichetto-para-prohibir-los-autos-electricos-e-hibridos-chinos-cuantas-unidades-se-venden-en-el-pais/",
-   "fecha": "2026-12-30T11:40:36Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "ANSES oficializó el aumento de la AUH y las asignaciones familiares para enero de 2027: los nuevos montos y topes de ingresos",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/auh-y-suaf-de-anses-cuanto-cobraran-las-familias-en-enero-de-2027-tras-el-aumento-oficial-aBqJy5s5CDzm",
-   "fecha": "2026-12-30T11:35:02Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "ANSES oficializó el aumento de las jubilaciones de enero 2027: cuánto se cobrará con el bono de $70.000",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/anses-oficializo-el-aumento-de-las-jubilaciones-de-enero-2027-cuanto-se-cobrara-con-el-bono-de-70.000-a7X8u3Q2L0RX",
-   "fecha": "2026-12-30T11:24:44Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Paritarias estatales: el Gobierno impuso un límite presupuestario para los aumentos de salarios desde 2027",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/paritarias-estatales-el-gobierno-impuso-un-limite-presupuestario-los-aumentos-salarios-2027-n6360841",
-   "fecha": "2026-12-30T11:08:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "IPS bonaerense: quiénes cobran este miércoles 30 de diciembre las jubilaciones y pensiones",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/ips-bonaerense-quienes-cobran-este-miercoles-30-de-diciembre-las-jubilaciones-y-pensiones-aW3581f32ObS",
-   "fecha": "2026-12-30T11:06:30Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Estiman que la economía volvió a estancarse en noviembre, con una creciente brecha sectorial",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/estiman-que-la-volvio-estancarse-noviembre-una-creciente-brecha-sectorial-n6360761",
-   "fecha": "2026-12-30T10:00:00Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Más de la mitad de las medidas antidumping cayeron en 2026 y la industria ya mira con alarma los vencimientos de 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/las-medidas-antidumping-cayeron-mas-de-la-mitad-en-2026-y-la-industria-ya-mira-con-alarma-los-vencimientos-de-2027-asPwq5F730oE",
-   "fecha": "2026-12-30T10:00:00Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "¿Acuerdo o embargo?",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/acuerdo-o-embargo-aq1FY1i7ZSps",
-   "fecha": "2026-12-30T08:30:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Deuda: el Gobierno enfrentará vencimientos por USD 28.000 millones en dólares y un exigente calendario en pesos en 2027",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/deuda-el-gobierno-enfrentara-vencimientos-por-usd-28.000-millones-en-dolares-y-un-exigente-calendario-en-pesos-en-2027-a07zL6p0UTy0",
-   "fecha": "2026-12-30T08:27:05Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Diálogos de Wall Street: ni Cuba ni China, ¿dónde está el verdadero riesgo para los mercados?",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/dialogos-wall-street-ni-cuba-ni-china-donde-esta-el-verdadero-riesgo-los-mercados-n6360782",
-   "fecha": "2026-12-30T03:00:00Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Gerardo Zamora: \"Este modelo concentra riqueza en pocos, no votamos ninguna ley favorable a la gente\"",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/gerardo-zamora-este-modelo-concentra-riqueza-en-pocos-no-votamos-ninguna-ley-favorable-a-la-gente-aorZe0i1wLCJ",
-   "fecha": "2026-12-30T02:51:44Z",
-   "tema": "politica"
   }
  ]
 }
