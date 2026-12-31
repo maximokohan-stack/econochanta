@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T03:13:38.608849Z",
+ "actualizado": "2026-12-31T05:43:28.535630Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,62 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El Gobierno oficializó las tarifas de luz y gas que regirán en enero de 2027",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-gobierno-oficializo-las-tarifas-de-luz-y-gas-que-regiran-en-enero-de-2027-nid31122026/",
+   "fecha": "2026-12-31T05:17:14Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual y más billetes fuera del sistema local",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/la-tension-electoral-impulsa-la-compra-de-dolares-noviembre-marco-un-maximo-anual-y-mas-billetes-fuera-del-sistema-local/",
+   "fecha": "2026-12-31T05:12:40Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para pagar el abultado vencimiento de enero",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
+   "fecha": "2026-12-31T05:12:10Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "El dólar se prepara para el año electoral: las claves para entender qué puede pasar con el tipo de cambio en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/el-dolar-se-prepara-para-el-ano-electoral-las-claves-para-entender-que-puede-pasar-con-el-tipo-de-cambio-en-2027/",
+   "fecha": "2026-12-31T05:11:53Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Cómo le fue al Banco Central en 2026: lo que salió bien, lo que salió mal y el plan que quedó en la nada",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/como-le-fue-al-banco-central-en-2026-lo-que-salio-bien-lo-que-salio-mal-y-el-plan-que-quedo-en-la-nada/",
+   "fecha": "2026-12-31T05:11:27Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "La mora de las familias cayó por cuarto mes consecutivo: el impacto del crédito y el factor contable que potencia la baja",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/la-mora-de-las-familias-cayo-por-cuarto-mes-consecutivo-el-impacto-del-credito-y-el-factor-contable-que-potencia-la-baja/",
+   "fecha": "2026-12-31T05:11:08Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/la-argentina-cerro-el-ano-a-contramano-de-wall-street-y-el-peso-resistio-la-devaluacion-regional/",
+   "fecha": "2026-12-31T05:10:55Z",
+   "tema": "mercados"
+  },
+  {
+   "titulo": "Se definieron los aumentos de gas y luz: qué pasará con las boletas en enero 2027 tras los cambios en los subsidios",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/31/se-definieron-los-aumentos-de-gas-y-luz-que-pasara-con-las-boletas-en-enero-2027-tras-los-cambios-en-los-subsidios/",
+   "fecha": "2026-12-31T05:10:37Z",
+   "tema": "otros"
+  },
   {
    "titulo": "Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un cambio en el campo",
    "medio": "La Nación",
@@ -613,13 +669,6 @@
    "tema": "inflacion"
   },
   {
-   "titulo": "Qué se sabe del hackeo y robo de datos de Gemini 4, la IA más reciente de Google",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/tecnologia/que-se-sabe-del-hackeo-y-robo-de-datos-de-gemini-4-la-ia-mas-reciente-de-google-nid30122026/",
-   "fecha": "2026-12-30T16:35:55Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Más desempleo, actividad en baja y una desinflación que no llega: cómo cierran el año las principales variables económicas",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/como-cierran-el-ano-las-principales-variables-macroeconomicas-aPJA03o3x327",
@@ -718,13 +767,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Aumenta el colectivo en la Provincia de Buenos Aires y en CABA: a cuánto llegará el boleto mínimo desde enero",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/29/aumenta-el-colectivo-en-la-provincia-de-buenos-aires-y-en-caba-a-cuanto-llegara-el-boleto-minimo-desde-enero/",
-   "fecha": "2026-12-30T14:32:20Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Financiera de Costantini asigna 60% de chances a triunfo de Milei y elige estas inversiones",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/472740-que-chanches-le-asigna-financiera-de-costantini-a-un-triunfo-de-milei",
@@ -767,25 +809,11 @@
    "tema": "politica"
   },
   {
-   "titulo": "Aceleran la baja de precios de los autos eléctricos tras la quita de aranceles para 2027: los modelos que ya cuestan menos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/aceleran-la-baja-de-precios-de-los-autos-electricos-tras-la-quita-de-aranceles-para-2027-los-modelos-que-ya-cuestan-menos/",
-   "fecha": "2026-12-30T13:04:17Z",
-   "tema": "inflacion"
-  },
-  {
    "titulo": "Fin de año y los primeros 3 días de 2027 sin bancos: qué servicios funcionarán online y cómo retirar efectivo",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/fin-ano-y-los-primeros-3-dias-2027-bancos-que-servicios-funcionaran-online-y-como-retirar-efectivo-n6360177",
    "fecha": "2026-12-30T12:58:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "El Gobierno busca sumar 2.500 MW de potencia eléctrica con inversiones privadas para reducir los cortes de luz",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/el-gobierno-busca-sumar-2500-mw-de-potencia-electrica-con-inversiones-privadas-para-reducir-los-cortes-de-luz/",
-   "fecha": "2026-12-30T12:52:27Z",
-   "tema": "politica"
   },
   {
    "titulo": "Pensiones No Contributivas de ANSES: calendario de pagos de enero 2027, con aumento y bono de $70.000",
@@ -800,34 +828,6 @@
    "url": "https://www.ambito.com/economia/brasil-activara-medidas-reciprocas-contra-la-union-europea-el-veto-injustificado-sus-carnes-n6360889",
    "fecha": "2026-12-30T12:32:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "Cómo prepararnos para aprovechar el salto de productividad que promete la inteligencia artificial",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/opinion/2026/12/30/como-prepararnos-para-aprovechar-el-salto-de-productividad-que-promete-la-inteligencia-artificial/",
-   "fecha": "2026-12-30T12:10:48Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Viajó a Países Bajos y comparó los precios del supermercado con la Argentina: en qué lugar es más caro llenar el changuito",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/viajo-a-paises-bajos-y-comparo-los-precios-del-supermercado-con-la-argentina-en-que-lugar-es-mas-caro-llenar-el-changuito/",
-   "fecha": "2026-12-30T12:06:56Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "El consumo a dos velocidades en CABA: los shoppings crecieron 8,5% pero se hundieron los mayoristas y las casas de electrodomésticos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/el-consumo-a-dos-velocidades-en-caba-los-shoppings-crecieron-85-pero-se-hundieron-los-mayoristas-y-las-casas-de-electrodomesticos/",
-   "fecha": "2026-12-30T12:00:03Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "Por qué una caipirinha en Brasil puede costar ocho veces más según dónde se compre: las claves para gastar menos",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/por-que-una-caipirinha-en-brasil-puede-costar-ocho-veces-mas-segun-donde-se-compre-las-claves-para-gastar-menos/",
-   "fecha": "2026-12-30T11:51:24Z",
-   "tema": "otros"
   }
  ]
 }
