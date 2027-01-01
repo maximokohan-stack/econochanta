@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T03:23:15.068625Z",
+ "actualizado": "2027-01-01T06:02:10.919263Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,55 @@
   }
  ],
  "items": [
+  {
+   "titulo": "Un chiste sobre la Rusia de Vladimir Putin es el meme más gracioso de Año Nuevo",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/un-chiste-sobre-la-rusia-de-vladimir-putin-es-el-meme-mas-gracioso-de-ano-nuevo/",
+   "fecha": "2027-01-01T05:42:12Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "El Gobierno entra al año electoral con el apoyo de EEUU, mayor espalda financiera y señales mixtas en la economía real",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/el-gobierno-entra-al-ano-electoral-con-el-apoyo-de-eeuu-mayor-espalda-financiera-y-senales-mixtas-en-la-economia-real/",
+   "fecha": "2027-01-01T04:21:41Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las cinco claves económicas que monitoreará el mercado de cara a las elecciones presidenciales",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/",
+   "fecha": "2027-01-01T04:21:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Se acumulan los autos 0 km de 2025 sin vender: las causas y por qué podría ser una oportunidad para los usuarios",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/se-acumulan-los-autos-0-km-de-2025-sin-vender-las-causas-y-por-que-podria-ser-una-oportunidad-para-los-usuarios/",
+   "fecha": "2027-01-01T04:20:40Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Colectivos, tarifas, prepagas y alquileres: qué servicios aumentarán por encima de la inflación en enero",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/colectivos-tarifas-prepagas-y-alquileres-que-servicios-aumentaran-por-encima-de-la-inflacion-en-enero/",
+   "fecha": "2027-01-01T04:20:08Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Cuánto cobran los empleados de comercio en enero de 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/cuanto-cobran-los-empleados-de-comercio-en-enero-de-2027/",
+   "fecha": "2027-01-01T04:19:42Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Petróleo, dólar y tasas: el cóctel que mantiene en tensión al mercado y que amenaza con golpear a la Argentina",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/petroleo-dolar-y-tasas-el-coctel-que-mantiene-en-tension-al-mercado-y-que-amenaza-con-golpear-a-la-argentina/",
+   "fecha": "2027-01-01T04:19:08Z",
+   "tema": "dolar"
+  },
   {
    "titulo": "El Superniño ya golpea a la economía argentina más allá del campo",
    "medio": "La Nación",
@@ -284,11 +333,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar y con un aluvión de equipos de China",
+   "titulo": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar en ventas y con un aluvión de equipos de China",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026/",
    "fecha": "2026-12-31T15:41:08Z",
-   "tema": "otros"
+   "tema": "actividad"
   },
   {
    "titulo": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
@@ -620,48 +669,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para pagar el abultado vencimiento de enero",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
-   "fecha": "2026-12-31T05:12:10Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El dólar se prepara para el año electoral: las claves para entender qué puede pasar con el tipo de cambio en 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/el-dolar-se-prepara-para-el-ano-electoral-las-claves-para-entender-que-puede-pasar-con-el-tipo-de-cambio-en-2027/",
-   "fecha": "2026-12-31T05:11:53Z",
-   "tema": "dolar"
-  },
-  {
-   "titulo": "Cómo le fue al Banco Central en 2026: lo que salió bien, lo que salió mal y el plan que quedó en la nada",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/como-le-fue-al-banco-central-en-2026-lo-que-salio-bien-lo-que-salio-mal-y-el-plan-que-quedo-en-la-nada/",
-   "fecha": "2026-12-31T05:11:27Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "La mora de las familias cayó por cuarto mes consecutivo: el impacto del crédito y el factor contable que potencia la baja",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/la-mora-de-las-familias-cayo-por-cuarto-mes-consecutivo-el-impacto-del-credito-y-el-factor-contable-que-potencia-la-baja/",
-   "fecha": "2026-12-31T05:11:08Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La Argentina cerró el año a contramano de Wall Street y el peso resistió la devaluación regional",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/la-argentina-cerro-el-ano-a-contramano-de-wall-street-y-el-peso-resistio-la-devaluacion-regional/",
-   "fecha": "2026-12-31T05:10:55Z",
-   "tema": "mercados"
-  },
-  {
-   "titulo": "Se definieron los aumentos de gas y luz: qué pasará con las boletas en enero 2027 tras los cambios en los subsidios",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/se-definieron-los-aumentos-de-gas-y-luz-que-pasara-con-las-boletas-en-enero-2027-tras-los-cambios-en-los-subsidios/",
-   "fecha": "2026-12-31T05:10:37Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
@@ -702,13 +709,6 @@
    "url": "https://www.ambito.com/economia/cuba-y-la-fallida-apertura-economica-inspirada-el-modelo-vietnamita-que-papel-jugaron-las-sanciones-eeuu-n6361164",
    "fecha": "2026-12-30T23:45:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Las ventas de autos 0 km repuntaron fuerte en diciembre, pero cerraron el año 10% por debajo de 2025",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/30/las-ventas-de-autos-0-km-repuntaron-fuerte-en-diciembre-pero-cerraron-el-ano-10-por-debajo-de-2025/",
-   "fecha": "2026-12-30T23:25:32Z",
-   "tema": "actividad"
   },
   {
    "titulo": "La demanda de dólares de los argentinos superó los USD 4.000 millones en noviembre y el ahorro alcanzó un máximo en 2026",
