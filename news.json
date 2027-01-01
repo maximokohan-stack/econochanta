@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T22:23:19.449974Z",
+ "actualizado": "2027-01-01T03:23:15.068625Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -59,6 +59,48 @@
   }
  ],
  "items": [
+  {
+   "titulo": "El Superniño ya golpea a la economía argentina más allá del campo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/",
+   "fecha": "2027-01-01T03:00:00Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
+   "fecha": "2027-01-01T03:00:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Impuestos, multas y transporte: lo que cambia en la economía a partir de hoy",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/impuestos-multas-y-transporte-lo-que-cambia-en-la-economia-a-partir-de-manana-nid31122026/",
+   "fecha": "2027-01-01T03:00:00Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Uno por uno, todos los aumentos que llegan en enero de 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/uno-por-uno-todos-los-aumentos-que-llegan-en-enero-de-2027-alsvY8h6fiL8",
+   "fecha": "2026-12-31T23:46:02Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Miles de familias comienzan 2027 con tarjetas bloqueadas por el hackeo a Prisma",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/sociedad/hackearon-a-prisma-y-bloquearon-las-compras-online-con-miles-de-tarjetas-avMiL0t47kGp",
+   "fecha": "2026-12-31T22:43:30Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Provincias frente al ajuste fiscal: proyectan déficit financiero en un año electoral",
+   "medio": "iProfesional",
+   "url": "https://www.iprofesional.com/economia/473927-provincias-frente-al-ajuste-fiscal-proyectan-deficit-financiero-en-un-ano-electoral",
+   "fecha": "2026-12-31T21:58:00Z",
+   "tema": "politica"
+  },
   {
    "titulo": "La inflación de diciembre sería la más baja para este mes en los últimos diez años",
    "medio": "iProfesional",
@@ -326,13 +368,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Impuestos, multas y transporte: lo que cambia en la economía a partir de mañana",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/impuestos-multas-y-transporte-lo-que-cambia-en-la-economia-a-partir-de-manana-nid31122026/",
-   "fecha": "2026-12-31T14:17:47Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "US$30.011 millones: pese a un diciembre histórico para la exportación, las cerealeras cerraron 2026 con un 4% menos de ingreso de dólares",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/campo/us30011-millones-pese-a-un-diciembre-historico-para-la-exportacion-las-cerealeras-cerraron-2026-con-nid31122026/",
@@ -557,13 +592,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "De un peluche a un negocio tecnológico: la startup que usa inteligencia artificial para ayudar a chicos y familias",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/de-un-peluche-a-un-negocio-tecnologico-la-startup-que-usa-inteligencia-artificial-para-ayudar-a-nid31122026/",
-   "fecha": "2026-12-31T09:00:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El valor de la perspectiva",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/el-valor-de-la-perspectiva-a06lt9q3FQZ7",
@@ -583,13 +611,6 @@
    "url": "https://www.perfil.com/economia/tras-el-informe-de-la-uia-sobre-industria-la-venta-de-autos-cierra-2026-con-una-caida-del-102-az68R0C8XJB0",
    "fecha": "2026-12-31T06:13:51Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "El Gobierno oficializó las tarifas de luz y gas que regirán en enero de 2027",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-gobierno-oficializo-las-tarifas-de-luz-y-gas-que-regiran-en-enero-de-2027-nid31122026/",
-   "fecha": "2026-12-31T05:17:14Z",
-   "tema": "inflacion"
   },
   {
    "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual y más billetes fuera del sistema local",
@@ -718,13 +739,6 @@
    "tema": "politica"
   },
   {
-   "titulo": "El Salario Mínimo aumentará 1,9% en enero y alcanzará los $414.200",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-salario-minimo-aumentara-19-en-enero-y-alcanzara-los-414.200-akgra6l6slhV",
-   "fecha": "2026-12-30T22:57:12Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "La bolsa argentina fue una de las 3 peores del mundo: el riesgo país, segundo en la región",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/473841-bolsa-argentina-fue-una-de-las-3-peores-del-mundo-el-riesgo-pais-segundo-en-la-region",
@@ -737,13 +751,6 @@
    "url": "https://www.ambito.com/economia/subte-b-caba-firmo-un-acuerdo-la-caf-us145-millones-comprar-formaciones-nuevas-china-n6361198",
    "fecha": "2026-12-30T22:47:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "“La primera mitad del 2026 fue muy contractiva por el lado financiero”: Juan Luis Bour analizó en RDEco el balance económico del año",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/la-primera-mitad-del-2026-fue-muy-contractiva-por-el-lado-financiero-juan-luis-bour-analizo-en-rdeco-el-balance-economico-del-ano-aPuve8X6QYip",
-   "fecha": "2026-12-30T22:46:14Z",
-   "tema": "empresas"
   },
   {
    "titulo": "El Gobierno confirmó cuándo se anunciará un nuevo aumento para jubilados",
@@ -821,13 +828,6 @@
    "url": "https://www.ambito.com/economia/caba-tomara-deuda-us75-millones-completar-el-viaducto-del-belgrano-sur-n6361108",
    "fecha": "2026-12-30T19:52:00Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "El BCRA anticipó su estrategia para 2027 y reveló qué hará con el dólar y las reservas",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/economia/473801-el-bcra-anticipo-su-estrategia-para-2027-y-revelo-que-hara-con-el-dolar-y-las-reservas",
-   "fecha": "2026-12-30T18:54:00Z",
-   "tema": "dolar"
   }
  ]
 }
