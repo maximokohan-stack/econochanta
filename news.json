@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:58:39.967358Z",
+ "actualizado": "2027-01-01T22:32:16.767191Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 20
+   "n": 16
   },
   {
    "medio": "Infobae",
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 22
+   "n": 21
   },
   {
    "medio": "Perfil",
@@ -60,18 +60,116 @@
  ],
  "items": [
   {
-   "titulo": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+   "titulo": "Con Milei y Caputo, los empleadores caen al nivel más bajo desde 2007 y crecen las empresas con deudas atrasadas",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/con-milei-y-caputo-los-empleadores-caen-al-nivel-mas-bajo-desde-2007-y-crecen-las-empresas-con-deudas-atrasadas-ai5R49H2VnXH",
+   "fecha": "2027-01-01T21:59:32Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
+   "fecha": "2027-01-01T21:54:00Z",
+   "tema": "empresas"
+  },
+  {
+   "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
    "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
-   "fecha": "2027-01-01T16:44:06Z",
+   "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
+   "fecha": "2027-01-01T21:16:43Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
+   "fecha": "2027-01-01T21:10:37Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Los bancos esperan ruido político, tensión con el dólar y más ciberataques",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/los-bancos-esperan-ruido-politico-tension-con-el-dolar-y-mas-ciberataques-nid01012027/",
+   "fecha": "2027-01-01T21:01:03Z",
+   "tema": "dolar"
+  },
+  {
+   "titulo": "Vacaciones 2027: cuánto cuesta viajar a Mar del Plata, Bariloche, Brasil y Madrid este verano",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/vacaciones-2027-cuanto-cuesta-viajar-a-mar-del-plata-bariloche-brasil-y-madrid-este-verano-aBCdc2z3SLOb",
+   "fecha": "2027-01-01T20:42:41Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
+   "fecha": "2027-01-01T20:31:49Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-se-sabe-del-hackeo-que-obligo-a-bloquear-miles-de-tarjetas-de-credito-en-la-argentina-nid01012027/",
+   "fecha": "2027-01-01T20:23:58Z",
    "tema": "otros"
   },
   {
    "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
-   "fecha": "2027-01-01T16:29:52Z",
+   "fecha": "2027-01-01T20:20:37Z",
    "tema": "dolar"
+  },
+  {
+   "titulo": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
+   "fecha": "2027-01-01T19:52:30Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Garante a la carta: Nación avaló US$2150 millones de deuda de diez provincias, con Neuquén a la cabeza y Buenos Aires afuera",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/garante-a-la-carta-nacion-avalo-us2150-millones-de-deuda-de-diez-provincias-con-neuquen-a-la-cabeza-nid01012027/",
+   "fecha": "2027-01-01T19:41:38Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Retenciones: comenzó la baja gradual para el agro y así quedarán las alícuotas en 2027",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/retenciones-comenzo-la-baja-gradual-para-el-agro-y-asi-quedaran-las-alicuotas-en-2027-a2bhu8k0sqhM",
+   "fecha": "2027-01-01T18:31:50Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsillo",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/las-elecciones-el-evento-de-2027-para-los-mercados-por-que-preocupa-el-bolsillo-nid01012027/",
+   "fecha": "2027-01-01T18:05:22Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/",
+   "fecha": "2027-01-01T17:45:45Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Donald Trump elevó al 35% los aranceles a la industria automotriz canadienses y reaviva la guerra comercial",
+   "medio": "Ámbito",
+   "url": "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
+   "fecha": "2027-01-01T17:06:00Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
+   "fecha": "2027-01-01T16:44:06Z",
+   "tema": "otros"
   },
   {
    "titulo": "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
@@ -88,7 +186,7 @@
    "tema": "otros"
   },
   {
-   "titulo": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años",
+   "titulo": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1.600 millones en dos años",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
    "fecha": "2027-01-01T15:31:00Z",
@@ -99,13 +197,6 @@
    "medio": "La Nación",
    "url": "https://www.lanacion.com.ar/economia/los-aumentos-establecidos-para-enero-del-2027-que-servicios-actualizan-su-valor-este-mes-nid01012027/",
    "fecha": "2027-01-01T15:08:55Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Qué se sabe del hackeo que obligó a bloquear miles de tarjetas de crédito en la Argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/que-se-sabe-del-hackeo-que-obligo-a-bloquear-miles-de-tarjetas-de-credito-en-la-argentina-nid01012027/",
-   "fecha": "2027-01-01T14:41:13Z",
    "tema": "otros"
   },
   {
@@ -142,13 +233,6 @@
    "url": "https://www.infobae.com/economia/2027/01/01/retenciones-al-campo-entro-en-vigencia-el-nuevo-esquema-de-reduccion-y-asi-quedaran-las-alicuotas/",
    "fecha": "2027-01-01T13:29:20Z",
    "tema": "politica"
-  },
-  {
-   "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-   "fecha": "2027-01-01T13:28:22Z",
-   "tema": "actividad"
   },
   {
    "titulo": "US$380 millones: la Rural calculó el dinero que en 2027 recuperarán los productores por  la baja de retenciones que empieza hoy",
@@ -214,13 +298,6 @@
    "tema": "mercados"
   },
   {
-   "titulo": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
-   "fecha": "2027-01-01T12:00:00Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "El bróker Allaria renovó su cartera de inversiones y reveló sus 11 CEDEARs para 2027",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/473240-11-cedears-elegidos-por-un-reconocido-broker-para-invertir-en-2027",
@@ -256,11 +333,11 @@
    "tema": "dolar"
   },
   {
-   "titulo": "Advierten que los ingresos no laborales son más significativos para el 40% de menores recursos que hace una década",
+   "titulo": "Los sueldos no alcanzan y las familias más pobres dependen hoy más de jubilaciones y ayudas del Estado que hace diez años",
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/advierten-que-los-ingresos-no-laborales-son-mas-significativos-para-el-40-de-menores-recursos-que-hace-una-decada-aeC7h9Y0UU1S",
    "fecha": "2027-01-01T11:00:00Z",
-   "tema": "otros"
+   "tema": "actividad"
   },
   {
    "titulo": "Hackeo a la empresa que controla las principales tarjetas de crédito del país: qué hacer si aparece un consumo desconocido",
@@ -529,20 +606,6 @@
    "tema": "otros"
   },
   {
-   "titulo": "Inundaciones: dispusieron medidas de emergencia para el transporte de cargas entre la Argentina y Paraguay",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/inundaciones-dispusieron-medidas-de-emergencia-para-el-transporte-de-cargas-entre-la-argentina-y-paraguay/",
-   "fecha": "2026-12-31T15:56:09Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar en ventas y con un aluvión de equipos de China",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/nuestro-cliente-no-tiene-rentabilidad-la-maquinaria-agricola-cierra-un-ano-dispar-y-con-un-aluvion-nid31122026/",
-   "fecha": "2026-12-31T15:41:08Z",
-   "tema": "actividad"
-  },
-  {
    "titulo": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254",
@@ -557,24 +620,10 @@
    "tema": "politica"
   },
   {
-   "titulo": "Aguinaldos impagos y 1.500 empleos en riesgo: se agravó la crisis de una histórica cadena de supermercados",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/aguinaldos-impagos-y-1500-empleos-en-riesgo-se-agravo-la-crisis-de-una-historica-cadena-de-supermercados/",
-   "fecha": "2026-12-31T15:30:53Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "Venezuela saldó su deuda con la CAF y retoma relaciones con los organismos financieros internacionales",
    "medio": "Ámbito",
    "url": "https://www.ambito.com/economia/venezuela-saldo-su-deuda-la-caf-y-retoma-relaciones-los-organismos-financieros-internacionales-n6361460",
    "fecha": "2026-12-31T15:26:00Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "El Banco Central aceleró la compra de dólares en 2026 y logró su segundo mejor registro en 23 años",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/31/el-banco-central-acelero-la-compra-de-dolares-en-2026-y-logro-su-segundo-mejor-registro-en-23-anos/",
-   "fecha": "2026-12-31T15:22:07Z",
    "tema": "politica"
   },
   {
@@ -585,25 +634,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "Tomar un avión en la Argentina: cuáles son las nuevas opciones, según adónde vayas",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/tomar-un-avion-en-la-argentina-cuales-son-las-nuevas-opciones-segun-adonde-vayas-nid31122026/",
-   "fecha": "2026-12-31T14:48:59Z",
-   "tema": "otros"
-  },
-  {
    "titulo": "La inversión volvió a crecer después de un año de caída: qué cambió en la economía argentina",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/economia/473882-senal-de-recuperacion-para-milei-la-inversion-crecio-por-primera-vez-en-12-meses",
    "fecha": "2026-12-31T14:45:00Z",
    "tema": "dolar"
-  },
-  {
-   "titulo": "US$30.011 millones: pese a un diciembre histórico para la exportación, las cerealeras cerraron 2026 con un 4% menos de ingreso de dólares",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/us30011-millones-pese-a-un-diciembre-historico-para-la-exportacion-las-cerealeras-cerraron-2026-con-nid31122026/",
-   "fecha": "2026-12-31T14:06:56Z",
-   "tema": "otros"
   },
   {
    "titulo": "Por la emergencia climática, ARCA anunció cambios para el transporte de cargas entre Posadas y Encarnación",
@@ -788,46 +823,11 @@
    "tema": "otros"
   },
   {
-   "titulo": "La demanda de dólares de los argentinos superó los USD 4.000 millones en noviembre y el ahorro alcanzó un máximo en 2026",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/la-demanda-de-dolares-supero-los-usd-4.000-millones-en-noviembre-y-el-ahorro-alcanzo-un-maximo-en-2026-akNSz9r5tcEz",
-   "fecha": "2026-12-30T23:24:51Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "RDEco: el desafío de construir confianza para atraer inversiones y sostener el crecimiento económico",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/rdeco-el-desafio-de-construir-confianza-para-atraer-inversiones-y-sostener-el-crecimiento-economico-aq1fl4J7R4BB",
-   "fecha": "2026-12-30T23:14:33Z",
-   "tema": "empresas"
-  },
-  {
-   "titulo": "“No va a quemar 20 mil millones de dólares”: en RDEco explicaron cómo funcionaría el muro de reservas de Milei",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/mas-perfil/no-va-a-quemar-20-mil-millones-de-dolares-en-rdeco-explicaron-como-funcionaria-el-muro-de-reservas-de-milei-a9gcz0R8CisH",
-   "fecha": "2026-12-30T23:06:40Z",
-   "tema": "politica"
-  },
-  {
    "titulo": "La bolsa argentina fue una de las 3 peores del mundo: el riesgo país, segundo en la región",
    "medio": "iProfesional",
    "url": "https://www.iprofesional.com/finanzas/473841-bolsa-argentina-fue-una-de-las-3-peores-del-mundo-el-riesgo-pais-segundo-en-la-region",
    "fecha": "2026-12-30T22:49:00Z",
    "tema": "mercados"
-  },
-  {
-   "titulo": "Subte B: CABA firmó un acuerdo con la CAF por u$s145 millones para comprar formaciones nuevas a China",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/subte-b-caba-firmo-un-acuerdo-la-caf-us145-millones-comprar-formaciones-nuevas-china-n6361198",
-   "fecha": "2026-12-30T22:47:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El Gobierno confirmó cuándo se anunciará un nuevo aumento para jubilados",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/politica/473836-gobierno-javier-milei-confirmo-cuando-se-anunciara-nuevo-aumento-para-jubilados",
-   "fecha": "2026-12-30T22:40:00Z",
-   "tema": "inflacion"
   }
  ]
 }
