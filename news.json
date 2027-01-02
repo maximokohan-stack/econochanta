@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T22:32:16.767191Z",
+ "actualizado": "2027-01-02T02:58:38.390758Z",
  "ventanaHoras": 48,
  "temas": [
   {
@@ -35,7 +35,7 @@
   {
    "medio": "Ámbito",
    "ok": true,
-   "n": 16
+   "n": 11
   },
   {
    "medio": "Infobae",
@@ -50,7 +50,7 @@
   {
    "medio": "iProfesional",
    "ok": true,
-   "n": 21
+   "n": 19
   },
   {
    "medio": "Perfil",
@@ -59,6 +59,48 @@
   }
  ],
  "items": [
+  {
+   "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
+   "fecha": "2027-01-02T02:42:59Z",
+   "tema": "actividad"
+  },
+  {
+   "titulo": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
+   "fecha": "2027-01-02T02:41:34Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La nueva ley europea contra la deforestación pone bajo presión a las exportaciones argentinas de carne y soja",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-nueva-ley-europea-contra-la-deforestacion-pone-bajo-presion-a-las-exportaciones-argentinas-de-carne-y-soja-a1vRm7w7JxH5",
+   "fecha": "2027-01-02T00:53:34Z",
+   "tema": "politica"
+  },
+  {
+   "titulo": "Cuenta DNI renueva sus promociones de enero con topes semanales más altos y beneficios juveniles",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/cuenta-dni-renueva-sus-promociones-de-enero-con-topes-semanales-mas-altos-y-beneficios-juveniles-a50-jsm-aEfLP2B65MaK",
+   "fecha": "2027-01-02T00:52:49Z",
+   "tema": "otros"
+  },
+  {
+   "titulo": "La inflación esperada alcanzó el 32,6% según el informe de Di Tella",
+   "medio": "Perfil",
+   "url": "https://www.perfil.com/economia/la-inflacion-esperada-alcanzo-el-326-segun-el-informe-de-di-tella-aOiJy7u0pzHB",
+   "fecha": "2027-01-02T00:51:53Z",
+   "tema": "inflacion"
+  },
+  {
+   "titulo": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
+   "fecha": "2027-01-01T22:34:48Z",
+   "tema": "otros"
+  },
   {
    "titulo": "Con Milei y Caputo, los empleadores caen al nivel más bajo desde 2007 y crecen las empresas con deudas atrasadas",
    "medio": "Perfil",
@@ -72,13 +114,6 @@
    "url": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
    "fecha": "2027-01-01T21:54:00Z",
    "tema": "empresas"
-  },
-  {
-   "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-   "fecha": "2027-01-01T21:16:43Z",
-   "tema": "actividad"
   },
   {
    "titulo": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
@@ -99,13 +134,6 @@
    "medio": "Perfil",
    "url": "https://www.perfil.com/economia/vacaciones-2027-cuanto-cuesta-viajar-a-mar-del-plata-bariloche-brasil-y-madrid-este-verano-aBCdc2z3SLOb",
    "fecha": "2027-01-01T20:42:41Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de acero",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/",
-   "fecha": "2027-01-01T20:31:49Z",
    "tema": "otros"
   },
   {
@@ -163,13 +191,6 @@
    "url": "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
    "fecha": "2027-01-01T17:06:00Z",
    "tema": "actividad"
-  },
-  {
-   "titulo": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
-   "fecha": "2027-01-01T16:44:06Z",
-   "tema": "otros"
   },
   {
    "titulo": "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
@@ -772,62 +793,6 @@
    "url": "https://www.perfil.com/economia/europa-debe-actuar-geopoliticamente-a967J6v9idNC",
    "fecha": "2026-12-31T08:25:00Z",
    "tema": "otros"
-  },
-  {
-   "titulo": "Tras el informe de la UIA sobre Industria, la venta de autos cierra 2026 con una caída del 10,2%",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/tras-el-informe-de-la-uia-sobre-industria-la-venta-de-autos-cierra-2026-con-una-caida-del-102-az68R0C8XJB0",
-   "fecha": "2026-12-31T06:13:51Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
-   "fecha": "2026-12-31T01:13:00Z",
-   "tema": "inflacion"
-  },
-  {
-   "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/los-patentamientos-motos-crecieron-373-2026-n6361276",
-   "fecha": "2026-12-31T00:14:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "Los patentamientos de autos cayeron 10,2% en 2026, pese al repunte de diciembre",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259",
-   "fecha": "2026-12-31T00:09:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "El empleo público cayó 7,2% interanual y ATE anticipa un 2027 de alta conflictividad",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-empleo-publico-cayo-72-interanual-y-ate-anticipa-un-2027-de-alta-conflictividad-aIsFk7B7BT8F",
-   "fecha": "2026-12-30T23:48:23Z",
-   "tema": "actividad"
-  },
-  {
-   "titulo": "El Banco Central creó un registro digital de cupones de tarjetas de crédito para bajar las tasas a los comercios",
-   "medio": "Perfil",
-   "url": "https://www.perfil.com/economia/el-banco-central-lanzo-un-registro-digital-de-cupones-de-tarjetas-de-credito-para-bajar-las-tasas-a-los-comercios-apYdb4L5LMlk",
-   "fecha": "2026-12-30T23:47:37Z",
-   "tema": "politica"
-  },
-  {
-   "titulo": "Cuba y la fallida apertura económica inspirada en el \"modelo vietnamita\": qué papel jugaron las sanciones de EEUU",
-   "medio": "Ámbito",
-   "url": "https://www.ambito.com/economia/cuba-y-la-fallida-apertura-economica-inspirada-el-modelo-vietnamita-que-papel-jugaron-las-sanciones-eeuu-n6361164",
-   "fecha": "2026-12-30T23:45:00Z",
-   "tema": "otros"
-  },
-  {
-   "titulo": "La bolsa argentina fue una de las 3 peores del mundo: el riesgo país, segundo en la región",
-   "medio": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473841-bolsa-argentina-fue-una-de-las-3-peores-del-mundo-el-riesgo-pais-segundo-en-la-region",
-   "fecha": "2026-12-30T22:49:00Z",
-   "tema": "mercados"
   }
  ]
 }
